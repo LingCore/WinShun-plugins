@@ -3,10 +3,10 @@
   "repo": "iuuuuuuuu/winshun-screenshot-translate",
   "autoUpdate": true,
   "review": "unreviewed-native",
-  "version": "0.4.41",
-  "url": "https://github.com/iuuuuuuuu/winshun-screenshot-translate/releases/download/v0.4.41/iuuuuuuuu.screenshot-translate-0.4.41.wsplugin",
-  "sha256": "afe59fd4c409fc7ade0a00d39bb859fd45bc2dbe8383957bd9e536e54c65cc6b",
-  "size": 8060380,
+  "version": "0.4.42",
+  "url": "https://github.com/iuuuuuuuu/winshun-screenshot-translate/releases/download/v0.4.42/iuuuuuuuu.screenshot-translate-0.4.42.wsplugin",
+  "sha256": "96e7092a5511c6f36f8ac119de1a87f64636c7fe4841034c85675d5a6f76a46c",
+  "size": 8067548,
   "name": {
     "zh": "截图翻译",
     "en": "Screenshot Translate"
@@ -43,10 +43,10 @@
     "program": "ScreenshotTranslate.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-11-28T03:13:03Z",
+  "releaseDate": "2026-11-28T09:08:46Z",
   "dateAdded": "2026-11-05T23:48:00Z",
   "notes": {
-    "zh": "修复反向选词后，翻译结果窗口跳到文本尾部的问题，并让悬停翻译开关更容易找到。\n\n- 点击或悬停小译图标后，结果窗口沿用选词时松开鼠标的位置；快捷键沿用触发时的位置。读取完成、译文变长后也保持同一锚点。\n- 新选区不会继承上一窗口拖动或重试留下的位置；屏幕边缘自动避让，固定窗口与 OCR 定位保留原有规则。\n- “悬停图标自动翻译”直接显示在设置首页顶部，无需展开“图标设置”。默认关闭，开启并保存后停留 350 毫秒触发；移开取消，点击仍立即翻译。\n- 增加点击、悬停、快捷键、双屏边缘和小尺寸设置窗口回归。\n\n保留原有配置、密钥、词库和历史。",
-    "en": "修复反向选词后，翻译结果窗口跳到文本尾部的问题，并让悬停翻译开关更容易找到。\n\n- 点击或悬停小译图标后，结果窗口沿用选词时松开鼠标的位置；快捷键沿用触发时的位置。读取完成、译文变长后也保持同一锚点。\n- 新选区不会继承上一窗口拖动或重试留下的位置；屏幕边缘自动避让，固定窗口与 OCR 定位保留原有规则。\n- “悬停图标自动翻译”直接显示在设置首页顶部，无需展开“图标设置”。默认关闭，开启并保存后停留 350 毫秒触发；移开取消，点击仍立即翻译。\n- 增加点击、悬停、快捷键、双屏边缘和小尺寸设置窗口回归。\n\n保留原有配置、密钥、词库和历史。"
+    "zh": "修复在 VS Code 等软件拖动滚动条时，没有选中文字却弹出小“译”图标的问题。\n\n- 自动显示图标前，核对鼠标所在控件的可见选区，过滤滚动条、分隔线、其他面板的残留选区和隐藏输入框。\n- 保留快捷键、点击及悬停后的完整取词流程；正反向划词和长文本继续支持。\n- 新增长文本、滚动条和隐藏输入框等 Chromium 回归检查，并验证 Firefox 与实际图标入口。\n\n安装 `.wsplugin` 即可更新。沿用 WinShun 的 Qt，不需要另外安装 Python、Qt 或 Electron；渠道配置和个人数据继续保留。",
+    "en": "修复在 VS Code 等软件拖动滚动条时，没有选中文字却弹出小“译”图标的问题。\n\n- 自动显示图标前，核对鼠标所在控件的可见选区，过滤滚动条、分隔线、其他面板的残留选区和隐藏输入框。\n- 保留快捷键、点击及悬停后的完整取词流程；正反向划词和长文本继续支持。\n- 新增长文本、滚动条和隐藏输入框等 Chromium 回归检查，并验证 Firefox 与实际图标入口。\n\n安装 `.wsplugin` 即可更新。沿用 WinShun 的 Qt，不需要另外安装 Python、Qt 或 Electron；渠道配置和个人数据继续保留。"
   }
 }
