@@ -2,17 +2,17 @@
   "id": "winshun.translate",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
-  "version": "2.4.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.4.1/winshun.translate-2.4.1.wsplugin",
-  "sha256": "3fc9bdf1cf68c45806ac33b988f6931a832c09476ac71297caf902879fcd3c5e",
-  "size": 234098,
+  "version": "2.5.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.5.0/winshun.translate-2.5.0.wsplugin",
+  "sha256": "252a7ebf80fd995e76e86b1b96ec6a1f383bdeccce1a666b9ba823539152504b",
+  "size": 245363,
   "name": {
     "zh": "翻译",
     "en": "Translate"
   },
   "description": {
-    "zh": "tr 翻译、dict AI 词典：用本机的本地模型离线翻译，或用自己密钥的 DeepL、微软翻译及 OpenAI 兼容模型服务",
-    "en": "tr translation and dict AI dictionary: offline with a local model on this computer, or with your own DeepL, Microsoft Translator or OpenAI-compatible service key"
+    "zh": "tr 翻译、dict AI 词典：默认用智谱 GLM 的免费模型（注册拿个密钥就能用），也可用硅基流动的免费翻译模型、本机的本地模型离线翻译，或自己密钥的 DeepL、微软翻译及 OpenAI 兼容模型服务",
+    "en": "tr translation and dict AI dictionary: Zhipu GLM's free model by default (sign up for a free key), or SiliconFlow's free translation model, a local model on this computer, or your own DeepL, Microsoft Translator or OpenAI-compatible service key"
   },
   "author": "LingCore",
   "license": "MIT",
@@ -31,10 +31,10 @@
     "program": "WinShunTranslate.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-11-28T10:10:22Z",
+  "releaseDate": "2026-11-29T02:33:55Z",
   "dateAdded": "2026-10-23T09:12:43Z",
   "notes": {
-    "zh": "每种翻译服务只用卡片上为它列出的几项：接口地址只给“OpenAI 兼容”用（预设的几家和微软用官方地址），模型只给大模型服务，区域只给微软；本地模型不发密钥。以前所有服务共用一个接口地址，留着别家的地址时选“本地模型”，请求会发到那里、报 401，现在本地模型总是连本机 127.0.0.1:39281。Win顺 0.53.0 起卡片只显示所选服务要填的几项，旧版本照旧全部显示。权限不变。",
-    "en": "Each service reads only the fields its card lists: the endpoint is OpenAI-compatible's alone (the presets and Microsoft use their official addresses), the model is for the chat services, the region for Microsoft; the local model sends no key. All services used to share one endpoint field, and an address left there from another service sent the local model's requests there (401); the local model now always uses 127.0.0.1:39281. From WinShun 0.53.0 the card shows only what the chosen service needs; older versions show every field as before. Permissions unchanged."
+    "zh": "免费上手：默认用智谱 GLM 的免费模型 glm-4.7-flash（关闭先思考），地址和模型都已填好，只差一个免费密钥；另一个免费的是硅基流动，用腾讯的混元翻译模型 Hunyuan-MT-7B。还没填密钥时，`tr` 的第一行说明缺什么，第二行打开这个服务的密钥页；插件卡片上有“获取密钥”按钮（要 Win顺 0.54.0，更早的版本在状态行里写出网址）。以前的共用密钥不会发给新加的两个服务；免费服务回 429（一次只接受一个请求）时等 1 秒再试一次；翻译模型用它训练时的提示词。已经选过服务的照旧用原来的服务和密钥。权限不变。",
+    "en": "Free to start: Zhipu GLM's free model glm-4.7-flash (thinking off) is the default, address and model filled in, needing only a free key; SiliconFlow with Tencent's Hunyuan-MT-7B translation model is the other free choice. Without a key, `tr`'s first row says what is missing and its second opens that service's key page; the card has a 获取密钥 (Get a key) button (WinShun 0.54.0; older versions write the address in the status line). The old shared key is never sent to the two new services; a free plan's 429 (one request at a time) is asked again after a second; translation models get the prompt they were trained on. A service chosen before stays, with its key. Permissions unchanged."
   }
 }
