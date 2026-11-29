@@ -2,10 +2,10 @@
   "id": "winshun.capture",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
-  "version": "1.1.43",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.43/winshun.capture-1.1.43.wsplugin",
-  "sha256": "687f460d6bac064340005499022d77bfdea26c8a4104252f38ae910fd2d728f6",
-  "size": 11354821,
+  "version": "1.1.44",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.44/winshun.capture-1.1.44.wsplugin",
+  "sha256": "9072c05f956c29c94688775b10285d529658600a754b8c725e2f19f2181bf73e",
+  "size": 11368047,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -34,10 +34,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.18.0",
-  "releaseDate": "2026-11-28T10:09:56Z",
+  "releaseDate": "2026-11-29T02:33:50Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "设快捷键时不再收小键盘的键：以前按小键盘的 `0` 会录成主键盘的 `0`，按下去却不对，现在提示换一个键。截图设置里输入框的“清空”按钮有了英文。权限不变。",
-    "en": "Hotkeys no longer take a number-pad key: one used to be recorded as the main row's key and then did not fire; the recorder now asks for another. The Clear button of its text fields is translated in English. Permissions unchanged."
+    "zh": "按下截图的一瞬间画面不再变模糊（#510）：在 150% 这类缩放下，截图层比屏幕多出一个像素（2560×1600 的屏幕上是 2561×1601），被挤回屏幕大小时中间少了一列一行，大半画面错开一像素。现在截图层和屏幕一像素不差，多个显示器、各自缩放不同也一样。在全屏的应用商店应用上截图由索引服务显示截图层，这条路要 Win顺 0.54.0 才同样清楚。权限不变。",
+    "en": "The screen no longer goes soft the moment a capture starts (#510): at scales such as 150 % the overlay was a pixel larger than the screen (2561×1601 on 2560×1600) and was squeezed back, losing a column and a row in the middle and shifting most of the picture by a pixel. It now matches the screen pixel for pixel, on several monitors with different scales too. Over a full-screen Store app the index service shows the overlay, and that path needs WinShun 0.54.0 for the same. Permissions unchanged."
   }
 }

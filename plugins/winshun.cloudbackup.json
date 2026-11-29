@@ -2,17 +2,17 @@
   "id": "winshun.cloudbackup",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
-  "version": "1.1.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.cloudbackup-v1.1.0/winshun.cloudbackup-1.1.0.wsplugin",
-  "sha256": "04ebd39e5c2e11934968e95106a9656c3ac1f516db28524730f63fb37e3068f2",
-  "size": 262992,
+  "version": "1.2.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.cloudbackup-v1.2.0/winshun.cloudbackup-1.2.0.wsplugin",
+  "sha256": "19e94643328d44ccce5ad2ba0dbac2bba545848e17448b9b04105bdf7dd23478",
+  "size": 274677,
   "name": {
     "zh": "云备份",
     "en": "Cloud Backup"
   },
   "description": {
-    "zh": "把 Win顺 的设置备份自动传到 WebDAV（坚果云、NAS 等）或 GitHub 私有仓库，换电脑时输入 cloud 一键恢复",
-    "en": "Keeps Win顺's settings backup on a WebDAV server or in a private GitHub repository; type cloud to restore it on another PC"
+    "zh": "把 Win顺 的设置备份自动传到 WebDAV（坚果云、NAS 等）或 GitHub 私有仓库；输入 cloud 查看云端的备份，选内容恢复、存到本机或删除",
+    "en": "Keeps Win顺's settings backup on a WebDAV server or in a private GitHub repository; type cloud to see the backups there, restore what you choose of one, save one to this PC or remove it"
   },
   "author": "LingCore",
   "license": "MIT",
@@ -22,6 +22,7 @@
     "云备份"
   ],
   "permissions": [
+    "files:write",
     "network",
     "notifications",
     "winshun:backup"
@@ -30,11 +31,11 @@
     "mode": "resident",
     "program": "WinShunCloudBackup.exe"
   },
-  "minWinShun": "0.26.0",
-  "releaseDate": "2026-11-27T09:49:57Z",
+  "minWinShun": "0.54.0",
+  "releaseDate": "2026-11-29T02:33:59Z",
   "dateAdded": "2026-11-13T01:34:30Z",
   "notes": {
-    "zh": "填好 WebDAV 或 GitHub 后，卡片上有一行状态和“测试连接”按钮（#495，要 Win顺 0.46.0 或更新）：点一下只读取云端的备份列表、不上传，连上了显示“连接正常”，连不上直接写明原因（地址不对、密码错、仓库不是私有等）。权限不变。",
-    "en": "Once WebDAV or GitHub is filled in, the card has a status line and a Test connection button (#495, WinShun 0.46.0 or later): it only lists the backups in the cloud, uploading nothing, and says 连接正常 or why it failed (a wrong address or password, a repository that is not private). Permissions unchanged."
+    "zh": "云端的备份能查看、恢复、下载和删除（#502）：卡片上连接正常之后，“测试连接”换成“查看备份”，一点就在搜索框里列出云端的备份（时间、来自哪台电脑），`cloud` 加空格也一样；`Enter` 恢复（下载后由 Win顺 让你选恢复哪些内容），`Ctrl+Enter` 存到「下载」文件夹并在资源管理器里选中，`Shift+Enter` 删除，再按一次 `Enter` 确认才从云端删掉。状态行写着每处有几份。设了备份密码时，备份里带着插件的密码和密钥，插件拿到的只是密文。\n\n需要 Win顺 0.54.0。新增权限“写文件”（`files:write`，把备份存到「下载」文件夹），更新时 Win顺 会先请你确认。",
+    "en": "Backups in the cloud can be listed, restored, saved and removed (#502): once connected, the card's Test connection becomes View backups, listing them in the search box (when, from which computer), as `cloud` and a space does; `Enter` restores one (WinShun then lets you choose what to take), `Ctrl+Enter` saves it to Downloads and selects it in File Explorer, and `Shift+Enter` removes it from the cloud once a second `Enter` confirms. The status line says how many each place holds. With a backup password set, the backup carries the plugins' passwords and keys, and the plugin only ever sees ciphertext.\n\nNeeds WinShun 0.54.0. New permission: write files (`files:write`, to save a backup to Downloads), which WinShun asks you to confirm when updating."
   }
 }
