@@ -2,10 +2,10 @@
   "id": "winshun.translate",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
-  "version": "2.5.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.5.0/winshun.translate-2.5.0.wsplugin",
-  "sha256": "252a7ebf80fd995e76e86b1b96ec6a1f383bdeccce1a666b9ba823539152504b",
-  "size": 245363,
+  "version": "2.5.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.5.1/winshun.translate-2.5.1.wsplugin",
+  "sha256": "fc5fc3300ebe8ffaaab88af121d4332f70260d7e24bb7675253250dde6085b2b",
+  "size": 250405,
   "name": {
     "zh": "翻译",
     "en": "Translate"
@@ -31,10 +31,10 @@
     "program": "WinShunTranslate.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-11-29T02:33:55Z",
+  "releaseDate": "2026-11-29T14:42:40Z",
   "dateAdded": "2026-10-23T09:12:43Z",
   "notes": {
-    "zh": "免费上手：默认用智谱 GLM 的免费模型 glm-4.7-flash（关闭先思考），地址和模型都已填好，只差一个免费密钥；另一个免费的是硅基流动，用腾讯的混元翻译模型 Hunyuan-MT-7B。还没填密钥时，`tr` 的第一行说明缺什么，第二行打开这个服务的密钥页；插件卡片上有“获取密钥”按钮（要 Win顺 0.54.0，更早的版本在状态行里写出网址）。以前的共用密钥不会发给新加的两个服务；免费服务回 429（一次只接受一个请求）时等 1 秒再试一次；翻译模型用它训练时的提示词。已经选过服务的照旧用原来的服务和密钥。权限不变。",
-    "en": "Free to start: Zhipu GLM's free model glm-4.7-flash (thinking off) is the default, address and model filled in, needing only a free key; SiliconFlow with Tencent's Hunyuan-MT-7B translation model is the other free choice. Without a key, `tr`'s first row says what is missing and its second opens that service's key page; the card has a 获取密钥 (Get a key) button (WinShun 0.54.0; older versions write the address in the status line). The old shared key is never sent to the two new services; a free plan's 429 (one request at a time) is asked again after a second; translation models get the prompt they were trained on. A service chosen before stays, with its key. Permissions unchanged."
+    "zh": "在搜索框里打字时停手 0.5 秒才发请求：智谱的免费模型一次只接受一个请求，不再一边打字一边报“请求太多”。服务说“忙”（429）时写“翻译服务正忙，马上自动再试…”，每秒再问一次，最多 8 次；额度或余额用完时不重试，直接写服务的原话。插件卡片上按顺序写出两步（拿密钥、粘贴），粘贴密钥按 Enter 就自动测试一次，改了服务、密钥、接口地址或模型也自动测试，看到“连接正常……可以翻译了”就好了。权限不变。",
+    "en": "Typing in the search box, a request goes out after a half-second pause, so Zhipu's free model (one request at a time) no longer answers \"too many requests\" while you type. A busy answer (429) reads 翻译服务正忙，马上自动再试… and is asked again each second, up to 8 times; a used-up quota is shown in the service's own words. The card spells out the two steps (get a key, paste it), and a pasted key is tested as soon as you press Enter, as is any change of service, key, address or model. Permissions unchanged."
   }
 }
