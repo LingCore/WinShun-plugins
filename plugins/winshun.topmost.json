@@ -2,10 +2,10 @@
   "id": "winshun.topmost",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
-  "version": "1.1.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.topmost-v1.1.0/winshun.topmost-1.1.0.wsplugin",
-  "sha256": "1f0a7e414e0c6bcd9dbb8e435631c73188e7e5250452536f1be63ed811f02a5f",
-  "size": 202183,
+  "version": "1.1.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.topmost-v1.1.1/winshun.topmost-1.1.1.wsplugin",
+  "sha256": "762e4195ac14ea977c98b9386c68d54f8e1952f430c3f3f7f7f3a56e749d3a9b",
+  "size": 202360,
   "name": {
     "zh": "窗口置顶",
     "en": "Always on top"
@@ -29,10 +29,10 @@
     "program": "WinShunTopmost.exe"
   },
   "minWinShun": "0.45.0",
-  "releaseDate": "2026-11-25T07:23:53Z",
+  "releaseDate": "2026-11-29T14:42:32Z",
   "dateAdded": "2026-11-25T06:06:10Z",
   "notes": {
-    "zh": "置顶的窗口边上会有一圈强调色的细线，一眼看出哪些窗口在最前：跟着窗口移动、缩放，圆角窗口按圆角画，最大化时画在工作区边上，全屏时不画；窗口取消置顶或关闭后线就消失。不想要可以在插件卡片上关掉。已关闭或被别的程序取消置顶的窗口不再一直记着。权限不变。",
-    "en": "A window kept on top shows it: a thin accent-coloured line just inside its edge, round where the window is round, on the work area's edge when maximized, none in full screen; it follows the window and goes once the window comes off the top or closes. A setting on the plugin's card turns it off. Windows that closed or were taken off the top by another program are forgotten instead of kept until the plugin stops. Permissions unchanged."
+    "zh": "搜索框里的窗口列表又把每个窗口都列出来了（以前所有窗口共用一个编号，只显示一个）。“全部取消置顶”可以收进 Win顺 的收藏夹（要 Win顺 0.55.0），点一下就用。权限不变。",
+    "en": "The search box lists every window again (they shared one id, so only one showed). 全部取消置顶 (take every window off the top) can be kept in WinShun's favorites (WinShun 0.55.0), one click away. Permissions unchanged."
   }
 }

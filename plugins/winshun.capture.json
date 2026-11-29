@@ -2,10 +2,10 @@
   "id": "winshun.capture",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
-  "version": "1.1.44",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.44/winshun.capture-1.1.44.wsplugin",
-  "sha256": "9072c05f956c29c94688775b10285d529658600a754b8c725e2f19f2181bf73e",
-  "size": 11368047,
+  "version": "1.1.45",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.45/winshun.capture-1.1.45.wsplugin",
+  "sha256": "b7321e1b0e01559c1c166eccce932a0145894ed4ec706b9184b4fe8bb6159c58",
+  "size": 11371479,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -34,10 +34,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.18.0",
-  "releaseDate": "2026-11-29T02:33:50Z",
+  "releaseDate": "2026-11-29T14:42:25Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "按下截图的一瞬间画面不再变模糊（#510）：在 150% 这类缩放下，截图层比屏幕多出一个像素（2560×1600 的屏幕上是 2561×1601），被挤回屏幕大小时中间少了一列一行，大半画面错开一像素。现在截图层和屏幕一像素不差，多个显示器、各自缩放不同也一样。在全屏的应用商店应用上截图由索引服务显示截图层，这条路要 Win顺 0.54.0 才同样清楚。权限不变。",
-    "en": "The screen no longer goes soft the moment a capture starts (#510): at scales such as 150 % the overlay was a pixel larger than the screen (2561×1601 on 2560×1600) and was squeezed back, losing a column and a row in the middle and shifting most of the picture by a pixel. It now matches the screen pixel for pixel, on several monitors with different scales too. Over a full-screen Store app the index service shows the overlay, and that path needs WinShun 0.54.0 for the same. Permissions unchanged."
+    "zh": "开始截图、截图翻译、识别屏幕文字、贴图、演示白板这些功能可以收进 Win顺 的收藏夹（要 Win顺 0.55.0）：打 `cap`，在那一行上右键“加入收藏夹”，以后点一下就用，不用记快捷键。读取某些程序复制的文字时不再闪退（#513）。权限不变。",
+    "en": "Starting a capture, translating one, reading text on the screen, pinning, the presenter's whiteboard and the rest of `cap`'s rows can be kept in WinShun's favorites (WinShun 0.55.0): right-click the row and Add to favorites, then one click runs it, no hotkey to remember. Text some programs copy no longer crashes it when read (#513). Permissions unchanged."
   }
 }

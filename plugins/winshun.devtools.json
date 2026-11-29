@@ -2,10 +2,10 @@
   "id": "winshun.devtools",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
-  "version": "1.0.12",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.12/winshun.devtools-1.0.12.wsplugin",
-  "sha256": "a2507c6ef812d4ee414af3d0de0ed766b6887a0668cde94b806128f89260f87a",
-  "size": 1073119,
+  "version": "1.0.13",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.13/winshun.devtools-1.0.13.wsplugin",
+  "sha256": "f855ee2537bf70caab2b39665dd72fe17a3cc2e8d59275d21bbc4b96bac8f39a",
+  "size": 1076414,
   "name": {
     "en": "Developer tools",
     "zh": "开发工具"
@@ -30,11 +30,11 @@
     "mode": "resident",
     "program": "WinShunDevTools.exe"
   },
-  "minWinShun": "0.52.0",
-  "releaseDate": "2026-11-28T04:30:46Z",
+  "minWinShun": "0.55.0",
+  "releaseDate": "2026-11-29T14:42:51Z",
   "dateAdded": "2026-11-18T10:12:26Z",
   "notes": {
-    "zh": "窗口用上了 Win顺 0.52.0 更省内存的界面零件：一个图标从五个对象变成一个，焦点框、开关的光晕、按钮尾巴上的图标这些平时看不到的部分第一次要用时才做出来。Windows 内存用到 70% 以上时，闲着时照样把内存让出来；以前到 80% 就一点都不还（#500）。权限不变。",
-    "en": "Its windows use the lighter controls of WinShun 0.52.0: an icon is one object instead of five, and parts hardly ever shown (focus rings, a switch's glow, a button's trailing icon) are made the first time they are wanted. With 70 % or more of the memory in use it gives its memory back while idle all the same; from 80 % it used to give nothing back (#500). Permissions unchanged."
+    "zh": "在开发工具窗口里读取某些程序复制的文字时不再闪退（#513）。用 Win顺 0.55.0 的共用代码重新编译。权限不变。",
+    "en": "Text some programs copy no longer crashes the Developer tools window when read (#513). Rebuilt with WinShun 0.55.0's shared code. Permissions unchanged."
   }
 }
