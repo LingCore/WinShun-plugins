@@ -2,10 +2,10 @@
   "id": "winshun.capture",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
-  "version": "1.1.46",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.46/winshun.capture-1.1.46.wsplugin",
-  "sha256": "42cade1c31234aa25a3b73aa0a878e207f4e59d4c723219229b110ba6755861f",
-  "size": 11406534,
+  "version": "1.1.47",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.47/winshun.capture-1.1.47.wsplugin",
+  "sha256": "6ded4a9786b770caa3d57b9fe15a3bb7e21832a7e8591cf2966be002ad204bcb",
+  "size": 11406567,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -35,10 +35,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-11-30T06:43:46Z",
+  "releaseDate": "2026-11-30T09:29:45Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "Win顺 以管理员身份运行、在插件卡片上确认过时，插件也以管理员身份运行，长截图能自动滚动以管理员身份运行的程序（#517）；Win顺 用普通权限时什么都不变，也从不弹 UAC。长截图里不再出现黑块（#519）。智能打码和点一行字的打码各有编号，换样式、撤销、删除不再改到另一处，以前保存的图片打开时补上（#521）。识别公式复制的内容在剪贴板历史里显示画好的公式和格式（#514，要 Win顺 0.56.0）。设置在后台写，设置文件被别的程序锁住时不再卡住。新增权限“跟随 Win顺 的管理员权限”（elevated），更新时请你确认一次。",
-    "en": "With WinShun run as administrator and the plugin confirmed on its card, the plugin runs as administrator too, so a long screenshot can auto-scroll programs run as administrator (#517); with WinShun on normal rights nothing changes and no UAC prompt is shown. No black block in long screenshots (#519). Smart redactions and one-click line redactions each have their own number, so restyling, undoing or deleting one no longer changes another, and pictures saved before get theirs when opened (#521). What formula recognition copies shows in the clipboard history as the drawn formula with its form (#514, WinShun 0.56.0). Settings are written in the background, so a settings file locked by another program no longer freezes it. New permission: Follow WinShun's administrator rights (elevated), which you confirm once when it updates."
+    "zh": "Win顺 0.57.0 起，Win顺 以管理员身份运行时插件直接从自己的文件夹以管理员身份运行，不用再在插件卡片上确认，也不再复制一份到别处；用 Win顺 0.57.0 的共用代码重新编译。权限不变。",
+    "en": "With WinShun 0.57.0 or later, the plugin runs as administrator straight from its own folder whenever WinShun does, with no confirming on its card and no copy kept elsewhere; rebuilt with WinShun 0.57.0's shared code. Permissions unchanged."
   }
 }
