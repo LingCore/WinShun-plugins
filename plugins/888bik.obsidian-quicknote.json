@@ -2,6 +2,9 @@
   "id": "888bik.obsidian-quicknote",
   "repo": "888bik/obsidian-quicknote",
   "autoUpdate": true,
+  "categories": [
+    "productivity"
+  ],
   "version": "1.0.2",
   "url": "https://github.com/888bik/obsidian-quicknote/releases/download/v1.0.2/888bik.obsidian-quicknote-1.0.2.wsplugin",
   "sha256": "b0f16b18bbc7d14873fcde9e2d26f14280b269dd4acd683110ff8db530885f47",

@@ -2,6 +2,9 @@
   "id": "winshun.cloudbackup",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
+  "categories": [
+    "files"
+  ],
   "version": "1.2.0",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.cloudbackup-v1.2.0/winshun.cloudbackup-1.2.0.wsplugin",
   "sha256": "19e94643328d44ccce5ad2ba0dbac2bba545848e17448b9b04105bdf7dd23478",

@@ -2,6 +2,9 @@
   "id": "winshun.localsend",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
+  "categories": [
+    "files"
+  ],
   "version": "1.0.10",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localsend-v1.0.10/winshun.localsend-1.0.10.wsplugin",
   "sha256": "78dc466be10dc3587f33272f0394708033bc1bff9f388c20549da46bbbebb42d",

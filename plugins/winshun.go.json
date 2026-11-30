@@ -2,6 +2,9 @@
   "id": "winshun.go",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
+  "categories": [
+    "search"
+  ],
   "bundled": true,
   "version": "1.2.0",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.go-v1.2.0/winshun.go-1.2.0.wsplugin",

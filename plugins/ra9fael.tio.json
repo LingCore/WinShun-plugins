@@ -3,6 +3,9 @@
   "repo": "ra9fael/winshun-tio",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "developer"
+  ],
   "version": "0.2.2",
   "url": "https://github.com/ra9fael/winshun-tio/releases/download/v0.2.2/ra9fael.tio-0.2.2.wsplugin",
   "sha256": "f89a4784260e49c47edc1a2f2d8621201b3f19b8e59d80dc7c0b51aae1c8a1fe",

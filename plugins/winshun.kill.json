@@ -2,6 +2,9 @@
   "id": "winshun.kill",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
+  "categories": [
+    "system"
+  ],
   "bundled": true,
   "version": "2.0.0",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.kill-v2.0.0/winshun.kill-2.0.0.wsplugin",

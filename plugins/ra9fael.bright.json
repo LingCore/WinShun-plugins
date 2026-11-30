@@ -3,6 +3,9 @@
   "repo": "ra9fael/winshun-bright",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "system"
+  ],
   "version": "0.9.0",
   "url": "https://github.com/ra9fael/winshun-bright/releases/download/v0.9.0/ra9fael.bright-0.9.0.wsplugin",
   "sha256": "1ec957c0ca9b858517fa949b99e4d8a8124e258f59ccd3067f246b6a56bcf146",

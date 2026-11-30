@@ -3,6 +3,9 @@
   "repo": "ra9fael/winshun-findmouse",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "windows"
+  ],
   "version": "0.4.4",
   "url": "https://github.com/ra9fael/winshun-findmouse/releases/download/v0.4.4/ra9fael.findmouse-0.4.4.wsplugin",
   "sha256": "6cdae7c324a985e89fd4c99756566817020b30144c741b75f16cda130c0414a9",

@@ -3,6 +3,9 @@
   "repo": "ra9fael/winshun-wifi",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "system"
+  ],
   "version": "0.2.2",
   "url": "https://github.com/ra9fael/winshun-wifi/releases/download/v0.2.2/ra9fael.wifi-0.2.2.wsplugin",
   "sha256": "8993855f8111be1da54d3a9db105e27c8d003606616e8ca8e7dd1a50f07f482f",

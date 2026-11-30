@@ -2,6 +2,9 @@
   "id": "winshun.capture",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
+  "categories": [
+    "images"
+  ],
   "version": "1.1.47",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.47/winshun.capture-1.1.47.wsplugin",
   "sha256": "6ded4a9786b770caa3d57b9fe15a3bb7e21832a7e8591cf2966be002ad204bcb",

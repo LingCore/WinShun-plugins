@@ -35,10 +35,12 @@ def make_entry(asset: check.Asset, old: dict | None, args: argparse.Namespace) -
 
     native = getattr(args, "unreviewed_native", False) or old.get("review") == "unreviewed-native" or asset.unreviewed_native
     review = {"review": "unreviewed-native"} if native else {}
+    categories = getattr(args, "category", None) or old.get("categories")
     return registry.ordered({
         "id": asset.parts.id,
         "repo": old.get("repo") or asset.parts.repo,
         "autoUpdate": kept("autoUpdate", args.auto_update, True),
+        **({"categories": list(dict.fromkeys(categories))} if categories else {}),
         "bundled": kept("bundled", args.bundled, False),
         "hosted": kept("hosted", args.hosted, False),
         **asset.fields,
@@ -55,6 +57,9 @@ def main() -> int:
     ap.add_argument("--unreviewed-native", action="store_true", help="收录为未审核原生插件，允许 exe/dll（包里有 exe/dll 时自动加上）；不能自行标记已审核")
     ap.add_argument("--auto-update", action=argparse.BooleanOptionalAction, default=None,
                     help="以后发的新版本自动跟上（新条目默认开；不想要就 --no-auto-update）")
+    ap.add_argument("--category", action="append", choices=registry.CATEGORIES, metavar="分类",
+                    help=f"Win顺 插件库里按它筛选，可写两次（最多 {registry.MAX_CATEGORIES} 个）：" + "、".join(registry.CATEGORIES)
+                    + "。不写就照旧条目")
     ap.add_argument("--root", default=str(registry.ROOT), help="插件库仓库，默认是工具所在的这个")
     maintainer = ap.add_argument_group("只有维护者用")
     maintainer.add_argument("--bundled", action=argparse.BooleanOptionalAction, default=None, help="随 Win顺 自带")

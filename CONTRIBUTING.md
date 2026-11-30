@@ -55,6 +55,8 @@
 ```
 
 - `id`、`repo`、`autoUpdate` 由你定。`autoUpdate: true`：以后你发的新版本，插件库自动跟上（见下面）。
+- `categories` 也由你定：Win顺 插件库按它分类筛选。选 1 到 2 个：`images`（截图与图片）、`ai`（翻译与 AI）、`search`（搜索）、`files`（文件）、`windows`（窗口与鼠标）、`system`（系统）、`developer`（开发）、`productivity`（效率），比如 `"categories": ["system", "developer"]`。不写也能收录，只是按分类筛选时它只在“其他”里。`entry.py --category system --category developer` 会写好。
+- Win顺 插件库显示的安装量是插件库自己算的（`index.json` 的 `installs`，不在条目里）：你 Release 上各版本 `.wsplugin` 下载次数里最多的那个。装着插件的电脑每出一个新版本都会下载一次，所以取最多的一个版本，不把各版本加起来。
 - 其余的字段（版本、网址、sha256、名字、权限……）都是工具从包里读出来的，不要手改，改了检查不会过。
 - `notes`（可以没有）是 Win顺 插件库里“更新内容”显示的文字，也是工具生成的，不要手写：取自这个版本的 Release 说明，按空行分段，每段按中文字多还是英文字母多归到中文或英文（`源码 · Source: …`、sha256 这样的行会去掉，每种语言最多 2000 个字符）。想让两种语言都有，Release 说明里先写一段中文，空一行，再写一段英文；只写了一种，两边显示同一段。`entry.py` 和自动更新会带上它。
 - `bundled`、`hosted` 只有维护者能改。

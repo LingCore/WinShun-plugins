@@ -3,6 +3,9 @@
   "repo": "ra9fael/ra9fael.bosskey",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "windows"
+  ],
   "version": "0.1.6",
   "url": "https://github.com/ra9fael/ra9fael.bosskey/releases/download/v0.1.6/ra9fael.bosskey-0.1.6.wsplugin",
   "sha256": "390a4bcd966f82b0e6705e39b4fca1a8529ac2db5b0e6941409b8fc050e16580",

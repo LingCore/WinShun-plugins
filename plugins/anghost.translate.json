@@ -2,6 +2,9 @@
   "id": "anghost.translate",
   "repo": "ailianyiren/winshun-omnitranslate",
   "autoUpdate": true,
+  "categories": [
+    "ai"
+  ],
   "version": "1.1.0",
   "url": "https://github.com/ailianyiren/winshun-omnitranslate/releases/download/v1.1.0/anghost.translate-1.1.0.wsplugin",
   "sha256": "b05f12dbff3f96e29de01ad4b2f34f1eb1ab323aa76ee785154de84bd86d35f7",

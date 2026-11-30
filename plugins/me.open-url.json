@@ -3,6 +3,9 @@
   "repo": "888bik/winshun-open-url",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "search"
+  ],
   "version": "1.2.1",
   "url": "https://github.com/888bik/winshun-open-url/releases/download/v1.2.1/me.open-url-1.2.1.wsplugin",
   "sha256": "26af63515323cc5634ffcf64a391ba0aeb3b86120a17f99a5f96b1b05e0a1dde",

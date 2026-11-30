@@ -2,6 +2,9 @@
   "id": "winshun.web",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
+  "categories": [
+    "search"
+  ],
   "version": "2.0.2",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.web-v2.0.2/winshun.web-2.0.2.wsplugin",
   "sha256": "67a7a1e178ee1507da68cd9204603ee6b20c01648fef9b97a9aeffd8391f6d9c",

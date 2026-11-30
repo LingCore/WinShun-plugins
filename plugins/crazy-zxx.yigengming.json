@@ -2,6 +2,9 @@
   "id": "crazy-zxx.yigengming",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": true,
+  "categories": [
+    "files"
+  ],
   "hosted": true,
   "version": "1.3.0",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/crazy-zxx.yigengming-v1.3.0/crazy-zxx.yigengming-1.3.0.wsplugin",

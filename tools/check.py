@@ -1084,6 +1084,15 @@ def check_entry_fields(r: Report, obj, root: Path) -> None:
     unreviewed = obj.get("review") == "unreviewed-native"
     if "review" in obj and not unreviewed:
         r.error("review 只支持 unreviewed-native；作者不能自行标记已审核或官方")
+    categories = obj.get("categories")
+    if "categories" not in obj:
+        r.warn("没写 categories：Win顺 插件库按分类筛选时，它只出现在“其他”里（可选："
+               + "、".join(registry.CATEGORIES) + "）")
+    elif not (isinstance(categories, list) and 1 <= len(categories) <= registry.MAX_CATEGORIES
+              and all(isinstance(c, str) and c in registry.CATEGORIES for c in categories)
+              and len(set(categories)) == len(categories)):
+        r.error(f"categories 要是 1 到 {registry.MAX_CATEGORIES} 个不重复的分类，从这几个里选："
+                + "、".join(registry.CATEGORIES))
     if "runtime" in obj and not (isinstance(runtime, dict) and set(runtime) == {"mode", "program"} and (
             (runtime["mode"] in ("once", "resident") and isinstance(runtime["program"], str) and (runtime["program"] in ALLOWED_PROGRAMS
                 or (unreviewed and isinstance(runtime["program"], str) and runtime["program"].lower().endswith(".exe") and inside_folder(runtime["program"]))

@@ -3,6 +3,9 @@
   "repo": "w3c0929/winshun-clickthrough",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "windows"
+  ],
   "version": "1.8.3",
   "url": "https://github.com/w3c0929/winshun-clickthrough/releases/download/v1.8.3/w3c0929.clickthrough-1.8.3.wsplugin",
   "sha256": "460373fde6282b938347d31ecdd5b07226a2ffbf1332f77904bf41ba470da2de",

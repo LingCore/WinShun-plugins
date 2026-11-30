@@ -2,6 +2,10 @@
   "id": "winshun.semantic",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
+  "categories": [
+    "search",
+    "ai"
+  ],
   "version": "1.3.0",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.semantic-v1.3.0/winshun.semantic-1.3.0.wsplugin",
   "sha256": "eae4fbc53ae99122ed7803643f9e88068a975500011e6d60f4636853c1377926",

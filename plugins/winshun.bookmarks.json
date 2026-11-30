@@ -2,6 +2,9 @@
   "id": "winshun.bookmarks",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
+  "categories": [
+    "search"
+  ],
   "version": "2.2.2",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.bookmarks-v2.2.2/winshun.bookmarks-2.2.2.wsplugin",
   "sha256": "a59db0c0eb27c0a9616ca86b04e2ce1ba31615ea6967fd2f51165c258e9e8e1b",

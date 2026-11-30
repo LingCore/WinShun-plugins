@@ -87,8 +87,21 @@ OFFICIAL_NATIVE = {
 def official_native(repo: str, plugin_id: str) -> bool:
     return isinstance(repo, str) and isinstance(plugin_id, str) and repo.lower() == REPO.lower() and plugin_id in OFFICIAL_NATIVE
 
+# 插件库的分类（条目的 categories，一到两个）：Win顺 的插件库按它筛选，名字由 Win顺 翻译（PluginGallery.cpp），这里只认这几个
+CATEGORIES = (
+    "images",        # 截图与图片
+    "ai",            # 翻译与 AI
+    "search",        # 搜索
+    "files",         # 文件
+    "windows",       # 窗口与鼠标
+    "system",        # 系统
+    "developer",     # 开发
+    "productivity",  # 效率
+)
+MAX_CATEGORIES = 2
+
 # 条目 plugins/<id>.json 的字段，也是写文件时的顺序
-AUTHOR_KEYS = ("id", "repo", "autoUpdate", "review")  # review 只能显式选择 unreviewed-native
+AUTHOR_KEYS = ("id", "repo", "autoUpdate", "review", "categories")  # review 只能显式选择 unreviewed-native
 MAINTAINER_KEYS = ("bundled", "hosted")     # 只有维护者能改
 GENERATED_KEYS = ("version", "url", "sha256", "size", "name", "description", "author", "license", "homepage",
                   "keywords", "permissions", "runtime", "minWinShun", "releaseDate", "dateAdded")  # 工具生成，不手写

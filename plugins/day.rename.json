@@ -3,6 +3,9 @@
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "files"
+  ],
   "hosted": true,
   "version": "1.1.2",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/day.rename-v1.1.2/day.rename-1.1.2.wsplugin",

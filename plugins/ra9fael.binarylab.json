@@ -3,6 +3,9 @@
   "repo": "ra9fael/winshun-binarylab",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "developer"
+  ],
   "version": "0.5.0",
   "url": "https://github.com/ra9fael/winshun-binarylab/releases/download/qml-v0.5.0/ra9fael.binarylab-0.5.0.wsplugin",
   "sha256": "d1cc39252992de5433d07c8de026d6dacf796187ed15f4504fc106800ec57560",

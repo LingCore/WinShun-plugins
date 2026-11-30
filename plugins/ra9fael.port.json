@@ -3,6 +3,10 @@
   "repo": "ra9fael/winshun-port",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "system",
+    "developer"
+  ],
   "version": "0.1.1",
   "url": "https://github.com/ra9fael/winshun-port/releases/download/v0.1.1/ra9fael.port-0.1.1.wsplugin",
   "sha256": "886b7d4f0f4527b81c6d8ef368a0dc2db4048f8f66f7d8eb1c84f04598b0c1b8",
