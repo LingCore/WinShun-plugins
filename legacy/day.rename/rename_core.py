@@ -5,8 +5,13 @@ import json
 import os
 from pathlib import Path
 import re
+import stat
 import unicodedata
 import uuid
+
+_MOUNT_POINT = 0xA0000003  # IO_REPARSE_TAG_MOUNT_POINT: a directory junction
+_HIDDEN_OR_SYSTEM = stat.FILE_ATTRIBUTE_HIDDEN | stat.FILE_ATTRIBUTE_SYSTEM
+_LIST_FROM = 32  # this many new names in one folder: list it once instead of asking for each
 
 
 class RenameError(Exception):
@@ -33,10 +38,13 @@ def natural_key(value):
                  for s in re.split(r"(\d+)", str(value)))
 
 
+_FORBIDDEN = re.compile(r'[\x00-\x1f<>:"/\\|?*]')
+
+
 def validate_name(name):
     if not name or name in (".", ".."):
         return "名称不能为空"
-    if any(ord(c) < 32 or c in '<>:"/\\|?*' for c in name):
+    if _FORBIDDEN.search(name):
         return "名称含 Windows 不允许的字符"
     if name.endswith((" ", ".")):
         return "名称不能以空格或句点结尾"
@@ -47,8 +55,83 @@ def validate_name(name):
     return ""
 
 
-def split_name(path, extension=False):
-    if path.is_dir() or extension:
+@dataclass(frozen=True)
+class Source:
+    """What the plan needs to know of a source, from one lstat."""
+    error: str = ""
+    is_dir: bool = False
+    link: bool = False
+    identity: tuple = ()
+
+
+def source_facts(path):
+    try:
+        st = os.lstat(path)
+    except FileNotFoundError:
+        return Source("源文件不存在")
+    except OSError:
+        return Source("无法读取源文件信息")
+    link = stat.S_ISLNK(st.st_mode) or getattr(st, "st_reparse_tag", 0) == _MOUNT_POINT
+    return Source(is_dir=stat.S_ISDIR(st.st_mode), link=link, identity=(st.st_dev, st.st_ino))
+
+
+def _facts(path, cache, k):
+    found = cache.get(k)
+    if found is None:
+        found = cache[k] = source_facts(path)
+    return found
+
+
+def folder_files(folder, room, stop=None, found=None):
+    """The files in `folder` and in all its subfolders, folder by folder in
+    name order, at most `room` of them. Hidden and system files (desktop.ini,
+    Thumbs.db) are left out, and so are linked folders (junctions, symbolic
+    links), which would lead out of the folder or round in a circle. `stop`:
+    an Event that ends the walk early; `found`: a list whose first number is
+    kept at the count so far. Returns (files, complete, unreadable folders)."""
+    files, unreadable, pending = [], 0, [Path(folder)]
+    while pending:
+        if stop is not None and stop.is_set():
+            return files, False, unreadable
+        current = pending.pop()
+        try:
+            with os.scandir(current) as listing:
+                entries = sorted(listing, key=lambda e: natural_key(e.name))
+        except OSError:
+            unreadable += 1
+            continue
+        subfolders = []
+        for entry in entries:
+            try:
+                st = entry.stat(follow_symlinks=False)  # from the listing itself on Windows
+            except OSError:
+                continue
+            if getattr(st, "st_file_attributes", 0) & _HIDDEN_OR_SYSTEM:
+                continue
+            if stat.S_ISDIR(st.st_mode):
+                if not entry.is_symlink() and not _junction(entry.path, st):
+                    subfolders.append(Path(entry.path))
+            elif not entry.is_symlink():
+                if len(files) >= room:
+                    return files, False, unreadable
+                files.append(Path(entry.path))
+                if found is not None:
+                    found[0] = len(files)
+        pending.extend(reversed(subfolders))
+    return files, True, unreadable
+
+
+def _junction(path, st):
+    if not getattr(st, "st_file_attributes", 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT:
+        return False  # most folders: no second look
+    try:
+        return os.lstat(path).st_reparse_tag == _MOUNT_POINT  # not OneDrive's placeholders
+    except OSError:
+        return True
+
+
+def split_name(path, extension=False, is_dir=None):
+    if (path.is_dir() if is_dir is None else is_dir) or extension:
         return path.name, ""
     suffix = path.suffix
     return path.name[:-len(suffix)] if suffix else path.name, suffix
@@ -162,54 +245,86 @@ def transform(name, index, mode, options, path=None):
     return name
 
 
-def make_plan(paths, mode, options, manual=None):
+def make_plan(paths, mode, options, manual=None, preview_cache=None):
+    """The new names. `preview_cache`: a dict the preview keeps between
+    refreshes, so the sources are looked at once, not at every keystroke
+    (clear it when they may have changed); execute() checks afresh anyway."""
+    facts = {} if preview_cache is None else preview_cache
     plan = []
     for index, value in enumerate(paths):
         path = Path(os.path.abspath(value))
-        base, suffix = split_name(path, options.get("extension", False))
+        base, suffix = split_name(path, options.get("extension", False), _facts(path, facts, key(path)).is_dir)
         try:
             name = (manual or {}).get(str(path), path.name) if mode in ("manual", "ai") else transform(base, index, mode, options, path) + suffix
             item = Item(path, path.with_name(name)) if not validate_name(name) else Item(path, path, validate_name(name))
         except (ValueError, re.error, OverflowError, IndexError, OSError) as exc:
             item = Item(path, path, "规则无效：" + str(exc))
         plan.append(item)
-    return validate_plan(plan)
+    return validate_plan(plan, preview_cache)
 
 
 def identity(path):
-    stat = Path(path).stat(follow_symlinks=False)
-    return [stat.st_dev, stat.st_ino]
+    st = Path(path).stat(follow_symlinks=False)
+    return [st.st_dev, st.st_ino]
 
 
-def validate_plan(plan):
-    sources = {key(item.source) for item in plan}
+def _taken_names(plan, keys, sources, listing):
+    """Which new names are taken already. One by one, exactly as the rename
+    will find them; for a preview, a folder with many new names is listed
+    once instead (moves still refuse whatever they would overwrite)."""
+    by_folder = {}
+    for index, (_, target) in enumerate(keys):
+        if target not in sources:
+            folder, _, name = target.rpartition("\\")
+            by_folder.setdefault(folder, []).append((index, name))
+    taken = set()
+    for asked in by_folder.values():
+        names = None
+        if listing and len(asked) >= _LIST_FROM:
+            try:
+                with os.scandir(plan[asked[0][0]].target.parent) as entries:
+                    names = {os.path.normcase(e.name).casefold() for e in entries}
+            except OSError:
+                names = None
+        for index, name in asked:
+            if (name in names) if names is not None else os.path.lexists(plan[index].target):
+                taken.add(index)
+    return taken
+
+
+def validate_plan(plan, preview_cache=None):
+    facts = {} if preview_cache is None else preview_cache
+    keys = [(key(item.source), key(item.target)) for item in plan]
+    looked = [_facts(item.source, facts, source) for item, (source, _) in zip(plan, keys)]
+    sources = {source for source, _ in keys}
+    # Only a folder (or what can't be read) can hold another source.
+    holders = {k for (k, _), source in zip(keys, looked) if source.is_dir or source.error or source.link}
+    taken = _taken_names(plan, keys, sources, listing=preview_cache is not None)
     targets, ids = {}, {}
-    for item in plan:
+    for index, (item, source, (source_key, target)) in enumerate(zip(plan, looked, keys)):
         item.error = item.error or validate_name(item.target.name)
-        try:
-            if not item.source.exists():
-                item.error = "源文件不存在"
-            elif item.source.is_symlink() or item.source.is_junction():
-                item.error = "暂不支持符号链接或目录联接"
-            else:
-                ident = tuple(identity(item.source))
-                if ident in ids:
-                    item.error = ids[ident].error = "重复文件或硬链接，请只保留一个"
-                ids[ident] = item
-        except OSError:
-            item.error = "无法读取源文件信息"
-        if item.target.parent != item.source.parent:
+        if source.error:
+            item.error = source.error
+        elif source.link:
+            item.error = "暂不支持符号链接或目录联接"
+        else:
+            if source.identity in ids:
+                item.error = ids[source.identity].error = "重复文件或硬链接，请只保留一个"
+            ids[source.identity] = item
+        if target.rpartition("\\")[0] != source_key.rpartition("\\")[0]:
             item.error = "只能修改名称，不能移动文件"
-        target = key(item.target)
         if target in targets:
             item.error = targets[target].error = "多个项目产生相同名称"
         targets[target] = item
-        if os.path.lexists(item.target) and target not in sources:
+        if index in taken:
             item.error = "目标名称已存在"
-        for parent in item.source.parents:
-            if key(parent) in sources:
+        if holders:
+            folder = source_key.rpartition("\\")[0]
+            while folder and folder not in holders:
+                parent = folder.rpartition("\\")[0]
+                folder = parent if parent != folder and "\\" in folder else ""
+            if folder:
                 item.error = "不能同时重命名父文件夹及其内部项目"
-                break
     return plan
 
 

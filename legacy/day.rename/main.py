@@ -18,10 +18,13 @@ from native_files import NativeFiles
 from rename_icons import icon
 from rename_widgets import FlatEntry, PromptBox, CleanTextbox, LabeledMenu
 from rename_protocol import serve
-from rename_core import RenameError, execute, key, make_plan, natural_key, restore, split_name
+from rename_core import (RenameError, execute, folder_files, key, make_plan, natural_key, restore, source_facts,
+                         split_name)
 
 BG, WHITE, INK, MUTED, ACCENT = "#F5F6F8", "#FCFDFE", "#283445", "#697586", "#586ADB"
 MODES = {"查找替换": "replace", "智能重命名": "smart", "插入内容": "insert", "自动编号": "number", "手动编辑": "manual"}
+MAX_ITEMS = 20000  # one batch; the previews stay quick (each source is looked at once, rename_core.make_plan)
+MAX_AI_ITEMS = 200
 NUMBER_TYPES = ["阿拉伯数字", "中文小写数字", "中文大写数字", "英文小写字母", "英文大写字母"]
 
 
@@ -44,12 +47,14 @@ class RenameApp:
         ctk.set_appearance_mode("light")
         self.root, self.standalone = root, standalone
         self.paths, self.plan, self.manual, self.ai_preview = [], [], {}, None
+        self.facts = {}  # what each source is, looked at once for the previews (rename_core.make_plan)
         self.insertion = {}
         self.next_insertion = 0
         self.events = queue.Queue()
         self.settings = {}
         self.generation = 0
         self.busy = False
+        self.walk = None  # reading folders for their files: (stop event, [count found])
         self.pending = None
         self.native = None
         self.settings_window = None
@@ -248,6 +253,10 @@ class RenameApp:
         self.status_label = self.label(status_row, "", 12, MUTED)
         self.status_label.configure(textvariable=self.status)
         self.status_label.pack(side="left")
+        # Shown while the list has folders: their files, every level down, in their place.
+        self.folder_link = ctk.CTkButton(status_row, text="", command=self.folder_link_clicked, width=0, height=22,
+                                         corner_radius=6, border_width=0, fg_color="transparent", hover_color="#E8EBF8",
+                                         text_color=ACCENT, font=("Microsoft YaHei UI", 12), cursor="hand2")
         self.count_label = self.label(status_row, "", 12, MUTED)
         self.count_label.configure(textvariable=self.count)
         self.count_label.pack(side="right")
@@ -452,7 +461,7 @@ class RenameApp:
         manual = self.manual
         if mode == "smart" and self.smart_view.get() == "AI 命名":
             mode, manual = "ai", self.ai_preview or {}
-        self.plan = make_plan(self.paths, mode, self.options(), manual)
+        self.plan = make_plan(self.paths, mode, self.options(), manual, self.facts)
         children = self.tree.get_children()
         if children:
             self.tree.delete(*children)
@@ -477,6 +486,7 @@ class RenameApp:
         self.undo_button.configure(state="normal" if self.journal.exists() and not self.busy else "disabled")
         if errors:
             self.status.set(f"{errors} 项需要处理，修正红色行后执行")
+        self.update_folder_link()
 
     def add_paths(self, paths):
         known = {key(p) for p in self.paths}
@@ -484,8 +494,8 @@ class RenameApp:
         for value in paths:
             path = Path(os.path.abspath(value))
             if key(path) not in known and os.path.lexists(path):
-                if len(self.paths) >= 5000:
-                    self.status.set("每批最多 5000 项")
+                if len(self.paths) >= MAX_ITEMS:
+                    self.status.set(f"每批最多 {MAX_ITEMS} 项")
                     break
                 self.paths.append(path)
                 self.insertion[key(path)] = self.next_insertion
@@ -507,9 +517,108 @@ class RenameApp:
         self.add_paths(filedialog.askopenfilenames(parent=self.root, title="添加要重命名的文件"))
 
     def add_folder(self):
-        path = filedialog.askdirectory(parent=self.root, title="添加文件夹本身（不递归添加内容）")
+        path = filedialog.askdirectory(parent=self.root, title="添加文件夹")
         if path:
             self.add_paths([path])
+
+    def folders(self):
+        """The folder rows (what the last preview found the sources to be)."""
+        return [p for p in self.paths if (f := self.facts.get(key(p))) is not None and f.is_dir and not f.link]
+
+    def update_folder_link(self):
+        if self.walk is not None:
+            self.folder_link.configure(text="停止")
+        elif self.folders():
+            self.folder_link.configure(text="换成文件夹里的文件（含子文件夹）")
+        else:
+            self.folder_link.pack_forget()
+            return
+        if not self.folder_link.winfo_manager():
+            self.folder_link.pack(side="left", padx=(8, 0))
+
+    def folder_link_clicked(self):
+        if self.walk is not None:
+            self.walk[0].set()
+        else:
+            self.expand_folders()
+
+    def expand_folders(self):
+        """Puts in place of each folder row the files in it and in its
+        subfolders (on a thread: a big tree takes a while). The files are
+        looked at there too, so the preview after needs no disk."""
+        folders = self.folders()
+        if self.busy or not folders:
+            return
+        wanted = {key(p) for p in folders}
+        room = MAX_ITEMS - sum(key(p) not in wanted for p in self.paths)
+        if room <= 0:
+            self.status.set(f"每批最多 {MAX_ITEMS} 项，先移除一些文件再换")
+            return
+        stop, found = threading.Event(), [0]
+        self.walk = (stop, found)
+        self.busy = True
+        self.status.set("正在读取文件夹里的文件…")
+        self.refresh()
+
+        def work():
+            by_folder, seen, facts, unreadable, complete = {}, set(), {}, 0, True
+            for folder in folders:
+                files, done, missed = folder_files(folder, room - len(seen), stop)
+                unreadable += missed
+                complete = complete and done
+                kept = by_folder[key(folder)] = []
+                for path in files:  # a folder and its subfolder both in the list: each file once
+                    k = key(path)
+                    if k not in seen:
+                        seen.add(k)
+                        kept.append(path)
+                        facts[k] = source_facts(path)
+                        found[0] = len(seen)
+                if not done:
+                    break
+            self.events.put(("folders", (stop.is_set(), by_folder, facts, complete, unreadable)))
+
+        threading.Thread(target=work, daemon=True).start()
+
+    def folders_read(self, stopped, by_folder, facts, complete, unreadable):
+        self.walk = None
+        self.busy = False
+        if stopped:
+            self.status.set("已停止，列表没有变化")
+            self.refresh()
+            return
+        known = {key(p) for p in self.paths}
+        if not known.intersection(by_folder):
+            self.status.set("这些文件夹已经不在列表里了")
+            self.refresh()
+            return
+        paths, added, replaced = [], 0, 0
+        for path in self.paths:
+            files = by_folder.get(key(path))
+            if not files:  # not read, or nothing in it to rename: the row stays
+                paths.append(path)
+                continue
+            replaced += 1
+            for file in files:
+                k = key(file)
+                if k not in known:
+                    known.add(k)
+                    paths.append(file)
+                    added += 1
+        self.paths = paths
+        self.insertion = {key(p): n for n, p in enumerate(paths)}
+        self.next_insertion = len(paths)
+        self.facts.update(facts)
+        self.sort_files()
+        if not replaced:
+            message = "文件夹里没有可改名的文件（隐藏和系统文件不算）"
+        else:
+            message = f"已换成 {replaced} 个文件夹里的 {added} 个文件"
+            if not complete:
+                message += f" · 每批最多 {MAX_ITEMS} 项，其余的没有加入"
+        if unreadable:
+            message += f" · {unreadable} 个文件夹打不开，已跳过"
+        self.status.set(message)
 
     def paste(self, _=None):
         focused = self.root.focus_get()
@@ -634,8 +743,8 @@ class RenameApp:
         if getattr(self, "worker", None) and self.worker.is_alive():
             self.status.set("上一 AI 请求仍在结束，请稍后重试")
             return
-        if len(self.paths) > 200:
-            self.status.set("AI 命名每批最多 200 项，本地规则最多 5000 项")
+        if len(self.paths) > MAX_AI_ITEMS:
+            self.status.set(f"AI 命名每批最多 {MAX_AI_ITEMS} 项，本地规则最多 {MAX_ITEMS} 项")
             return
         instruction = self.ai_instruction.get().strip()
         if not instruction:
@@ -661,11 +770,13 @@ class RenameApp:
     def apply_names(self):
         if self.busy:
             return
+        self.facts.clear()
         self.refresh()
         if any(i.error for i in self.plan) or not any(i.changed for i in self.plan):
             return
         try:
             count = execute(self.plan, self.journal)
+            self.facts.clear()
             self.insertion = {key(i.target): self.insertion.get(key(i.source), n) for n, i in enumerate(self.plan)}
             self.paths = [i.target for i in self.plan]
             self.manual.clear()
@@ -678,6 +789,7 @@ class RenameApp:
             self.status.set(f"已重命名 {count} 项 · 可撤销上次批次")
         except Exception as exc:
             self.status.set(str(exc))
+            self.facts.clear()
             self.refresh()
             messagebox.showerror("重命名未完成", str(exc), parent=self.root)
 
@@ -687,6 +799,7 @@ class RenameApp:
         try:
             record = json.loads(self.journal.read_text(encoding="utf-8"))
             count = restore(self.journal)
+            self.facts.clear()
             mapping = {key(e["target"]): Path(e["original"]) for e in record["entries"]}
             self.insertion = {key(mapping.get(key(p), p)): self.insertion.get(key(p), n) for n, p in enumerate(self.paths)}
             self.paths = [mapping.get(key(p), p) for p in self.paths]
@@ -697,6 +810,7 @@ class RenameApp:
             self.status.set(f"已恢复 {count} 项原名称")
         except Exception as exc:
             self.status.set(str(exc))
+            self.facts.clear()
             messagebox.showerror("无法恢复", str(exc), parent=self.root)
 
     def open_settings(self):
@@ -751,6 +865,7 @@ class RenameApp:
         self.root.focus_force()
         if self.journal.exists():
             self.status.set("存在上次批次记录，可点击撤销 / 恢复")
+        self.facts.clear()  # the files may have changed while the window was hidden
         self.refresh()
 
     def close(self):
@@ -780,6 +895,8 @@ class RenameApp:
                     self.journal = Path(value) / "last-rename.json"
                 elif event == "files":
                     self.add_paths(value)
+                elif event == "folders":
+                    self.folders_read(*value)
                 elif event == "error":
                     self.status.set(value)
                 elif event == "ai":
@@ -801,6 +918,8 @@ class RenameApp:
                     return
         except queue.Empty:
             pass
+        if self.walk is not None and self.walk[1][0]:
+            self.status.set(f"正在读取文件夹里的文件… 已找到 {self.walk[1][0]} 个")
         self.root.after(70, self.poll)
 
 
