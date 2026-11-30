@@ -2,10 +2,10 @@
   "id": "winshun.devtools",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
-  "version": "1.0.13",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.13/winshun.devtools-1.0.13.wsplugin",
-  "sha256": "f855ee2537bf70caab2b39665dd72fe17a3cc2e8d59275d21bbc4b96bac8f39a",
-  "size": 1076414,
+  "version": "1.0.14",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.14/winshun.devtools-1.0.14.wsplugin",
+  "sha256": "4ebc0609a2b77ce63cdb1b6cd6afda3445cc3f8c4f7c0a60a6e471ae6c77af8f",
+  "size": 1076412,
   "name": {
     "en": "Developer tools",
     "zh": "开发工具"
@@ -30,11 +30,11 @@
     "mode": "resident",
     "program": "WinShunDevTools.exe"
   },
-  "minWinShun": "0.55.0",
-  "releaseDate": "2026-11-29T14:42:51Z",
+  "minWinShun": "0.56.0",
+  "releaseDate": "2026-11-30T06:43:57Z",
   "dateAdded": "2026-11-18T10:12:26Z",
   "notes": {
-    "zh": "在开发工具窗口里读取某些程序复制的文字时不再闪退（#513）。用 Win顺 0.55.0 的共用代码重新编译。权限不变。",
-    "en": "Text some programs copy no longer crashes the Developer tools window when read (#513). Rebuilt with WinShun 0.55.0's shared code. Permissions unchanged."
+    "zh": "用 Win顺 0.56.0 的共用代码重新编译（剪贴板历史、索引、搜索），要先把 Win顺 更新到 0.56.0。权限不变。",
+    "en": "Rebuilt with WinShun 0.56.0's shared code (clipboard history, index, search), which it needs first. Permissions unchanged."
   }
 }

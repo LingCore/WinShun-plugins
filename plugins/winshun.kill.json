@@ -3,10 +3,10 @@
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
   "bundled": true,
-  "version": "1.0.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.kill-v1.0.0/winshun.kill-1.0.0.wsplugin",
-  "sha256": "734f9f05bd114f871f7a86d665f9b181731d247750c4e4f80ac6780c354a833f",
-  "size": 23410,
+  "version": "2.0.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.kill-v2.0.0/winshun.kill-2.0.0.wsplugin",
+  "sha256": "095bfb03d9d26e9164aea7af9220d8b61e98104f27ce30acb4c84070aa5cddfc",
+  "size": 197089,
   "name": {
     "zh": "结束进程",
     "en": "Kill process"
@@ -23,13 +23,18 @@
     "jc"
   ],
   "permissions": [
-    "processes"
+    "ui",
+    "elevated"
   ],
   "runtime": {
     "mode": "resident",
-    "program": "powershell"
+    "program": "WinShunKill.exe"
   },
-  "minWinShun": "",
-  "releaseDate": "2026-10-23T09:12:40Z",
-  "dateAdded": "2026-10-23T09:12:40Z"
+  "minWinShun": "0.23.0",
+  "releaseDate": "2026-11-30T06:44:09Z",
+  "dateAdded": "2026-10-23T09:12:40Z",
+  "notes": {
+    "zh": "改成 C++（#517）：自己以管理员身份打开的程序直接能结束；Win顺 以管理员身份运行时，系统服务和别的用户的进程也能结束；结束不了的会说为什么。还能按窗口标题和程序说明找（`kill 记事本`），`Ctrl+Enter` 连同它开的子进程一起结束，系统关键进程从不结束。随 Win顺 0.56.0 的安装包一起更新。权限改为“跟随 Win顺 的管理员权限”（elevated）和“打开自己的窗口、切换前台”（ui，用来读其他窗口的标题），不再要“启动程序”。",
+    "en": "Rewritten in C++ (#517): it ends your own programs run as administrator, and services and other users' processes too while WinShun runs as administrator, and says why when it cannot. It finds a process by its window title and its program's description too (`kill notepad`), `Ctrl+Enter` ends it with the processes it started, and critical system processes are never ended. It comes with the WinShun 0.56.0 installer. Permissions are now Follow WinShun's administrator rights (elevated) and ui (to read other windows' titles); it no longer asks to start programs."
+  }
 }

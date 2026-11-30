@@ -42,6 +42,7 @@ OFFICIAL_NATIVE = {
     "winshun.explorer-tabs": ("WinShunExplorerTabs.exe", (), "explorer-tabs-plugin"),
     "winshun.expander": ("WinShunExpander.exe", (), "expander-plugin"),
     "winshun.gestures": ("WinShunGestures.exe", ("WinShunGesturesEditor.dll",), "gestures-plugin"),
+    "winshun.kill": ("WinShunKill.exe", (), "kill-plugin"),  # bundled with Win顺; C++ since 2.0.0
     "winshun.localmodel": ("WinShunLocalModel.exe", (  # llama.cpp's llama-server (Vulkan build) and its runtime
         "llama/ggml-base.dll",
         "llama/ggml-cpu-alderlake.dll",
