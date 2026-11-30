@@ -8,6 +8,7 @@
   python tools/index.py --readmes DIR       DIR 里有 readme-<id>-<version>.md（tools/readmes.py 取出来的）的插件，
                                             加上 readme（网址）和 readmeSha256：Win顺 的插件库用它显示“说明”
   python tools/index.py --stats FILE        FILE 是 tools/stats.py 写的 {id: 次数}：有数的插件加上 installs
+                                            在 GitHub Actions 里没给 --stats 时，自己照 tools/stats.py 估一遍
 
 index.json 只加字段、不改已有的：旧版 Win顺（0.14、0.15）不认识的字段会忽略，网址也一直是
 index 这个 Release 上的 index.json。条目里有 notes（这个版本的更新说明 {zh, en}）、categories（分类）的，原样加上。
@@ -18,6 +19,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -26,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))  # python -I 不会自�
 import check  # noqa: E402
 import readmes  # noqa: E402
 import registry  # noqa: E402
+import stats  # noqa: E402
 from build import pick  # noqa: E402
 
 README_START = "<!-- plugins:start -->"
@@ -221,6 +224,12 @@ def main() -> int:
             installs = read_stats(Path(args.stats))
         except (OSError, ValueError) as ex:
             print(f"警告：没读到安装量 {args.stats}（{ex}），这次的 index.json 不写 installs")
+    elif os.environ.get("GITHUB_ACTIONS") == "true":
+        # publish.yml 和 updater.yml 不给 --stats（改工作流文件要令牌有 workflow 权限）：发布时在这里估。
+        installs, problems = stats.live_counts(root)
+        for text in problems:
+            print("警告：" + text)
+        print(f"估了 {len(installs)} 个插件的安装量")
     index = build_index(root, Path(args.readmes) if args.readmes else None, installs)
     if index is None:
         return 1

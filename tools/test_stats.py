@@ -4,6 +4,7 @@
 """
 import argparse
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -110,6 +111,55 @@ class IndexFields(unittest.TestCase):
         new = {"schema": 1, "plugins": [index.item_of(e, installs=12)]}
         problems, _ = index.compare(old, new)
         self.assertEqual(problems, [])
+
+
+class LiveCounts(unittest.TestCase):
+    """index.py in GitHub Actions estimates by itself, the published index.json giving the previous counts."""
+
+    entries = [{"id": "a.one", "repo": "x/one"}, {"id": "a.two", "repo": "x/two"},
+               {"id": "a.three", "repo": "x/one", "bundled": True}]
+
+    def test_a_repository_not_answering_keeps_the_published_count(self):
+        live = json.dumps({"plugins": [{"id": "a.two", "installs": 17}, {"id": "a.one", "installs": 2}]}).encode()
+
+        def releases_of(repo):
+            if repo == "x/two":
+                raise registry.FetchError("HTTP 403")
+            return [release(asset("a.one-1.0.0.wsplugin", 5))]
+
+        with patch.object(stats, "load_entries", return_value=self.entries):
+            counts, problems = stats.live_counts(Path("."), fetch=lambda url: live, releases_of=releases_of)
+        self.assertEqual(counts, {"a.one": 5, "a.two": 17})
+        self.assertEqual(len(problems), 1)
+
+    def test_no_published_index(self):
+        def fetch(url):
+            raise registry.FetchError("HTTP 404")
+
+        with patch.object(stats, "load_entries", return_value=self.entries):
+            counts, problems = stats.live_counts(Path("."), fetch=fetch,
+                                                 releases_of=lambda repo: [release(asset("a.one-1.0.0.wsplugin", 5))])
+        self.assertEqual(counts, {"a.one": 5})
+        self.assertIn("index.json", problems[0])
+
+    def test_index_estimates_only_in_actions_and_only_without_stats(self):
+        seen = []
+
+        def build(root, readme_dir=None, installs=None):
+            seen.append(installs)
+            return None  # main stops there
+
+        with tempfile.TemporaryDirectory() as tmp, patch.object(index, "build_index", build), \
+                patch.object(stats, "live_counts", return_value=({"a.one": 3}, [])):
+            stats_file = Path(tmp) / "stats.json"
+            stats_file.write_text(json.dumps({"a.one": 9}), encoding="utf-8")
+            for actions, argv in ((True, []), (False, []), (True, ["--stats", str(stats_file)])):
+                with patch.dict(os.environ, {"GITHUB_ACTIONS": "true"} if actions else {}), \
+                        patch.object(sys, "argv", ["index.py", "--out", tmp] + argv):
+                    if not actions:
+                        os.environ.pop("GITHUB_ACTIONS", None)
+                    self.assertEqual(index.main(), 1)
+        self.assertEqual(seen, [{"a.one": 3}, None, {"a.one": 9}])
 
 
 class Categories(unittest.TestCase):

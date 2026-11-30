@@ -79,6 +79,23 @@ def load_entries(root: Path) -> list[dict]:
     return [registry.load_json(path) for path in sorted((root / "plugins").glob("*.json"))]
 
 
+LIVE_INDEX = f"https://github.com/{registry.REPO}/releases/download/index/index.json"
+
+
+def live_counts(root: Path, fetch: Callable[[str], bytes] = registry.fetch,
+                releases_of: Callable[[str], list[dict]] = registry.releases) -> tuple[dict[str, int], list[str]]:
+    """像 --previous 那样估，“上一次的数”取自网上已发布的 index.json（index.py 在 GitHub Actions 里用它）。"""
+    previous: dict[str, int] = {}
+    problems: list[str] = []
+    try:
+        data = json.loads(fetch(LIVE_INDEX).decode("utf-8-sig"))
+        previous = previous_counts(data if isinstance(data, dict) else None)
+    except (registry.FetchError, ValueError) as ex:
+        problems.append(f"没取到已发布的 index.json（{ex}），查不到的仓库这次没有安装量")
+    counts, more = collect(load_entries(root), releases_of, previous)
+    return counts, problems + more
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="按 GitHub Release 上包的下载次数估算每个插件装了多少次")
     ap.add_argument("--out", metavar="FILE", help="写到这个文件（{id: 次数}）；不给就只打印")
