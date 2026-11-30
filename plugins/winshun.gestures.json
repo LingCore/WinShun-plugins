@@ -2,10 +2,10 @@
   "id": "winshun.gestures",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
-  "version": "2.3.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.3.1/winshun.gestures-2.3.1.wsplugin",
-  "sha256": "6e5cd1d7a144c1c442695f97326e9b2542fe05be913fa23a3e72ac48dd854363",
-  "size": 1530640,
+  "version": "2.3.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.3.2/winshun.gestures-2.3.2.wsplugin",
+  "sha256": "5de91236695fa16037183eacbb32f26fee95d09f33d45156a80b324452447574",
+  "size": 1533766,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -34,10 +34,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-11-29T14:42:57Z",
+  "releaseDate": "2026-11-30T06:44:04Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "在手势设置窗口里读取某些程序复制的文字时不再闪退（#513）。权限不变。",
-    "en": "Text some programs copy no longer crashes the gesture settings window when read (#513). Permissions unchanged."
+    "zh": "设置窗口里画板滚到标签页下面时，标签页点不了，已修好。用 Win顺 0.56.0 的共用代码重新编译。权限不变。",
+    "en": "The settings window's tabs work again when the drawing pad is scrolled under them. Rebuilt with WinShun 0.56.0's shared code. Permissions unchanged."
   }
 }
