@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.47",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.47/winshun.capture-1.1.47.wsplugin",
-  "sha256": "6ded4a9786b770caa3d57b9fe15a3bb7e21832a7e8591cf2966be002ad204bcb",
-  "size": 11406567,
+  "version": "1.1.48",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.48/winshun.capture-1.1.48.wsplugin",
+  "sha256": "5232ef99984cd9367f47e98bc593dbca0fe6f5cd768b4e57d38fb2b56fe8f653",
+  "size": 11409369,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-11-30T09:29:45Z",
+  "releaseDate": "2026-11-30T12:17:34Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "Win顺 0.57.0 起，Win顺 以管理员身份运行时插件直接从自己的文件夹以管理员身份运行，不用再在插件卡片上确认，也不再复制一份到别处；用 Win顺 0.57.0 的共用代码重新编译。权限不变。",
-    "en": "With WinShun 0.57.0 or later, the plugin runs as administrator straight from its own folder whenever WinShun does, with no confirming on its card and no copy kept elsewhere; rebuilt with WinShun 0.57.0's shared code. Permissions unchanged."
+    "zh": "长截图自动滚动不再提前停下（#523）：很宽的页面以前拼到两万多行就碰到内存上限，现在按原始分辨率接着拼到页底，放不下的部分存在系统临时文件夹；真到了上限，面板会说明，点“完成”保留已截取的部分。贴图阴影的四个角向外逐渐变淡，不再发硬（#524）。权限不变。",
+    "en": "Auto-scroll in a long screenshot no longer stops early (#523): a wide page used to hit the memory limit at some twenty thousand rows, and now goes on at full resolution to the bottom, what does not fit kept in the system's temporary folder; a real limit is shown on the panel, and Done keeps what was taken. Pin shadows fade out evenly round the corners instead of ending hard (#524). Permissions unchanged."
   }
 }
