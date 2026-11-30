@@ -3,6 +3,9 @@
   "repo": "ra9fael/winshun-rename",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "files"
+  ],
   "version": "0.5.2",
   "url": "https://github.com/ra9fael/winshun-rename/releases/download/v0.5.2/ra9fael.rename-0.5.2.wsplugin",
   "sha256": "177ebb2a43704697f5946754ff34f100b42ea8e33ab2a88e20b6d82d1b5fa05b",

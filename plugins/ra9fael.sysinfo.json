@@ -3,6 +3,9 @@
   "repo": "ra9fael/ra9fael.sysinfo",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "system"
+  ],
   "version": "1.6.5",
   "url": "https://github.com/ra9fael/ra9fael.sysinfo/releases/download/1.6.5/ra9fael.sysinfo-1.6.5.wsplugin",
   "sha256": "8fc1ee85218fcc52d28620c9fbffefd0efa0f50710532728df923ea991d5f6e2",

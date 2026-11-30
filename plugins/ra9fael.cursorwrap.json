@@ -3,6 +3,9 @@
   "repo": "ra9fael/winshun-cursorwrap",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "windows"
+  ],
   "version": "1.2.0",
   "url": "https://github.com/ra9fael/winshun-cursorwrap/releases/download/v1.2.0/ra9fael.cursorwrap-1.2.0.wsplugin",
   "sha256": "9f5c335e985b075cf0b749828001bfb1f0225bf6945d77cda243193b808f588d",

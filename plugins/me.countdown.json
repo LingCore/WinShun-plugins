@@ -3,6 +3,9 @@
   "repo": "888bik/winshun-countdown",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "productivity"
+  ],
   "version": "1.3.0",
   "url": "https://github.com/888bik/winshun-countdown/releases/download/v1.3.0/me.countdown-1.3.0.wsplugin",
   "sha256": "ce1e36f1e79df89e3682866938b563162c11e2ce50515cfd6ef7dde255d36809",
