@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import sys
 import tempfile
+import threading
 import unittest
 from unittest.mock import patch
 
@@ -27,6 +28,65 @@ class RenameTests(unittest.TestCase):
         path = self.root / name
         path.write_text(content or name, encoding="utf-8")
         return path
+
+    def tree(self):
+        """a/{1,2,10}.txt, a/sub/x.txt, a/sub/deeper/y.txt, a/sub2/z.txt, a hidden file and a desktop.ini."""
+        folder = self.root / "a"
+        for name in ("10.txt", "2.txt", "1.txt", "sub/x.txt", "sub/deeper/y.txt", "sub2/z.txt", "hidden.txt", "desktop.ini"):
+            path = folder / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(name, encoding="utf-8")
+        import ctypes
+        ctypes.windll.kernel32.SetFileAttributesW(str(folder / "hidden.txt"), 0x2)  # FILE_ATTRIBUTE_HIDDEN
+        ctypes.windll.kernel32.SetFileAttributesW(str(folder / "desktop.ini"), 0x6)  # HIDDEN | SYSTEM
+        return folder
+
+    def test_folder_files_walks_every_level_in_name_order(self):
+        folder = self.tree()
+        files, complete, unreadable = core.folder_files(folder, 100)
+        self.assertEqual([p.relative_to(folder).as_posix() for p in files],
+                         ["1.txt", "2.txt", "10.txt", "sub/x.txt", "sub/deeper/y.txt", "sub2/z.txt"])
+        self.assertEqual((complete, unreadable), (True, 0))
+
+    def test_folder_files_stops_at_room_and_when_asked(self):
+        folder = self.tree()
+        files, complete, _ = core.folder_files(folder, 2)
+        self.assertEqual([p.name for p in files], ["1.txt", "2.txt"])
+        self.assertFalse(complete)
+        stop, found = threading.Event(), [0]
+        stop.set()
+        self.assertEqual(core.folder_files(folder, 100, stop, found), ([], False, 0))
+        files, _, _ = core.folder_files(folder, 100, None, found)
+        self.assertEqual(found, [len(files)])
+
+    def test_folder_files_does_not_enter_linked_folders(self):
+        folder = self.tree()
+        real = core._junction
+        with patch.object(core, "_junction", side_effect=lambda path, st: Path(path).name == "sub" or real(path, st)):
+            files, _, _ = core.folder_files(folder, 100)
+        self.assertEqual([p.relative_to(folder).as_posix() for p in files], ["1.txt", "2.txt", "10.txt", "sub2/z.txt"])
+        plain = (folder / "sub").stat()
+        with patch.object(core.os, "lstat", side_effect=AssertionError("a plain folder needs no second look")):
+            self.assertFalse(core._junction(str(folder / "sub"), plain))
+
+    def test_preview_cache_looks_at_each_source_once(self):
+        paths = [self.file(f"f{i}.txt") for i in range(5)]
+        cache = {}
+        with patch.object(core, "source_facts", wraps=core.source_facts) as looked:
+            core.make_plan(paths, "insert", {"text": "a-"}, None, cache)
+            core.make_plan(paths, "insert", {"text": "b-"}, None, cache)
+        self.assertEqual(looked.call_count, 5)
+        paths[0].unlink()
+        self.assertEqual(core.make_plan(paths, "insert", {"text": "c-"})[0].error, "源文件不存在")  # no cache: afresh
+
+    def test_many_new_names_in_one_folder_are_checked_by_one_listing(self):
+        paths = [self.file(f"f{i:02d}.txt") for i in range(40)]
+        self.file("NEW-F03.TXT")  # taken, in other letters' case
+        for cache in ({}, None):  # the preview's listing, and execute's one by one
+            with self.subTest(listing=cache is not None):
+                plan = core.make_plan(paths, "insert", {"text": "new-"}, None, cache)
+                self.assertEqual([i.source.name for i in plan if i.error], ["f03.txt"])
+                self.assertEqual(plan[3].error, "目标名称已存在")
 
     def test_rules_and_extension_preservation(self):
         a, b = self.file("报告 01.txt"), self.file("报告 02.txt")

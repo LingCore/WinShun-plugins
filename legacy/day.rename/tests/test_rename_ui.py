@@ -3,6 +3,7 @@ import os
 from pathlib import Path
 import sys
 import tempfile
+import time
 import unittest
 from unittest.mock import patch
 
@@ -34,6 +35,74 @@ class RenameUiTests(unittest.TestCase):
         path.write_text(name, encoding="utf-8")
         self.app.add_paths([path])
         return path
+
+    def photos(self, *names):
+        folder = self.folder / "photos"
+        for name in names:
+            path = folder / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(name, encoding="utf-8")
+        return folder
+
+    def wait_for_walk(self):
+        deadline = time.monotonic() + 10
+        while self.app.walk is not None:
+            self.assertLess(time.monotonic(), deadline, "the folders were not read")
+            self.root.update()
+            time.sleep(0.02)
+
+    def test_folder_rows_offer_their_files_every_level_down(self):
+        loose = self.add("loose.txt")
+        folder = self.photos("b.jpg", "a.jpg", "2024/c.jpg", "2024/06/d.jpg")
+        self.app.add_paths([folder])
+        self.assertTrue(self.app.folder_link.winfo_manager())
+        self.assertEqual(self.app.folder_link.cget("text"), "换成文件夹里的文件（含子文件夹）")
+        self.app.folder_link_clicked()
+        self.wait_for_walk()
+        self.assertEqual(sorted(p.relative_to(self.folder).as_posix() for p in self.app.paths),
+                         ["loose.txt", "photos/2024/06/d.jpg", "photos/2024/c.jpg", "photos/a.jpg", "photos/b.jpg"])
+        self.assertIn(loose, self.app.paths)
+        self.assertEqual(self.app.status.get(), "已换成 1 个文件夹里的 4 个文件")
+        self.assertFalse(self.app.folder_link.winfo_manager())  # no folder rows left
+        self.assertFalse(self.app.busy)
+        self.app.select_mode("插入内容")
+        self.app.insert_text.set("x-")
+        self.app.refresh()
+        self.assertTrue(all(i.changed and not i.error for i in self.app.plan))
+
+    def test_stopping_the_walk_leaves_the_list_alone(self):
+        folder = self.photos("a.jpg")
+        self.app.add_paths([folder])
+
+        def slow(folder, room, stop=None, found=None):
+            stop.wait(10)
+            return [folder / "a.jpg"], False, 0
+        with patch.object(ui, "folder_files", side_effect=slow):
+            self.app.folder_link_clicked()
+            self.assertEqual(self.app.folder_link.cget("text"), "停止")
+            self.assertEqual(str(self.app.execute_button.cget("state")), "disabled")
+            self.app.folder_link_clicked()
+            self.wait_for_walk()
+        self.assertEqual(self.app.paths, [folder])
+        self.assertEqual(self.app.status.get(), "已停止，列表没有变化")
+
+    def test_walk_keeps_to_the_batch_limit(self):
+        folder = self.photos(*(f"{i}.jpg" for i in range(5)))
+        self.app.add_paths([folder])
+        with patch.object(ui, "MAX_ITEMS", 3):
+            self.app.expand_folders()
+            self.wait_for_walk()
+        self.assertEqual([p.name for p in self.app.paths], ["0.jpg", "1.jpg", "2.jpg"])
+        self.assertEqual(self.app.status.get(), "已换成 1 个文件夹里的 3 个文件 · 每批最多 3 项，其余的没有加入")
+
+    def test_empty_folder_stays_a_row(self):
+        folder = self.photos()
+        folder.mkdir()
+        self.app.add_paths([folder])
+        self.app.expand_folders()
+        self.wait_for_walk()
+        self.assertEqual(self.app.paths, [folder])
+        self.assertEqual(self.app.status.get(), "文件夹里没有可改名的文件（隐藏和系统文件不算）")
 
     def test_preview_is_local_and_does_not_rename(self):
         path = self.add("old.txt")
@@ -123,6 +192,7 @@ class RenameUiTests(unittest.TestCase):
     @unittest.skipUnless(os.environ.get("WINSHUN_VISIBLE_LAYOUT_TEST") == "1", "Visible DPI test is opt-in to avoid disturbing the desktop")
     def test_footer_fits_minimum_window_at_common_scaling(self):
         self.add("layout-test.txt")
+        self.app.add_paths([self.photos("a.jpg")])  # a folder row: the status line offers its files
         self.root.deiconify()
         try:
             for scale in (1, 1.5, 2):
@@ -136,11 +206,14 @@ class RenameUiTests(unittest.TestCase):
                     self.root.after(500, lambda: (self.root.deiconify(), self.root.geometry("940x620"), settled.set(True)))
                     self.root.wait_variable(settled)
                     self.root.update()
-                    for widget in (self.app.execute_button, self.app.undo_button, self.app.tree, self.app.status_label):
+                    for widget in (self.app.execute_button, self.app.undo_button, self.app.tree, self.app.status_label,
+                                   self.app.folder_link, self.app.count_label):
                         self.assertTrue(widget.winfo_ismapped(), str(widget))
                         self.assertGreater(widget.winfo_height(), 8)
                         self.assertLessEqual(widget.winfo_rootx() - self.root.winfo_rootx() + widget.winfo_width(), self.root.winfo_width())
                         self.assertLessEqual(widget.winfo_rooty() - self.root.winfo_rooty() + widget.winfo_height(), self.root.winfo_height())
+                    link, count = self.app.folder_link, self.app.count_label
+                    self.assertLessEqual(link.winfo_rootx() + link.winfo_width(), count.winfo_rootx())  # side by side, not over
                     for mode in ui.MODES:
                         self.app.mode.set(mode)
                         self.app.switch_mode()
