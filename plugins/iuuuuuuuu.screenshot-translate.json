@@ -3,6 +3,10 @@
   "repo": "iuuuuuuuu/winshun-screenshot-translate",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "images",
+    "ai"
+  ],
   "version": "0.4.42",
   "url": "https://github.com/iuuuuuuuu/winshun-screenshot-translate/releases/download/v0.4.42/iuuuuuuuu.screenshot-translate-0.4.42.wsplugin",
   "sha256": "96e7092a5511c6f36f8ac119de1a87f64636c7fe4841034c85675d5a6f76a46c",

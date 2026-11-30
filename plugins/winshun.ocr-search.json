@@ -2,6 +2,10 @@
   "id": "winshun.ocr-search",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
+  "categories": [
+    "search",
+    "images"
+  ],
   "version": "1.0.40",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.40/winshun.ocr-search-1.0.40.wsplugin",
   "sha256": "89733efe807a5f7151b416e557b97d019ddbb644ed66a5130325dd52031053e8",

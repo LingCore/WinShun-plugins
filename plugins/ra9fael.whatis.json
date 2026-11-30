@@ -3,6 +3,9 @@
   "repo": "ra9fael/winshun-whatis",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "windows"
+  ],
   "version": "0.1.2",
   "url": "https://github.com/ra9fael/winshun-whatis/releases/download/v0.1.2/ra9fael.whatis-0.1.2.wsplugin",
   "sha256": "a707906efce5485161a8406dda01a1d7860f0d3d86e40d2e79e92196d1989668",

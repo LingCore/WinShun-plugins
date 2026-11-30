@@ -3,6 +3,9 @@
   "repo": "ra9fael/winshun-volume",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "system"
+  ],
   "version": "0.1.8",
   "url": "https://github.com/ra9fael/winshun-volume/releases/download/v0.1.8/ra9fael.volume-0.1.8.wsplugin",
   "sha256": "a47280451c6e78ca2247cad201c5a8a15cedef6b01eacdba08ebd1786ba5cfde",

@@ -2,6 +2,9 @@
   "id": "winshun.explorer-tabs",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
+  "categories": [
+    "windows"
+  ],
   "version": "1.1.8",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.explorer-tabs-v1.1.8/winshun.explorer-tabs-1.1.8.wsplugin",
   "sha256": "e4786ae5b608202686fd5d4e126c076e04b7e09fad8f960c23943e097bb6928d",

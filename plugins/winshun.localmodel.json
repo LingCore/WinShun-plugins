@@ -2,6 +2,9 @@
   "id": "winshun.localmodel",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
+  "categories": [
+    "ai"
+  ],
   "version": "1.1.0",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localmodel-v1.1.0/winshun.localmodel-1.1.0.wsplugin",
   "sha256": "c6f7b93195390834023b1582d90cac226eb76d1f9ed671dbf044e093706f1325",

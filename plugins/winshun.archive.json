@@ -2,6 +2,10 @@
   "id": "winshun.archive",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
+  "categories": [
+    "search",
+    "files"
+  ],
   "version": "1.0.2",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.archive-v1.0.2/winshun.archive-1.0.2.wsplugin",
   "sha256": "8ddfbbfc3e0e11e67914298643156f74b164c192ccd4a35f66750245d697e2db",

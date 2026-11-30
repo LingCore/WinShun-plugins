@@ -3,6 +3,9 @@
   "repo": "Alioneo/winshun-copynotification",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "productivity"
+  ],
   "version": "0.3.3",
   "url": "https://github.com/Alioneo/winshun-copynotification/releases/download/v0.3.3/alioneo.copynotification-0.3.3.wsplugin",
   "sha256": "565bcba3e90230b0c4c4c85bb2f4797b821f6b72d758ce37743f82b44affc67e",

@@ -2,6 +2,9 @@
   "id": "harafuhub.outlook",
   "repo": "harafuhub/winshun-outlook",
   "autoUpdate": true,
+  "categories": [
+    "search"
+  ],
   "version": "1.4.2",
   "url": "https://github.com/harafuhub/winshun-outlook/releases/download/v1.4.2/harafuhub.outlook-1.4.2.wsplugin",
   "sha256": "a9d88933219796ac16637efca75f7d6c438ef9e16ad7e6800799fc5f3a401da2",

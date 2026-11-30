@@ -2,6 +2,9 @@
   "id": "me.ai-ask",
   "repo": "888bik/me.ai-ask",
   "autoUpdate": true,
+  "categories": [
+    "ai"
+  ],
   "version": "1.2.4",
   "url": "https://github.com/888bik/me.ai-ask/releases/download/v1.2.4/me.ai-ask-1.2.4.wsplugin",
   "sha256": "ac7cae0032ab031e2649f554699c5a9b13efa273906b5d5319c6517da300ef28",

@@ -2,6 +2,9 @@
   "id": "winshun.gestures",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
+  "categories": [
+    "windows"
+  ],
   "version": "2.3.3",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.3.3/winshun.gestures-2.3.3.wsplugin",
   "sha256": "293b39bdc4cc6a56790f282d10c100e8a5e64dc72dc2628ec23b73df684188af",

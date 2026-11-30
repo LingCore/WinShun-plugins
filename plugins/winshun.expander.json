@@ -2,6 +2,9 @@
   "id": "winshun.expander",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": true,
+  "categories": [
+    "productivity"
+  ],
   "version": "1.0.1",
   "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.expander-v1.0.1/winshun.expander-1.0.1.wsplugin",
   "sha256": "99c0e95c41fc54e43565deddd9571833dd683a395a88416c571e77473b93679f",

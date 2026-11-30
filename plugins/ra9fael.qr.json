@@ -3,6 +3,9 @@
   "repo": "ra9fael/winshun-qr",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "images"
+  ],
   "version": "0.2.4",
   "url": "https://github.com/ra9fael/winshun-qr/releases/download/v0.2.4/ra9fael.qr-0.2.4.wsplugin",
   "sha256": "919bcac2c5169f3a6a1f60583257efebc2661615283855fb2d595701f732eed7",

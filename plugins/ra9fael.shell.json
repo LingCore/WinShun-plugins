@@ -3,6 +3,10 @@
   "repo": "ra9fael/winshun-shell",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "developer",
+    "system"
+  ],
   "version": "0.2.2",
   "url": "https://github.com/ra9fael/winshun-shell/releases/download/v0.2.2/ra9fael.shell-0.2.2.wsplugin",
   "sha256": "977b6755a8e13df45e188c305beb464d8e39e621502899f8d0391c8517d63fa6",

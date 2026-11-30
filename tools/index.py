@@ -7,9 +7,10 @@
   python tools/index.py --compare OLD.json  再和一份已发布的 index.json 比：OLD 里每个插件的每个字段都要一模一样
   python tools/index.py --readmes DIR       DIR 里有 readme-<id>-<version>.md（tools/readmes.py 取出来的）的插件，
                                             加上 readme（网址）和 readmeSha256：Win顺 的插件库用它显示“说明”
+  python tools/index.py --stats FILE        FILE 是 tools/stats.py 写的 {id: 次数}：有数的插件加上 installs
 
 index.json 只加字段、不改已有的：旧版 Win顺（0.14、0.15）不认识的字段会忽略，网址也一直是
-index 这个 Release 上的 index.json。条目里有 notes（这个版本的更新说明 {zh, en}）的，原样加上。
+index 这个 Release 上的 index.json。条目里有 notes（这个版本的更新说明 {zh, en}）、categories（分类）的，原样加上。
 不打包、不下载任何东西。只用标准库，Python 3.10+。
 """
 from __future__ import annotations
@@ -45,8 +46,9 @@ def source_of(e: dict) -> str:
     return f"https://github.com/{e['repo']}"
 
 
-def item_of(e: dict, readme_dir: Path | None = None) -> dict:
-    """一个条目 → index.json 里的一项。前 16 个字段的名字、顺序和取法和迁移前的 index.json 一样；新字段加在后面。"""
+def item_of(e: dict, readme_dir: Path | None = None, installs: int | None = None) -> dict:
+    """一个条目 → index.json 里的一项。前 16 个字段的名字、顺序和取法和迁移前的 index.json 一样；新字段加在后面。
+    installs：tools/stats.py 估出来的安装量，没有就不写这个字段。"""
     item = {
         "id": e["id"],
         "name": e["name"],
@@ -74,6 +76,11 @@ def item_of(e: dict, readme_dir: Path | None = None) -> dict:
     # 这个版本的更新说明 {zh, en}（条目里有才写）：Win顺 的插件库用它显示“更新内容”
     if e.get("notes"):
         item["notes"] = e["notes"]
+    # 分类（条目里有才写）和大约装了多少次：Win顺 的插件库按它们筛选、排序
+    if e.get("categories"):
+        item["categories"] = e["categories"]
+    if installs is not None:
+        item["installs"] = installs
     # 包里的 README（和 index.json 放在同一个 Release 上）：有才写，没有就没有这两个字段
     name = readmes.file_name(e["id"], e["version"])
     if readme_dir is not None and (readme_dir / name).is_file():
@@ -82,8 +89,16 @@ def item_of(e: dict, readme_dir: Path | None = None) -> dict:
     return item
 
 
-def build_index(root: Path, readme_dir: Path | None = None) -> dict | None:
-    """条目有错误就不生成（返回 None），错误已经打印出来。"""
+def read_stats(path: Path) -> dict[str, int]:
+    """tools/stats.py 写的 {id: 次数}；不是这个样子的项不要。"""
+    data = json.loads(path.read_text(encoding="utf-8-sig"))
+    if not isinstance(data, dict):
+        raise ValueError("要是一个 JSON 对象")
+    return {k: v for k, v in data.items() if isinstance(k, str) and isinstance(v, int) and not isinstance(v, bool) and v >= 0}
+
+
+def build_index(root: Path, readme_dir: Path | None = None, installs: dict | None = None) -> dict | None:
+    """条目有错误就不生成（返回 None），错误已经打印出来。installs：{id: 次数}（tools/stats.py 写的）。"""
     reports, stray = check.load_entries(root)
     errors = stray + [t for r in reports for t in r.errors]
     for text in errors:
@@ -92,7 +107,9 @@ def build_index(root: Path, readme_dir: Path | None = None) -> dict | None:
         print("条目检查没过，不生成 index.json。先跑 python tools/check.py")
         return None
     entries = sorted((r.entry for r in reports), key=lambda e: e["id"])
-    return {"schema": 1, "generated": registry.now(), "plugins": [item_of(e, readme_dir) for e in entries]}
+    installs = installs or {}
+    return {"schema": 1, "generated": registry.now(),
+            "plugins": [item_of(e, readme_dir, installs.get(e["id"])) for e in entries]}
 
 
 # ---------------------------------------------------------------- README 的插件表
@@ -146,7 +163,8 @@ def dropped_by_app(item: dict, seen: set) -> str:
 
 
 def compare(old: dict, new: dict) -> tuple[list[str], list[str]]:
-    """(不一样的地方, 说明)。OLD 里每个插件的每个字段都要在 NEW 里一模一样；generated 是生成时间，不比。"""
+    """(不一样的地方, 说明)。OLD 里每个插件的每个字段都要在 NEW 里一模一样；generated 是生成时间，
+    installs 是随时在变的下载次数（没给 --stats 就没有），都不比。"""
     problems: list[str] = []
     if new.get("schema") != 1 or old.get("schema") != 1:
         problems.append(f"schema 要是 1（旧的 {old.get('schema')}，新的 {new.get('schema')}）")
@@ -161,6 +179,8 @@ def compare(old: dict, new: dict) -> tuple[list[str], list[str]]:
         if n is None:
             continue
         for key, value in o.items():
+            if key == "installs":
+                continue
             if key not in n:
                 problems.append(f"{o['id']}：少了 {key}")
             elif not registry.same(n[key], value):
@@ -188,13 +208,20 @@ def main() -> int:
     ap.add_argument("--readme", action="store_true", help="同时改写 README.md 里的插件表")
     ap.add_argument("--compare", metavar="OLD", help="和这份已发布的 index.json 比，不一样就退出码 1")
     ap.add_argument("--readmes", metavar="DIR", help="tools/readmes.py 写出的文件夹：有说明的插件加上 readme、readmeSha256")
+    ap.add_argument("--stats", metavar="FILE", help="tools/stats.py 写的 {id: 次数}：有数的插件加上 installs；文件不在就不加")
     ap.add_argument("--root", default=str(registry.ROOT), help="插件库仓库，默认是工具所在的这个")
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     args = ap.parse_args()
 
     root = Path(args.root).resolve()
-    index = build_index(root, Path(args.readmes) if args.readmes else None)
+    installs = None
+    if args.stats:
+        try:
+            installs = read_stats(Path(args.stats))
+        except (OSError, ValueError) as ex:
+            print(f"警告：没读到安装量 {args.stats}（{ex}），这次的 index.json 不写 installs")
+    index = build_index(root, Path(args.readmes) if args.readmes else None, installs)
     if index is None:
         return 1
     out = Path(args.out)

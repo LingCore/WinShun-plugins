@@ -2,6 +2,9 @@
   "id": "me.todo",
   "repo": "888bik/me.todo",
   "autoUpdate": true,
+  "categories": [
+    "productivity"
+  ],
   "version": "3.6.2",
   "url": "https://github.com/888bik/me.todo/releases/download/v3.6.2/me.todo-3.6.2.wsplugin",
   "sha256": "6838a43f8c4b24d6291120a2888f3df8a49f80915baf7f4a41bb3d4f1e901842",

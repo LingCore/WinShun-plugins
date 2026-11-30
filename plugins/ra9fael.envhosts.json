@@ -3,6 +3,10 @@
   "repo": "ra9fael/winshun-envhosts",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "system",
+    "developer"
+  ],
   "version": "0.10.0",
   "url": "https://github.com/ra9fael/winshun-envhosts/releases/download/qml%2Fv0.10.0/ra9fael.envhosts-0.10.0.wsplugin",
   "sha256": "d33c43b658f398cab2f8878c55e1dce7f013c17918a759ccecdfe8112b3f5907",
