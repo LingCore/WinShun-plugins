@@ -2,10 +2,10 @@
   "id": "winshun.ocr-search",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
-  "version": "1.0.39",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.39/winshun.ocr-search-1.0.39.wsplugin",
-  "sha256": "fbbbc6c5b0d81e03cdca0a7a1a66edbf266b7d864139e542063fc8a8e29146e4",
-  "size": 1398450,
+  "version": "1.0.40",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.40/winshun.ocr-search-1.0.40.wsplugin",
+  "sha256": "89733efe807a5f7151b416e557b97d019ddbb644ed66a5130325dd52031053e8",
+  "size": 1398483,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -30,11 +30,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.56.0",
-  "releaseDate": "2026-11-30T06:43:52Z",
+  "minWinShun": "0.57.0",
+  "releaseDate": "2026-11-30T09:29:56Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "设置和窗口大小在后台写，设置文件被别的程序锁住时窗口不再卡住。用 Win顺 0.56.0 的共用代码编译，要先把 Win顺 更新到 0.56.0。权限不变。",
-    "en": "Settings and the window's size are written in the background, so a settings file locked by another program no longer freezes the window. Built on WinShun 0.56.0's shared code, which it needs first. Permissions unchanged."
+    "zh": "用 Win顺 0.57.0 的共用代码重新编译（内容索引、索引服务），要先把 Win顺 更新到 0.57.0。权限不变。",
+    "en": "Rebuilt with WinShun 0.57.0's shared code (content index, index service), which it needs first. Permissions unchanged."
   }
 }

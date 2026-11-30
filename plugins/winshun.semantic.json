@@ -2,10 +2,10 @@
   "id": "winshun.semantic",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
-  "version": "1.2.2",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.semantic-v1.2.2/winshun.semantic-1.2.2.wsplugin",
-  "sha256": "bbc40ace5947be8d4e9aa8d4111dd896b3a909b8d245aa8ee96c9b0a69e71534",
-  "size": 321872,
+  "version": "1.3.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.semantic-v1.3.0/winshun.semantic-1.3.0.wsplugin",
+  "sha256": "eae4fbc53ae99122ed7803643f9e88068a975500011e6d60f4636853c1377926",
+  "size": 331589,
   "name": {
     "zh": "按意思找",
     "en": "Search by meaning"
@@ -30,10 +30,10 @@
     "program": "WinShunSemantic.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-11-28T10:10:29Z",
+  "releaseDate": "2026-11-30T09:29:32Z",
   "dateAdded": "2026-11-01T08:10:33Z",
   "notes": {
-    "zh": "每种模型服务只用卡片上为它列出的几项，各家云服务各存各的密钥（硅基流动、阿里云百炼、OpenAI、自定义；原来那个共用的密钥在没单独填时照样用），切换服务不会把这家的密钥发给那家。本地模型不再读共用的接口地址：以前留着别家的地址时请求会发到那里、报 401，现在总是连本机；它用的模型由本地模型插件决定。Win顺 0.53.0 起卡片只显示所选服务要填的几项，旧版本照旧全部显示。权限不变。",
-    "en": "Each model service reads only the fields its card lists, and each cloud service keeps its own key (SiliconFlow, Bailian, OpenAI, custom; the shared key still serves one without its own), so switching never sends one service's key to another. The local model no longer reads the shared endpoint: an address left there from another service sent its requests there (401); it now always stays on this PC, with the model the Local models plugin gives. From WinShun 0.53.0 the card shows only what the chosen service needs; older versions show every field as before. Permissions unchanged."
+    "zh": "没选模型服务、这台电脑上装了本地模型时，卡片和 ? 那一行有“用本地模型”。还缺向量模型时，卡片写明索引在等它，点“打开本地模型”去下载；每 30 秒再问一次，下好马上接着建，选好的服务每分钟找一次（以前一天一次）。没有文件可建索引时，写出真正的原因和去哪改（内容索引没收录这台电脑的文件、没开“搜索文档”、“只看这些文件夹”里没有，或者确实没有这些类型的文档），不再一律让你看文件夹和文件类型。卡片上的按钮要 Win顺 0.57.0。权限不变。",
+    "en": "With no model service chosen and Local model on this PC, the card and the ? row offer to use the local model. While its embedding model is missing, the card says the index waits for it, with a button that opens Local model's card; it asks again every 30 seconds, so a download is taken up at once, and a chosen service is looked for each minute instead of each day. When there is nothing to index, it names the real cause and where to change it (the content index holds no file of this PC, Search documents is off, nothing is in Only these folders, or there are no documents of those types) instead of always pointing at the folders and file types. The card's buttons need WinShun 0.57.0. Permissions unchanged."
   }
 }

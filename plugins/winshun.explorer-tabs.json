@@ -2,10 +2,10 @@
   "id": "winshun.explorer-tabs",
   "repo": "LingCore/WinShun-plugins",
   "autoUpdate": false,
-  "version": "1.1.7",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.explorer-tabs-v1.1.7/winshun.explorer-tabs-1.1.7.wsplugin",
-  "sha256": "b71248a7cd80c67e517c16cd13ad90239592fa85a7ccc15cf04b4aea3c35bfdb",
-  "size": 284840,
+  "version": "1.1.8",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.explorer-tabs-v1.1.8/winshun.explorer-tabs-1.1.8.wsplugin",
+  "sha256": "e4786ae5b608202686fd5d4e126c076e04b7e09fad8f960c23943e097bb6928d",
+  "size": 284826,
   "name": {
     "en": "Explorer tabs",
     "zh": "资源管理器标签页"
@@ -29,11 +29,11 @@
     "mode": "resident",
     "program": "WinShunExplorerTabs.exe"
   },
-  "minWinShun": "0.55.0",
-  "releaseDate": "2026-11-29T14:42:36Z",
+  "minWinShun": "0.57.0",
+  "releaseDate": "2026-11-30T09:30:22Z",
   "dateAdded": "2026-11-04T03:02:24Z",
   "notes": {
-    "zh": "“打开上次的标签页”可以收进 Win顺 的收藏夹，点一下就用；上次没有留下标签页时会说明，不再没有反应。这一版要 Win顺 0.55.0。权限不变。",
-    "en": "打开上次的标签页 (open the tabs from last time) can be kept in WinShun's favorites, one click away; when no tabs were left it says so instead of doing nothing. This version needs WinShun 0.55.0. Permissions unchanged."
+    "zh": "说明更新：Win顺 0.57.0 起，Win顺 以管理员身份运行时插件也以管理员身份运行，不用再在卡片上点“确认”。随 Win顺 0.57.0 一起编译，要先把 Win顺 更新到 0.57.0。权限不变。",
+    "en": "README: with WinShun 0.57.0 or later the plugin runs as administrator whenever WinShun does, with no confirming on its card. Built with WinShun 0.57.0, which it needs first. Permissions unchanged."
   }
 }
