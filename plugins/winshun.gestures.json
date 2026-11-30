@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.3.3",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.3.3/winshun.gestures-2.3.3.wsplugin",
-  "sha256": "293b39bdc4cc6a56790f282d10c100e8a5e64dc72dc2628ec23b73df684188af",
-  "size": 1533789,
+  "version": "2.3.4",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.3.4/winshun.gestures-2.3.4.wsplugin",
+  "sha256": "57ae2f35963f85d64ae0d0d7ae80f23c1efb0f85c8f2ebffa34767ff4a58e9de",
+  "size": 1534411,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -37,10 +37,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-11-30T09:30:14Z",
+  "releaseDate": "2026-11-30T23:30:33Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "用 Win顺 0.57.0 的共用代码重新编译。权限不变。",
-    "en": "Rebuilt with WinShun 0.57.0's shared code. Permissions unchanged."
+    "zh": "设置鼠标手势触发键时，可以保存包含 Home、End、PgUp、PgDown 的快捷键组合。此前保存的 PgDn 写法继续有效。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
+    "en": "Mouse gesture trigger shortcuts can include Home, End, PgUp, and PgDown. Existing PgDn shortcuts continue to work. Existing permissions apply."
   }
 }

@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.48",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.48/winshun.capture-1.1.48.wsplugin",
-  "sha256": "5232ef99984cd9367f47e98bc593dbca0fe6f5cd768b4e57d38fb2b56fe8f653",
-  "size": 11409369,
+  "version": "1.1.49",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.49/winshun.capture-1.1.49.wsplugin",
+  "sha256": "98214e973a196b9711a0ab6842332bb4858420a3b83c971b5b3487be6176a5f7",
+  "size": 11414102,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-11-30T12:17:34Z",
+  "releaseDate": "2026-11-30T23:30:31Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "长截图自动滚动不再提前停下（#523）：很宽的页面以前拼到两万多行就碰到内存上限，现在按原始分辨率接着拼到页底，放不下的部分存在系统临时文件夹；真到了上限，面板会说明，点“完成”保留已截取的部分。贴图阴影的四个角向外逐渐变淡，不再发硬（#524）。权限不变。",
-    "en": "Auto-scroll in a long screenshot no longer stops early (#523): a wide page used to hit the memory limit at some twenty thousand rows, and now goes on at full resolution to the bottom, what does not fit kept in the system's temporary folder; a real limit is shown on the panel, and Done keeps what was taken. Pin shadows fade out evenly round the corners instead of ending hard (#524). Permissions unchanged."
+    "zh": "截图和图片编辑器新增空心直箭头、空心曲线箭头。绘制前可选样式，也能在选中已有箭头后切换。箭头轮廓内仍可看到原图。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "The capture and image editors add hollow straight and curved arrows. Choose the style before drawing or change an existing arrow. The image remains visible inside the outline. Existing permissions apply."
   }
 }
