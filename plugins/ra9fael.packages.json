@@ -3,6 +3,10 @@
   "repo": "ra9fael/winshun-packages",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "system",
+    "developer"
+  ],
   "version": "0.4.13",
   "url": "https://github.com/ra9fael/winshun-packages/releases/download/v0.4.13/ra9fael.packages-0.4.13.wsplugin",
   "sha256": "ebf0b5ad9cd5bbeaceb0cb89da0faf271ea6eea420d12dc271d2762d7e3987c0",
