@@ -7,10 +7,10 @@
     "files"
   ],
   "hosted": true,
-  "version": "1.1.2",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/day.rename-v1.1.2/day.rename-1.1.2.wsplugin",
-  "sha256": "149c5af01f9f23561687dd17b562d207c84539378a47b3d3dba7a5f93ac633ab",
-  "size": 22156146,
+  "version": "1.2.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/day.rename-v1.2.0/day.rename-1.2.0.wsplugin",
+  "sha256": "0d30295c645cd1a0de83aefcb5f93e9a0c6b4dbb18bc3ba2b838ad25d683b36b",
+  "size": 22160919,
   "name": {
     "zh": "批量重命名",
     "en": "Batch Rename"
@@ -35,10 +35,10 @@
     "program": "BatchRename.exe"
   },
   "minWinShun": "0.22.0",
-  "releaseDate": "2026-11-11T10:23:47Z",
+  "releaseDate": "2026-11-30T11:36:15Z",
   "dateAdded": "2026-10-26T12:19:19Z",
   "notes": {
-    "zh": "需要 Win顺 0.22.0 及以上版本。运行时和依赖随包提供，按未审核原生插件收录，安装和每次更新需确认。源码提交为 999f2544b6fc0de4946645e0e8300510c22f855c，构建收据及 SHA256 随附件提供。",
-    "en": "需要 Win顺 0.22.0 及以上版本。运行时和依赖随包提供，按未审核原生插件收录，安装和每次更新需确认。源码提交为 999f2544b6fc0de4946645e0e8300510c22f855c，构建收据及 SHA256 随附件提供。"
+    "zh": "需要 Win顺 0.22.0 及以上版本。运行时和依赖随包提供，按未审核原生插件收录，安装和每次更新需确认。源码提交为 95cb074f24f738305d779808bd3fe3747ca0fbd3，构建收据及 SHA256 随附件提供。",
+    "en": "需要 Win顺 0.22.0 及以上版本。运行时和依赖随包提供，按未审核原生插件收录，安装和每次更新需确认。源码提交为 95cb074f24f738305d779808bd3fe3747ca0fbd3，构建收据及 SHA256 随附件提供。"
   }
 }
