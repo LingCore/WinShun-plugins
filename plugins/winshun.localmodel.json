@@ -5,17 +5,17 @@
   "categories": [
     "ai"
   ],
-  "version": "1.1.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localmodel-v1.1.0/winshun.localmodel-1.1.0.wsplugin",
-  "sha256": "c6f7b93195390834023b1582d90cac226eb76d1f9ed671dbf044e093706f1325",
-  "size": 33534792,
+  "version": "1.2.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localmodel-v1.2.0/winshun.localmodel-1.2.0.wsplugin",
+  "sha256": "e76e7a30110d85c8b76fc4e0a1b86cd59cc27c862b1ff76e6cfc4e990994bdc0",
+  "size": 33538852,
   "name": {
     "zh": "本地模型",
     "en": "Local models"
   },
   "description": {
-    "zh": "离线的 AI 模型，内容不出本机。下好模型后：翻译、截图翻译、AI 词典选“本地模型”就离线用（翻译没填密钥时自动用它）；按意思找也能用；卡片上点“和它对话”在浏览器里聊天；别的软件可以连它的接口（OpenAI 兼容）。也能用自己的 .gguf 模型；有显卡就用显卡，不用时自动释放内存",
-    "en": "An AI model that works offline, nothing leaving this PC. Once a model is downloaded: Translate, screenshot translation and the AI dictionary use it as their Local model service (Translate does on its own until it has a key); Search by meaning can too; Chat with it on the card opens a chat in the browser; other programs can use its OpenAI-compatible API. A .gguf model of your own works too; the GPU when there is one, the memory freed when idle"
+    "zh": "离线的 AI 模型，内容不出本机。下好模型后：翻译、截图翻译、AI 词典选“本地模型”就离线用（翻译没填密钥时自动用它）；按意思找也能用；选 Qwen 就能在浏览器里聊天；别的软件可以连它的接口（OpenAI 兼容）。也能用自己的 .gguf 模型；有显卡就用显卡，不用时自动释放内存",
+    "en": "An AI model that works offline, nothing leaving this PC. Once a model is downloaded: Translate, screenshot translation and the AI dictionary use it as their Local model service (Translate does on its own until it has a key); Search by meaning can too; choose Qwen to chat in your browser; other programs can use its OpenAI-compatible API. A .gguf model of your own works too; the GPU when there is one, the memory freed when idle"
   },
   "author": "LingCore",
   "license": "MIT",
@@ -35,10 +35,10 @@
     "program": "WinShunLocalModel.exe"
   },
   "minWinShun": "0.49.0",
-  "releaseDate": "2026-11-30T09:29:10Z",
+  "releaseDate": "2026-11-30T12:17:49Z",
   "dateAdded": "2026-11-26T06:50:21Z",
   "notes": {
-    "zh": "模型准备好后，卡片上有“和它对话”（在浏览器里打开聊天页）和“复制接口地址”（http://127.0.0.1:39281/v1，给别的软件当 OpenAI 兼容的接口）；每个可选的模型写明能做什么、要多少内存，只会翻译的（HY-MT）标“只会翻译”，不提供对话；“自己的模型文件”才显示选文件的两行。新增 Qwen3.5 4B、9B，HY-MT1.5 7B 和 Qwen3-Embedding 4B，和原来的一样从 ModelScope 下载、核对 SHA-256；内存不够跑某个模型时，下载前先提醒。换下来的模型留在磁盘上，换回去不用再下，卡片写着它们占多少地方，llm 里的“删除没在用的模型”把它们和下了一半的文件一起删掉。卡片上的按钮要 Win顺 0.57.0。权限不变。",
-    "en": "Once a model is ready, the card offers Chat with it (the chat page in your browser) and Copy API address (http://127.0.0.1:39281/v1, an OpenAI-compatible endpoint for other programs); each model says what it does and how much memory it needs, a translation-only one (HY-MT) says so and offers no chat, and the file pickers show only for your own model file. New choices: Qwen3.5 4B and 9B, HY-MT1.5 7B and Qwen3-Embedding 4B, downloaded from ModelScope and SHA-256 checked like the others; the card warns before a download that would leave the PC too little memory. Models switched from stay on the disk, so switching back needs no download; the card says how much room they take, and Remove the models not in use under llm deletes them, unfinished downloads too. The card's buttons need WinShun 0.57.0. Permissions unchanged."
+    "zh": "选 Qwen 时，模型选择框旁边就有“下载模型并开始对话”：下载并校验完，浏览器自动打开聊天页；以后点“开始对话”。下载中这个按钮变成“取消下载”。只会翻译的 HY-MT 不显示对话按钮。选择框旁的按钮要 Win顺 0.58.0，更早的 Win顺 照旧在卡片上显示“和它对话”。权限不变。",
+    "en": "Choose Qwen and the model box has Download model and start chat beside it: once the download is verified, the chat page opens in your browser; later, Start chat. While downloading, the button is Cancel download. The translation-only HY-MT models show no chat button. The button beside the box needs WinShun 0.58.0; earlier versions keep Chat with it on the card. Permissions unchanged."
   }
 }
