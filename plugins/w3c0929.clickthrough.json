@@ -3,10 +3,10 @@
   "repo": "w3c0929/winshun-clickthrough",
   "autoUpdate": true,
   "review": "unreviewed-native",
-  "version": "1.8.2",
-  "url": "https://github.com/w3c0929/winshun-clickthrough/releases/download/v1.8.2/w3c0929.clickthrough-1.8.2.wsplugin",
-  "sha256": "00d7495307a52a236c313560af5e02cfcb67c53372628c6c900d4566fbb465ad",
-  "size": 166553,
+  "version": "1.8.3",
+  "url": "https://github.com/w3c0929/winshun-clickthrough/releases/download/v1.8.3/w3c0929.clickthrough-1.8.3.wsplugin",
+  "sha256": "460373fde6282b938347d31ecdd5b07226a2ffbf1332f77904bf41ba470da2de",
+  "size": 53591,
   "name": {
     "zh": "鼠标穿透",
     "en": "Click-through"
@@ -34,10 +34,10 @@
     "program": "ClickThrough.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-11-14T00:05:17Z",
+  "releaseDate": "2026-11-29T21:21:27Z",
   "dateAdded": "2026-11-13T09:40:06Z",
   "notes": {
-    "zh": "## 1.8.2\n\n- 插件更名为「鼠标穿透」（Click-through）。\n- 文档移除与 AltSnap 的对照及相关表述。\n- 功能与 1.8.0 相同。",
-    "en": "## 1.8.2\n\n- 插件更名为「鼠标穿透」（Click-through）。\n- 文档移除与 AltSnap 的对照及相关表述。\n- 功能与 1.8.0 相同。"
+    "zh": "## 1.8.3\n\n- 修复：穿透窗背后是桌面时，双击桌面图标打不开资源管理器、桌面图标点不选中、框选时好时坏。\n- 原因：Windows 11 在桌面上方常驻一个不可见（DWM cloaked）的全屏 shell 窗口（Windows.UI.Core.CoreWindow）。它 IsWindowVisible 为真，旧版把它当成“下面的窗口”，在鼠标按下的瞬间去激活它，和 Explorer 自己的点击激活抢跑——桌面已经是前台时就不打架，所以时好时坏。\n- 现在 cloaked 窗口不再算作下层窗口；下层是桌面（Progman/WorkerW）时完全交给桌面自己处理，插件不抢前台。\n- 新增回归测试：穿透窗移到桌面点上方点击，钩子解析出的下层必须是 Progman/WorkerW；其余切换/透明度/滚轮/菜单/协议测试全部通过。",
+    "en": "## 1.8.3\n\n- 修复：穿透窗背后是桌面时，双击桌面图标打不开资源管理器、桌面图标点不选中、框选时好时坏。\n- 原因：Windows 11 在桌面上方常驻一个不可见（DWM cloaked）的全屏 shell 窗口（Windows.UI.Core.CoreWindow）。它 IsWindowVisible 为真，旧版把它当成“下面的窗口”，在鼠标按下的瞬间去激活它，和 Explorer 自己的点击激活抢跑——桌面已经是前台时就不打架，所以时好时坏。\n- 现在 cloaked 窗口不再算作下层窗口；下层是桌面（Progman/WorkerW）时完全交给桌面自己处理，插件不抢前台。\n- 新增回归测试：穿透窗移到桌面点上方点击，钩子解析出的下层必须是 Progman/WorkerW；其余切换/透明度/滚轮/菜单/协议测试全部通过。"
   }
 }
