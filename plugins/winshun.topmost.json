@@ -5,17 +5,17 @@
   "categories": [
     "windows"
   ],
-  "version": "1.1.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.topmost-v1.1.1/winshun.topmost-1.1.1.wsplugin",
-  "sha256": "762e4195ac14ea977c98b9386c68d54f8e1952f430c3f3f7f7f3a56e749d3a9b",
-  "size": 202360,
+  "version": "1.2.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.topmost-v1.2.0/winshun.topmost-1.2.0.wsplugin",
+  "sha256": "e318936ce5dd266a697b3e96c770c82b7f8df7b956d66fc80e7de1af7d504bf2",
+  "size": 249677,
   "name": {
     "zh": "窗口置顶",
     "en": "Always on top"
   },
   "description": {
-    "zh": "按一下快捷键，当前窗口就一直显示在其他窗口上面，再按一下取消；也可以在搜索框里输入“置顶”挑一个窗口。管理员身份运行的窗口改不了",
-    "en": "One shortcut keeps the window in front above the others, and takes it off again; or type “top” in the search box and pick a window. Not for windows run as administrator"
+    "zh": "按一下快捷键，当前窗口就一直显示在其他窗口上面，再按一下取消；也可以在搜索框里输入“置顶”挑一个窗口。Win顺 以管理员身份运行时，管理员窗口也能置顶",
+    "en": "One shortcut keeps the window in front above the others, and takes it off again; or type “top” in the search box and pick a window. With WinShun running as administrator, administrator windows can be kept on top too"
   },
   "author": "LingCore",
   "license": "MIT",
@@ -25,17 +25,18 @@
     "top"
   ],
   "permissions": [
-    "ui"
+    "ui",
+    "elevated"
   ],
   "runtime": {
     "mode": "resident",
     "program": "WinShunTopmost.exe"
   },
   "minWinShun": "0.45.0",
-  "releaseDate": "2026-11-29T14:42:32Z",
+  "releaseDate": "2026-12-01T01:49:10Z",
   "dateAdded": "2026-11-25T06:06:10Z",
   "notes": {
-    "zh": "搜索框里的窗口列表又把每个窗口都列出来了（以前所有窗口共用一个编号，只显示一个）。“全部取消置顶”可以收进 Win顺 的收藏夹（要 Win顺 0.55.0），点一下就用。权限不变。",
-    "en": "The search box lists every window again (they shared one id, so only one showed). 全部取消置顶 (take every window off the top) can be kept in WinShun's favorites (WinShun 0.55.0), one click away. Permissions unchanged."
+    "zh": "修复快捷键误报“前面没有可以置顶的窗口”、部分非前台/隐藏所有者窗口置顶失效、模态框归并及描边/提示条多处边界问题；搜索列表新增 UWP 商店应用真实名称与图标解析；新增 `elevated` 权限（仅在 Win顺 以管理员身份运行时可置顶管理员窗口，普通模式不提权，更新时需确认新增权限）。",
+    "en": "Fixes false “No window in front” hotkey failures, silent topmost failures on non-foreground/hidden-owner windows, modal dialog resolution, and border/pill edge cases; resolves real UWP app names and icons in the window list; adds optional `elevated` permission (pins administrator windows when WinShun itself runs as administrator; normal runs never elevate; updating prompts to confirm the new permission)."
   }
 }
