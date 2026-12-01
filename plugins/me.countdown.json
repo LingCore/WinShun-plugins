@@ -6,10 +6,10 @@
   "categories": [
     "productivity"
   ],
-  "version": "1.3.0",
-  "url": "https://github.com/888bik/winshun-countdown/releases/download/v1.3.0/me.countdown-1.3.0.wsplugin",
-  "sha256": "ce1e36f1e79df89e3682866938b563162c11e2ce50515cfd6ef7dde255d36809",
-  "size": 2641624,
+  "version": "1.8.2",
+  "url": "https://github.com/888bik/winshun-countdown/releases/download/v1.8.2/me.countdown-1.8.2.wsplugin",
+  "sha256": "66a270731ded84ce344ac0632e4a4cd506f2cccca13e91f2b75e7575090204ea",
+  "size": 1654270,
   "name": {
     "zh": "倒计时",
     "en": "Countdown"
@@ -33,6 +33,10 @@
     "program": "countdown.exe"
   },
   "minWinShun": "0.22.0",
-  "releaseDate": "2026-11-15T09:00:32Z",
-  "dateAdded": "2026-11-15T09:01:52Z"
+  "releaseDate": "2026-11-19T07:12:28Z",
+  "dateAdded": "2026-11-15T09:01:52Z",
+  "notes": {
+    "zh": "## 1.8.2\n- 灵动岛改用 UpdateLayeredWindow + 32bpp DIB 重写（第 4 项完成，无行为变化）：渲染改走内存 DC 里的 32bpp DIB（BI_RGB、自顶向下），逐像素 alpha 取代 SetLayeredWindowAttributes 统一透明度与 CreateRoundRectRgn 区域裁剪；圆角按圆角矩形几何算 alpha 掩码（边缘约 1px 抗锯齿过渡，圆角椭圆宽高 36/56、实际半径 18/28），颜色通道预乘；呼吸脉冲与进出动画的透明度改走 BLENDFUNCTION.SourceConstantAlpha；透明角落改由 WM_NCHITTEST 返回 HTTRANSPARENT 保持点透。DIB 按岛最大尺寸分配并复用（动画帧不重建），掩码按尺寸/圆角缓存，退出时释放 DIB 与内存 DC；1.8.1 的互斥锁注册表、三缓存、GDI 对象缓存与脉冲跳过优化全部保留。新增跨平台单测：alpha 掩码、圆角点命中、预乘像素。\n- 修复收起药丸文字重叠：中间时间是整颗药丸居中画的，但宽度曾按三段并排算，暂停时「04:46 已暂停」较长，左端压到了标题上（「0」被「饭」盖住）。宽度改为按居中跨度算，保证居中文字左右都留出间隙。\n- 修复暂停关闭灵动岛：仅剩已暂停计时器时岛不再隐藏，主计时器显示冻结的剩余时间加「已暂停」，展开面板仍可点「继续」恢复。\n- 修复 alpha 掩码步长错误：DIB 按岛最大尺寸分配，行宽大于当前窗口宽，但掩码曾按窗口宽当行宽应用，导致掩码错位、下半部分完全透明（药丸上黑下透、随背景变色）。掩码改为按 DIB 实际行宽分行写入，新增步长回归单测。",
+    "en": "## 1.8.2\n- 灵动岛改用 UpdateLayeredWindow + 32bpp DIB 重写（第 4 项完成，无行为变化）：渲染改走内存 DC 里的 32bpp DIB（BI_RGB、自顶向下），逐像素 alpha 取代 SetLayeredWindowAttributes 统一透明度与 CreateRoundRectRgn 区域裁剪；圆角按圆角矩形几何算 alpha 掩码（边缘约 1px 抗锯齿过渡，圆角椭圆宽高 36/56、实际半径 18/28），颜色通道预乘；呼吸脉冲与进出动画的透明度改走 BLENDFUNCTION.SourceConstantAlpha；透明角落改由 WM_NCHITTEST 返回 HTTRANSPARENT 保持点透。DIB 按岛最大尺寸分配并复用（动画帧不重建），掩码按尺寸/圆角缓存，退出时释放 DIB 与内存 DC；1.8.1 的互斥锁注册表、三缓存、GDI 对象缓存与脉冲跳过优化全部保留。新增跨平台单测：alpha 掩码、圆角点命中、预乘像素。\n- 修复收起药丸文字重叠：中间时间是整颗药丸居中画的，但宽度曾按三段并排算，暂停时「04:46 已暂停」较长，左端压到了标题上（「0」被「饭」盖住）。宽度改为按居中跨度算，保证居中文字左右都留出间隙。\n- 修复暂停关闭灵动岛：仅剩已暂停计时器时岛不再隐藏，主计时器显示冻结的剩余时间加「已暂停」，展开面板仍可点「继续」恢复。\n- 修复 alpha 掩码步长错误：DIB 按岛最大尺寸分配，行宽大于当前窗口宽，但掩码曾按窗口宽当行宽应用，导致掩码错位、下半部分完全透明（药丸上黑下透、随背景变色）。掩码改为按 DIB 实际行宽分行写入，新增步长回归单测。"
+  }
 }

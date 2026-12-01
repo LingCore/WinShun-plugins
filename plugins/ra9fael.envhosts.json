@@ -7,13 +7,13 @@
     "system",
     "developer"
   ],
-  "version": "0.10.0",
-  "url": "https://github.com/ra9fael/winshun-envhosts/releases/download/qml%2Fv0.10.0/ra9fael.envhosts-0.10.0.wsplugin",
-  "sha256": "d33c43b658f398cab2f8878c55e1dce7f013c17918a759ccecdfe8112b3f5907",
-  "size": 715509,
+  "version": "0.10.2",
+  "url": "https://github.com/ra9fael/winshun-envhosts/releases/download/qml/v0.10.2/ra9fael.envhosts-0.10.2.wsplugin",
+  "sha256": "ba5b95b126ddec3e94f30a5266856c2f2221b0ade932538e55ca36f78c445051",
+  "size": 1182958,
   "name": {
-    "zh": "环境变量 / hosts 编辑",
-    "en": "Env & hosts editor"
+    "zh": "环境变量 / hosts / SSH 编辑",
+    "en": "Env, hosts & SSH editor"
   },
   "description": {
     "zh": "可视化编辑用户环境变量与 hosts 条目：交互窗口支持多选批量、分隔项编辑与中英文界面；改写前自动备份，系统级目标未提权时明确降级",
@@ -25,10 +25,14 @@
   "keywords": [
     "env",
     "环境变量",
-    "hosts"
+    "hosts",
+    "sshm",
+    "ssh",
+    "sshm:keys"
   ],
   "permissions": [
     "files:write",
+    "processes",
     "clipboard:write",
     "ui",
     "files:read",
@@ -39,10 +43,10 @@
     "program": "envhosts.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-11-18T08:16:46Z",
+  "releaseDate": "2026-11-25T23:02:54Z",
   "dateAdded": "2026-11-08T22:08:54Z",
   "notes": {
-    "zh": "# WinShun 0.10.0\n\nQML 版是唯一维护的版本；安装会替换旧版（含 GDI 0.7.5），设置和备份保留，草稿按版本类型隔离。\nQML is the only maintained edition. Installing this replaces the previous copy (including GDI 0.7.5); settings/backups are kept and drafts stay per backend.\n\n项目主页 / Home: https://github.com/ra9fael/winshun-envhosts/tree/qml\nRequires WinShun 0.23.0 or newer (shared host Qt 6.12).\n\n### Added\n\n- Per-row actions on the launcher list. Env rows: open the editor at that\n  variable (Enter), copy the raw value (Ctrl+Enter), copy the expanded value\n  (Shift+Enter, expandable rows), copy the name, copy `NAME=value`, quick-edit a\n  single-line value in place, delete. Hosts rows: enable / disable (Enter, named\n  after the outcome), edit and locate, copy the IP, hostname or whole line\n  (Ctrl+Enter), open the hosts file (Shift+Enter), delete the line.\n- Duplicate hosts entries (the same hostname on several lines) now have row\n  identities: the second and later occurrences get `-2`/`-3` id suffixes and\n  enable / disable / delete resolve that exact occurrence in file order, so\n  identical lines can be acted on independently.\n- A successful hosts enable / disable now keeps the launcher list open and\n  refreshes the same filter, instead of hiding the results.\n\n### Changed…",
-    "en": "# WinShun 0.10.0\n\nQML 版是唯一维护的版本；安装会替换旧版（含 GDI 0.7.5），设置和备份保留，草稿按版本类型隔离。\nQML is the only maintained edition. Installing this replaces the previous copy (including GDI 0.7.5); settings/backups are kept and drafts stay per backend.\n\n项目主页 / Home: https://github.com/ra9fael/winshun-envhosts/tree/qml\nRequires WinShun 0.23.0 or newer (shared host Qt 6.12).\n\n### Added\n\n- Per-row actions on the launcher list. Env rows: open the editor at that\n  variable (Enter), copy the raw value (Ctrl+Enter), copy the expanded value\n  (Shift+Enter, expandable rows), copy the name, copy `NAME=value`, quick-edit a\n  single-line value in place, delete. Hosts rows: enable / disable (Enter, named\n  after the outcome), edit and locate, copy the IP, hostname or whole line\n  (Ctrl+Enter), open the hosts file (Shift+Enter), delete the line.\n- Duplicate hosts entries (the same hostname on several lines) now have row\n  identities: the second and later occurrences get `-2`/`-3` id suffixes and\n  enable / disable / delete resolve that exact occurrence in file order, so\n  identical lines can be acted on independently.\n- A successful hosts enable / disable now keeps the launcher list open and\n  refreshes the same filter, instead of hiding the results.\n\n### Changed…"
+    "zh": "# WinShun 0.10.2\n\nQML 版是唯一维护的版本；安装会替换旧版（含 GDI 0.7.5），设置和备份保留，草稿按版本类型隔离。\nQML is the only maintained edition. Installing this replaces the previous copy (including GDI 0.7.5); settings/backups are kept and drafts stay per backend.\n\n项目主页 / Home: https://github.com/ra9fael/winshun-envhosts/tree/qml\nRequires WinShun 0.23.0 or newer (shared host Qt 6.12).\n\n### Changed\n\n- The key detail preview no longer includes a private-key section; a selected\n  private key can be loaded into the SSH agent directly from the public-key\n  actions.\n- Chinese SSH UI labels now use “代理” for the SSH agent. Loading a key runs\n  asynchronously without a console window and uses a native passphrase prompt.",
+    "en": "# WinShun 0.10.2\n\nQML 版是唯一维护的版本；安装会替换旧版（含 GDI 0.7.5），设置和备份保留，草稿按版本类型隔离。\nQML is the only maintained edition. Installing this replaces the previous copy (including GDI 0.7.5); settings/backups are kept and drafts stay per backend.\n\n项目主页 / Home: https://github.com/ra9fael/winshun-envhosts/tree/qml\nRequires WinShun 0.23.0 or newer (shared host Qt 6.12).\n\n### Changed\n\n- The key detail preview no longer includes a private-key section; a selected\n  private key can be loaded into the SSH agent directly from the public-key\n  actions.\n- Chinese SSH UI labels now use “代理” for the SSH agent. Loading a key runs\n  asynchronously without a console window and uses a native passphrase prompt."
   }
 }
