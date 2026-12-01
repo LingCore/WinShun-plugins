@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.3.4",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.3.4/winshun.gestures-2.3.4.wsplugin",
-  "sha256": "57ae2f35963f85d64ae0d0d7ae80f23c1efb0f85c8f2ebffa34767ff4a58e9de",
-  "size": 1534411,
+  "version": "2.3.5",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.3.5/winshun.gestures-2.3.5.wsplugin",
+  "sha256": "9ed734126731580a37e631f37b38872951498bdada6a422fb8a373808145e88e",
+  "size": 1535071,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -37,10 +37,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-11-30T23:30:33Z",
+  "releaseDate": "2026-12-01T11:31:27Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "设置鼠标手势触发键时，可以保存包含 Home、End、PgUp、PgDown 的快捷键组合。此前保存的 PgDn 写法继续有效。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
-    "en": "Mouse gesture trigger shortcuts can include Home, End, PgUp, and PgDown. Existing PgDn shortcuts continue to work. Existing permissions apply."
+    "zh": "修复快捷键录入控件空父对象布局警告，并在打开手势设置窗口前即时应答宿主，避免触发插件超时提示。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
+    "en": "Fixes a null-parent layout warning in the hotkey recorder control and replies to the host before launching the gestures settings window so opening settings never triggers a timeout. Existing permissions apply."
   }
 }
