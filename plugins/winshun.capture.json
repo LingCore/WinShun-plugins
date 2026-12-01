@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.49",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.49/winshun.capture-1.1.49.wsplugin",
-  "sha256": "98214e973a196b9711a0ab6842332bb4858420a3b83c971b5b3487be6176a5f7",
-  "size": 11414102,
+  "version": "1.1.50",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.50/winshun.capture-1.1.50.wsplugin",
+  "sha256": "dccacc4e87c49465066f1e259e83d4ba7d1f540cf378b71f3b51351c56e8a9e1",
+  "size": 11423589,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-11-30T23:30:31Z",
+  "releaseDate": "2026-12-01T11:31:19Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图和图片编辑器新增空心直箭头、空心曲线箭头。绘制前可选样式，也能在选中已有箭头后切换。箭头轮廓内仍可看到原图。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "The capture and image editors add hollow straight and curved arrows. Choose the style before drawing or change an existing arrow. The image remains visible inside the outline. Existing permissions apply."
+    "zh": "「已复制识别的文字」卡片新增钉住按钮与拖动移动；未钉住时点卡片外部或切换窗口立即消失、移开鼠标短暂后消失，可在设置中配置 2 秒、4 秒、不限时或关闭卡片（WinShun #531），并同步快捷键录入控件修复。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "Adds pin and drag support to the recognized-text OCR result card; when unpinned it dismisses on outside clicks or window switches and shortly after the pointer leaves, with configurable 2 s / 4 s / manual timing or off in settings (WinShun #531), alongside the hotkey recorder fix. Existing permissions apply."
   }
 }

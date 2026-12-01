@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "1.2.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.topmost-v1.2.0/winshun.topmost-1.2.0.wsplugin",
-  "sha256": "e318936ce5dd266a697b3e96c770c82b7f8df7b956d66fc80e7de1af7d504bf2",
-  "size": 249677,
+  "version": "1.2.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.topmost-v1.2.1/winshun.topmost-1.2.1.wsplugin",
+  "sha256": "f3352c61a01db51ecc2281c0ac87e7a5097939e038340305600e1edbf6aad50f",
+  "size": 250715,
   "name": {
     "zh": "窗口置顶",
     "en": "Always on top"
@@ -33,10 +33,10 @@
     "program": "WinShunTopmost.exe"
   },
   "minWinShun": "0.45.0",
-  "releaseDate": "2026-12-01T01:49:10Z",
+  "releaseDate": "2026-12-01T11:31:23Z",
   "dateAdded": "2026-11-25T06:06:10Z",
   "notes": {
-    "zh": "修复快捷键误报“前面没有可以置顶的窗口”、部分非前台/隐藏所有者窗口置顶失效、模态框归并及描边/提示条多处边界问题；搜索列表新增 UWP 商店应用真实名称与图标解析；新增 `elevated` 权限（仅在 Win顺 以管理员身份运行时可置顶管理员窗口，普通模式不提权，更新时需确认新增权限）。",
-    "en": "Fixes false “No window in front” hotkey failures, silent topmost failures on non-foreground/hidden-owner windows, modal dialog resolution, and border/pill edge cases; resolves real UWP app names and icons in the window list; adds optional `elevated` permission (pins administrator windows when WinShun itself runs as administrator; normal runs never elevate; updating prompts to confirm the new permission)."
+    "zh": "将置顶描边画在窗口边缘外侧（不挡住窗口内容），窗口叠放顺序变化时即时重排描边，并改进微信、QQ、Electron 等隐藏宿主窗口与模态框识别、解析 UWP 应用真实名称与图标。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.45.0",
+    "en": "Keeps the always-on-top border outside the window edge without obscuring content, restacks borders immediately on Z-order changes, improves foreground detection for hidden-owner apps (WeChat, QQ, Electron) and modal dialogs, and resolves real UWP app names and icons. Existing permissions apply."
   }
 }
