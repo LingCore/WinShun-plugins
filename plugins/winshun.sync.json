@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.0.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.sync-v1.0.1/winshun.sync-1.0.1.wsplugin",
-  "sha256": "fb2e840bdacb09e41dcfede684c5ce0cba49767d89e9d50606d32dbc21d3253d",
-  "size": 409342,
+  "version": "1.0.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.sync-v1.0.2/winshun.sync-1.0.2.wsplugin",
+  "sha256": "18171f33320727e5936be6f52629e0fc235b0f59297c6927ed72482f74015bbb",
+  "size": 415900,
   "name": {
     "zh": "剪贴板同步",
     "en": "Clipboard sync"
@@ -37,10 +37,10 @@
     "program": "WinShunSync.exe"
   },
   "minWinShun": "0.42.0",
-  "releaseDate": "2026-11-25T06:06:48Z",
+  "releaseDate": "2026-12-02T05:44:04Z",
   "dateAdded": "2026-11-20T07:25:21Z",
   "notes": {
-    "zh": "跟着 Win顺 0.46.0 的插件开发包重新构建，用起来没有变化。权限不变。",
-    "en": "Rebuilt with WinShun 0.46.0's plugin SDK; nothing changes in use. Permissions unchanged."
+    "zh": "复制图片时通过 OLE 直接向源程序获取位图，不再长时间占用剪贴板导致立刻粘贴失败；无其他设备在线时不打开剪贴板（Win顺 #538）。权限不变。",
+    "en": "Reads OLE-copied pictures directly from the source data object without holding the clipboard open, avoiding paste failures right after copying, and does not open the clipboard when no peers are online (WinShun #538). Permissions unchanged."
   }
 }
