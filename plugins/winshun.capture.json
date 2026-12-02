@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.50",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.50/winshun.capture-1.1.50.wsplugin",
-  "sha256": "dccacc4e87c49465066f1e259e83d4ba7d1f540cf378b71f3b51351c56e8a9e1",
-  "size": 11423589,
+  "version": "1.1.51",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.51/winshun.capture-1.1.51.wsplugin",
+  "sha256": "6aa2d39a466c154a3ba3b11771de022b37722373b58d14fa4c298b00bdf4d093",
+  "size": 11433351,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-01T11:31:19Z",
+  "releaseDate": "2026-12-02T09:24:46Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "「已复制识别的文字」卡片新增钉住按钮与拖动移动；未钉住时点卡片外部或切换窗口立即消失、移开鼠标短暂后消失，可在设置中配置 2 秒、4 秒、不限时或关闭卡片（WinShun #531），并同步快捷键录入控件修复。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "Adds pin and drag support to the recognized-text OCR result card; when unpinned it dismisses on outside clicks or window switches and shortly after the pointer leaves, with configurable 2 s / 4 s / manual timing or off in settings (WinShun #531), alongside the hotkey recorder fix. Existing permissions apply."
+    "zh": "截图尺寸不再压在选区里：选区贴着屏幕上边（比如截标题栏）时改放到选区下方或两侧，不挡要标注的地方（WinShun #540）。识别文字窗口没选中文字时按 Ctrl+C 复制全部并关闭，翻译部分有自己的关闭按钮；录屏按钮的悬停提示跟随“外观 › 悬停提示”开关；修正深色下个别按钮文字看不清的问题。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "The size label no longer sits inside the selection: with the selection at the top of the screen (a title bar) it goes under or beside it, clear of what you annotate (WinShun #540). In the text window Ctrl+C with nothing selected copies all and closes, and the translation part has its own close button; the recording buttons' tips follow Appearance › Hover tips; a few buttons that were hard to read in dark mode are fixed. Existing permissions apply."
   }
 }
