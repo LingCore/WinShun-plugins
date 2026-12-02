@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.51",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.51/winshun.capture-1.1.51.wsplugin",
-  "sha256": "6aa2d39a466c154a3ba3b11771de022b37722373b58d14fa4c298b00bdf4d093",
-  "size": 11433351,
+  "version": "1.1.52",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.52/winshun.capture-1.1.52.wsplugin",
+  "sha256": "74274fb8e88d3f7338723caf0b03a59b0466b4511316c91565690445c3d97b82",
+  "size": 11443297,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-02T09:24:46Z",
+  "releaseDate": "2026-12-02T11:27:34Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图尺寸不再压在选区里：选区贴着屏幕上边（比如截标题栏）时改放到选区下方或两侧，不挡要标注的地方（WinShun #540）。识别文字窗口没选中文字时按 Ctrl+C 复制全部并关闭，翻译部分有自己的关闭按钮；录屏按钮的悬停提示跟随“外观 › 悬停提示”开关；修正深色下个别按钮文字看不清的问题。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "The size label no longer sits inside the selection: with the selection at the top of the screen (a title bar) it goes under or beside it, clear of what you annotate (WinShun #540). In the text window Ctrl+C with nothing selected copies all and closes, and the translation part has its own close button; the recording buttons' tips follow Appearance › Hover tips; a few buttons that were hard to read in dark mode are fixed. Existing permissions apply."
+    "zh": "不用时占得少（WinShun #546）：没截过图时不建各屏的全屏遮罩、不载界面字体，第一次截图时才建（开机后第一次截图会稍慢一点，画面照样在按下快捷键时定格）；识别屏幕文字、截图翻译和识别文字窗口共用一个识别器，识别文字和公式的模型闲置 30 秒放掉；设置窗口关上 20 秒后放掉其中的页面；截图历史在后台低优先级写盘，翻看之前的画面（, .）改为按下时才读；内存里的贴图历史合计最多约 48 MB。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "Takes little memory while unused (WinShun #546): no full-screen overlays or interface fonts until the first capture (so the first capture after a start is a little slower; the screen is still frozen at the key press); reading screen text, screenshot translation and the text window share one reader, the text and formula readers are let go after 30 idle seconds, the settings window's pages 20 s after it closes; the capture history is written at low priority and earlier screens (, .) are read when pressed; the pin history in memory is about 48 MB at most. Existing permissions apply."
   }
 }

@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.3.6",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.3.6/winshun.gestures-2.3.6.wsplugin",
-  "sha256": "9545e132605d66d2098e436141a942716d902a48042615ef7cf6232fbd281908",
-  "size": 1535687,
+  "version": "2.3.7",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.3.7/winshun.gestures-2.3.7.wsplugin",
+  "sha256": "1572f39a24ae528772319714a93f6c54ed722a209e7b46183c2f0fe4ff4cb305",
+  "size": 1537446,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -37,10 +37,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-02T09:24:51Z",
+  "releaseDate": "2026-12-02T11:27:38Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "修正设置窗口里选中的标签和按键标记在深色下文字看不清的问题；用 Win顺 0.62.0 的共用代码重新编译。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
-    "en": "Fixes selected tabs and key marks that were hard to read in dark mode in the settings window; rebuilt with WinShun 0.62.0's shared code. Existing permissions apply."
+    "zh": "按着 Ctrl、Alt 或 Shift 画手势、动作是正好包含这些键的组合键时（比如按住 Ctrl 画、动作是 Ctrl+↑），画完马上执行，不用先松开按键（WinShun #472）；闲着时少占内存（WinShun #546）；用 Win顺 0.63.0 的共用代码重新编译。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
+    "en": "A gesture drawn with Ctrl, Alt or Shift held whose action is a shortcut containing those very keys (Ctrl held, Ctrl+↑) runs at once, without waiting for the keys to be let go (WinShun #472); less memory while idle (WinShun #546); rebuilt with WinShun 0.63.0's shared code. Existing permissions apply."
   }
 }
