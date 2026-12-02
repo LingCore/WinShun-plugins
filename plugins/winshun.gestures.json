@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.3.5",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.3.5/winshun.gestures-2.3.5.wsplugin",
-  "sha256": "9ed734126731580a37e631f37b38872951498bdada6a422fb8a373808145e88e",
-  "size": 1535071,
+  "version": "2.3.6",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.3.6/winshun.gestures-2.3.6.wsplugin",
+  "sha256": "9545e132605d66d2098e436141a942716d902a48042615ef7cf6232fbd281908",
+  "size": 1535687,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -37,10 +37,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-01T11:31:27Z",
+  "releaseDate": "2026-12-02T09:24:51Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "修复快捷键录入控件空父对象布局警告，并在打开手势设置窗口前即时应答宿主，避免触发插件超时提示。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
-    "en": "Fixes a null-parent layout warning in the hotkey recorder control and replies to the host before launching the gestures settings window so opening settings never triggers a timeout. Existing permissions apply."
+    "zh": "修正设置窗口里选中的标签和按键标记在深色下文字看不清的问题；用 Win顺 0.62.0 的共用代码重新编译。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
+    "en": "Fixes selected tabs and key marks that were hard to read in dark mode in the settings window; rebuilt with WinShun 0.62.0's shared code. Existing permissions apply."
   }
 }
