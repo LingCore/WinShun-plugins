@@ -6,10 +6,10 @@
   "categories": [
     "system"
   ],
-  "version": "0.1.8",
-  "url": "https://github.com/ra9fael/winshun-volume/releases/download/v0.1.8/ra9fael.volume-0.1.8.wsplugin",
-  "sha256": "a47280451c6e78ca2247cad201c5a8a15cedef6b01eacdba08ebd1786ba5cfde",
-  "size": 819072,
+  "version": "0.1.9",
+  "url": "https://github.com/ra9fael/winshun-volume/releases/download/v0.1.9/ra9fael.volume-0.1.9.wsplugin",
+  "sha256": "5a9186f19c588a84ef920d6d710ae3fbb6e063d9bf62953a3adc51bc3b92229e",
+  "size": 826698,
   "name": {
     "zh": "任务栏音量",
     "en": "Taskbar volume"
@@ -33,10 +33,10 @@
     "program": "volume.exe"
   },
   "minWinShun": "0.22.0",
-  "releaseDate": "2026-11-16T14:42:55Z",
+  "releaseDate": "2026-12-02T17:48:42Z",
   "dateAdded": "2026-11-07T09:20:07Z",
   "notes": {
-    "zh": "- 右下角浮层贴住工作区底边和右边（0px），滚轮与消息两种模式统一为 340px\n  宽。系统托盘音量卡片最宽约 312px，现在被完整盖住，左侧不再露出白色\n  卡片；两种模式之间切换时面板也不再改变宽度。\n- 静音、无音频会话等状态提示改为两行：上方灰色显示设备名或应用名，下方\n  粗体显示状态；没有目标的错误仍单行居中。\n- 浮层可见期间每 30ms 重新申明置顶，系统气泡弹出时不会盖住面板。",
-    "en": "- 右下角浮层贴住工作区底边和右边（0px），滚轮与消息两种模式统一为 340px\n  宽。系统托盘音量卡片最宽约 312px，现在被完整盖住，左侧不再露出白色\n  卡片；两种模式之间切换时面板也不再改变宽度。\n- 静音、无音频会话等状态提示改为两行：上方灰色显示设备名或应用名，下方\n  粗体显示状态；没有目标的错误仍单行居中。\n- 浮层可见期间每 30ms 重新申明置顶，系统气泡弹出时不会盖住面板。"
+    "zh": "- 对 UWP 应用（如「媒体播放器」以及其它打包应用）的任务栏图标按 Ctrl+滚轮或\n  Ctrl+左键没有反应：该按钮的窗口属于 `ApplicationFrameHost`，它的进程没有音频\n  会话，于是手势找不到会话，提示「没有音频会话」。现在会顺着窗口找到它承载的\n  应用进程——用框架窗口报告的 AppUserModelID，在 Windows 10／早期 Windows 11\n  上经由子窗口，在较新的 Windows 11 上经由框架合成的那一个独立顶层窗口——因此\n  手势能调到真正在播放声音的那个应用。",
+    "en": "- 对 UWP 应用（如「媒体播放器」以及其它打包应用）的任务栏图标按 Ctrl+滚轮或\n  Ctrl+左键没有反应：该按钮的窗口属于 `ApplicationFrameHost`，它的进程没有音频\n  会话，于是手势找不到会话，提示「没有音频会话」。现在会顺着窗口找到它承载的\n  应用进程——用框架窗口报告的 AppUserModelID，在 Windows 10／早期 Windows 11\n  上经由子窗口，在较新的 Windows 11 上经由框架合成的那一个独立顶层窗口——因此\n  手势能调到真正在播放声音的那个应用。"
   }
 }
