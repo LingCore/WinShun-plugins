@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.53",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.53/winshun.capture-1.1.53.wsplugin",
-  "sha256": "98e3c457dcfa36d413253098f8ef9b23a397f51a9dc3e0080c4bc8388c9b28ca",
-  "size": 11455333,
+  "version": "1.1.54",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.54/winshun.capture-1.1.54.wsplugin",
+  "sha256": "40ca226ea5074bba3aceb765bb28e559f201acefb7ee5b23c7348d5becfb69f1",
+  "size": 11472348,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-03T02:53:16Z",
+  "releaseDate": "2026-12-03T07:07:23Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "开机后第一次按截图快捷键也马上出来（多块屏时 1.1.52 要等将近 1 秒，看起来像没反应）：插件启动后在后台先把截图界面准备好。截过图后不再一直占着整屏大小的显卡缓冲：两块屏从约 300 MB 显存降到约 25 MB，10 分钟不截图再全部放掉；之后每次截图仍约 0.1 秒弹出。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "The first capture key after a start shows at once (with several monitors 1.1.52 took nearly a second and looked like no response): the plugin gets the capture screen ready in the background after it starts. After a capture it no longer keeps screen-sized graphics buffers: on two monitors about 300 MB of video memory goes down to about 25 MB, and all of it goes after 10 minutes without a capture; each capture still shows in about 0.1 s. Existing permissions apply."
+    "zh": "曲线箭头、空心箭头不再拖慢电脑：画了一屏箭头之后，拖动和移动鼠标照样跟手（拖动时一帧从约 45 毫秒降到约 5 毫秒，鼠标停在箭头上方移动时 CPU 占用只剩几分之一）。打码的“涂抹”更快：“抹平”一笔松手不再停顿（横跨整块屏的一笔从 1.6 秒降到 0.13 秒），往左、往上涂的笔画两头不再漏出一像素宽没盖住的边。杀毒软件正在读刚存下的截图时，截图历史等它读完再收好，不再丢掉这一张。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "Curved and hollow arrows no longer slow the computer down: with a screenful of them, dragging and moving the mouse stay smooth (a frame while dragging from about 45 ms to about 5 ms; the mouse moving over them takes a fraction of the CPU it did). The redaction Brush is faster: letting go of a Smooth stroke no longer pauses (a stroke across a whole screen from 1.6 s to 0.13 s), and strokes painted leftward or upward no longer leave a pixel-wide edge uncovered at their ends. When a virus scanner is reading a capture just saved, the capture history waits for it instead of dropping that capture. Existing permissions apply."
   }
 }
