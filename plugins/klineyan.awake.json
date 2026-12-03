@@ -1,0 +1,45 @@
+{
+  "id": "klineyan.awake",
+  "repo": "klineyan/winshun-awake",
+  "autoUpdate": true,
+  "review": "unreviewed-native",
+  "categories": [
+    "system"
+  ],
+  "version": "0.1.2",
+  "url": "https://github.com/klineyan/winshun-awake/releases/download/v0.1.2/klineyan.awake-0.1.2.wsplugin",
+  "sha256": "2aaf2ecefd80ec3fdde979be1a5e267e7085d9f405852510a03848ba0d617bf8",
+  "size": 352689,
+  "name": {
+    "zh": "保持唤醒",
+    "en": "Keep awake"
+  },
+  "description": {
+    "zh": "四种保活模式：关闭、无限期、定时、到指定时间；可单独保持屏幕常亮，锁屏时自动释放屏幕请求",
+    "en": "Off, indefinite, timed or until a time; the display can be kept on separately and is released while locked"
+  },
+  "author": "klineyan",
+  "license": "MIT",
+  "homepage": "",
+  "keywords": [
+    "awake",
+    "唤醒",
+    "保持唤醒"
+  ],
+  "permissions": [
+    "clipboard:write",
+    "ui",
+    "system:settings"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "awake.exe"
+  },
+  "minWinShun": "0.22.0",
+  "releaseDate": "2026-12-03T09:29:00Z",
+  "dateAdded": "2026-12-03T09:46:06Z",
+  "notes": {
+    "zh": "四种保活模式：关闭、无限期、定时、到指定时间；可单独保持屏幕常亮，锁屏时自动释放屏幕请求",
+    "en": "Off, indefinite, timed or until a time; the display can be kept on separately and is released while locked"
+  }
+}
