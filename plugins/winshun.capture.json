@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.52",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.52/winshun.capture-1.1.52.wsplugin",
-  "sha256": "74274fb8e88d3f7338723caf0b03a59b0466b4511316c91565690445c3d97b82",
-  "size": 11443297,
+  "version": "1.1.53",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.53/winshun.capture-1.1.53.wsplugin",
+  "sha256": "98e3c457dcfa36d413253098f8ef9b23a397f51a9dc3e0080c4bc8388c9b28ca",
+  "size": 11455333,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-02T11:27:34Z",
+  "releaseDate": "2026-12-03T02:53:16Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "不用时占得少（WinShun #546）：没截过图时不建各屏的全屏遮罩、不载界面字体，第一次截图时才建（开机后第一次截图会稍慢一点，画面照样在按下快捷键时定格）；识别屏幕文字、截图翻译和识别文字窗口共用一个识别器，识别文字和公式的模型闲置 30 秒放掉；设置窗口关上 20 秒后放掉其中的页面；截图历史在后台低优先级写盘，翻看之前的画面（, .）改为按下时才读；内存里的贴图历史合计最多约 48 MB。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "Takes little memory while unused (WinShun #546): no full-screen overlays or interface fonts until the first capture (so the first capture after a start is a little slower; the screen is still frozen at the key press); reading screen text, screenshot translation and the text window share one reader, the text and formula readers are let go after 30 idle seconds, the settings window's pages 20 s after it closes; the capture history is written at low priority and earlier screens (, .) are read when pressed; the pin history in memory is about 48 MB at most. Existing permissions apply."
+    "zh": "开机后第一次按截图快捷键也马上出来（多块屏时 1.1.52 要等将近 1 秒，看起来像没反应）：插件启动后在后台先把截图界面准备好。截过图后不再一直占着整屏大小的显卡缓冲：两块屏从约 300 MB 显存降到约 25 MB，10 分钟不截图再全部放掉；之后每次截图仍约 0.1 秒弹出。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "The first capture key after a start shows at once (with several monitors 1.1.52 took nearly a second and looked like no response): the plugin gets the capture screen ready in the background after it starts. After a capture it no longer keeps screen-sized graphics buffers: on two monitors about 300 MB of video memory goes down to about 25 MB, and all of it goes after 10 minutes without a capture; each capture still shows in about 0.1 s. Existing permissions apply."
   }
 }
