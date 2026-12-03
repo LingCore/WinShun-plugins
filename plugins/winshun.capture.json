@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.54",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.54/winshun.capture-1.1.54.wsplugin",
-  "sha256": "40ca226ea5074bba3aceb765bb28e559f201acefb7ee5b23c7348d5becfb69f1",
-  "size": 11472348,
+  "version": "1.1.55",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.55/winshun.capture-1.1.55.wsplugin",
+  "sha256": "4603f5839feffd82143d1c6b11e9992cd844b933fea5786ab8d7f37903e79360",
+  "size": 11482770,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-03T07:07:23Z",
+  "releaseDate": "2026-12-03T09:31:16Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "曲线箭头、空心箭头不再拖慢电脑：画了一屏箭头之后，拖动和移动鼠标照样跟手（拖动时一帧从约 45 毫秒降到约 5 毫秒，鼠标停在箭头上方移动时 CPU 占用只剩几分之一）。打码的“涂抹”更快：“抹平”一笔松手不再停顿（横跨整块屏的一笔从 1.6 秒降到 0.13 秒），往左、往上涂的笔画两头不再漏出一像素宽没盖住的边。杀毒软件正在读刚存下的截图时，截图历史等它读完再收好，不再丢掉这一张。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "Curved and hollow arrows no longer slow the computer down: with a screenful of them, dragging and moving the mouse stay smooth (a frame while dragging from about 45 ms to about 5 ms; the mouse moving over them takes a fraction of the CPU it did). The redaction Brush is faster: letting go of a Smooth stroke no longer pauses (a stroke across a whole screen from 1.6 s to 0.13 s), and strokes painted leftward or upward no longer leave a pixel-wide edge uncovered at their ends. When a virus scanner is reading a capture just saved, the capture history waits for it instead of dropping that capture. Existing permissions apply."
+    "zh": "在任务视图（Win+Tab）里按截图快捷键也能截图：任务视图先自动关上，截图界面随即出来（约半秒），不用再先按一次 Esc。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "The capture key works over Task View (Win+Tab) too: Task View closes by itself and the capture screen comes up in about half a second, with no need to press Esc first. Existing permissions apply."
   }
 }
