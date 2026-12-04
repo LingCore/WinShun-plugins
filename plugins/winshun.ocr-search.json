@@ -6,10 +6,10 @@
     "search",
     "images"
   ],
-  "version": "1.0.41",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.41/winshun.ocr-search-1.0.41.wsplugin",
-  "sha256": "7ea8e67f9293155683b03255ab6bff481b594fa4db7a98d3554dc91adcbd845f",
-  "size": 1401554,
+  "version": "1.0.42",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.42/winshun.ocr-search-1.0.42.wsplugin",
+  "sha256": "111b7c01345b689eca5a3ee9f7d301c270977cac5b6792d7f3e128b40ffd5e94",
+  "size": 1409340,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.63.0",
-  "releaseDate": "2026-12-02T11:27:43Z",
+  "minWinShun": "0.65.0",
+  "releaseDate": "2026-12-04T05:40:27Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "窗口关上后放掉图形资源和脚本内存，闲着时少占内存（WinShun #546）；用 Win顺 0.63.0 的共用代码重新编译，要先把 Win顺 更新到 0.63.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.63.0",
-    "en": "Lets go of the window's graphics and script memory once it is closed, so it takes less memory while idle (WinShun #546); rebuilt with WinShun 0.63.0's shared code, which it needs first. Existing permissions apply."
+    "zh": "用 Win顺 0.65.0 的共用代码重新编译，要先把 Win顺 更新到 0.65.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.65.0",
+    "en": "Rebuilt with WinShun 0.65.0's shared code, which it needs first. Existing permissions apply."
   }
 }

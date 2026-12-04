@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.55",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.55/winshun.capture-1.1.55.wsplugin",
-  "sha256": "4603f5839feffd82143d1c6b11e9992cd844b933fea5786ab8d7f37903e79360",
-  "size": 11482770,
+  "version": "1.1.56",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.56/winshun.capture-1.1.56.wsplugin",
+  "sha256": "82183bb7af5b9930a94f81a687336cf7c39548d9346176ba297d6a13906166e0",
+  "size": 11492778,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-03T09:31:16Z",
+  "releaseDate": "2026-12-04T05:39:59Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "在任务视图（Win+Tab）里按截图快捷键也能截图：任务视图先自动关上，截图界面随即出来（约半秒），不用再先按一次 Esc。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "The capture key works over Task View (Win+Tab) too: Task View closes by itself and the capture screen comes up in about half a second, with no need to press Esc first. Existing permissions apply."
+    "zh": "录屏控制条出来后按 Enter 就开始录，倒计时中按 Enter 立刻开始（WinShun #563）；开始菜单的搜索框里打了字时按截图快捷键，截图界面也能直接用键盘（以前开始菜单只清空文字、仍占着键盘）；内存紧张时，留给下次截图的部分锁在内存里，放了一夜再截图不用再从硬盘读回（WinShun #564）；用 Win顺 0.65.0 的共用代码重新编译。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "Once the recording controls are up, Enter starts recording, and during the countdown starts it at once (WinShun #563); with words typed in Start's search box, the capture screen gets the keyboard too (Start used to only clear them and keep it); while Windows is short of memory, what is kept for the next capture is held in memory, so a capture after a night idle is not read back from the disk (WinShun #564); rebuilt with WinShun 0.65.0's shared code. Existing permissions apply."
   }
 }
