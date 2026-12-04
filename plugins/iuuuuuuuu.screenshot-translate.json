@@ -7,10 +7,10 @@
     "images",
     "ai"
   ],
-  "version": "0.4.47",
-  "url": "https://github.com/iuuuuuuuu/winshun-screenshot-translate/releases/download/v0.4.47/iuuuuuuuu.screenshot-translate-0.4.47.wsplugin",
-  "sha256": "1eaa32b8d6997fdcf1601dc1142a869e54d5716816950b737845576dfb594870",
-  "size": 8239299,
+  "version": "0.4.49",
+  "url": "https://github.com/iuuuuuuuu/winshun-screenshot-translate/releases/download/v0.4.49/iuuuuuuuu.screenshot-translate-0.4.49.wsplugin",
+  "sha256": "83c309ed2a9e1967b66615eb80480fb53c7f4b1d503d86bbacfc62125cbaf939",
+  "size": 8272851,
   "name": {
     "zh": "截图翻译",
     "en": "Screenshot Translate"
@@ -47,10 +47,10 @@
     "program": "ScreenshotTranslate.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-03T00:40:44Z",
+  "releaseDate": "2026-12-04T08:14:37Z",
   "dateAdded": "2026-11-05T23:48:00Z",
   "notes": {
-    "zh": "- 截图中同一栏的跨行正文会合成一段翻译，减少句子中途断开的情况。\n- 译文字号更接近原图，表格保留原对齐和边线，窄格优先缩字，译文仍可选中复制。\n- 英译中性能表会区分「帧数」「耗时」「主线程占用」等术语。\n- 倾斜截图中相邻文字框重叠时，保留同一栏的阅读顺序。\n\n在 WinShun 中安装或更新时，选择 `iuuuuuuuu.screenshot-translate-0.4.47.wsplugin`。ECDICT 词库附件仅供离线查词使用。",
-    "en": "- 截图中同一栏的跨行正文会合成一段翻译，减少句子中途断开的情况。\n- 译文字号更接近原图，表格保留原对齐和边线，窄格优先缩字，译文仍可选中复制。\n- 英译中性能表会区分「帧数」「耗时」「主线程占用」等术语。\n- 倾斜截图中相邻文字框重叠时，保留同一栏的阅读顺序。\n\n在 WinShun 中安装或更新时，选择 `iuuuuuuuu.screenshot-translate-0.4.47.wsplugin`。ECDICT 词库附件仅供离线查词使用。"
+    "zh": "本版修复长文边翻译边滚动时的回顶和抖动，并新增 Markdown 富文本显示。\n\n- **稳定阅读长文**：普通分批和 AI 流式输出不再用空段落占位；后续译文保留当前阅读位置与文字选区。\n- **滚动更平稳**：开始滚动后固定小窗尺寸；拖住滚动条时保持拖动比例，新增译文不打断滚动惯性，翻译完成时不再伸缩或重复淡入。\n- **富文本显示**：划词小窗、完整译文和独立面板支持 Markdown 标题、加粗、列表、引用、表格和代码块，保留选中复制及原文/译文对应高亮。\n- **小屏幕布局**：展开原文时，先扣除标题与工具栏的高度，让译文保留更多阅读空间。\n- **字体与编辑体验**：译文沿用插件字体和主题，修复原文编辑框滚动时被光标拉回的问题。\n\n验证包含实际 HTTP 分批返回、SSE 流式输出、拖动中更新、滚动惯性，以及浅深主题下的富文本绘制；发布流水线继续执行取词、Firefox、OCR 和渠道回归。\n\n下载安装附件中的 `iuuuuuuuu.screenshot-translate-0.4.49.wsplugin`。需要 Windows 10/11 x64 和 WinShun 0.23.0 或更新版本，复用宿主 Qt，无需安装 Python。已有配置与词典、OCR 模型保留。\n\nHTML 按文字显示，Markdown 图片仅显示替代文字。`ecdict-39cfb967-v2.bin` 是可选离线词典，已有词典无需重复下载；两个 `.sha256` 文件用于校验附件。",
+    "en": "本版修复长文边翻译边滚动时的回顶和抖动，并新增 Markdown 富文本显示。\n\n- **稳定阅读长文**：普通分批和 AI 流式输出不再用空段落占位；后续译文保留当前阅读位置与文字选区。\n- **滚动更平稳**：开始滚动后固定小窗尺寸；拖住滚动条时保持拖动比例，新增译文不打断滚动惯性，翻译完成时不再伸缩或重复淡入。\n- **富文本显示**：划词小窗、完整译文和独立面板支持 Markdown 标题、加粗、列表、引用、表格和代码块，保留选中复制及原文/译文对应高亮。\n- **小屏幕布局**：展开原文时，先扣除标题与工具栏的高度，让译文保留更多阅读空间。\n- **字体与编辑体验**：译文沿用插件字体和主题，修复原文编辑框滚动时被光标拉回的问题。\n\n验证包含实际 HTTP 分批返回、SSE 流式输出、拖动中更新、滚动惯性，以及浅深主题下的富文本绘制；发布流水线继续执行取词、Firefox、OCR 和渠道回归。\n\n下载安装附件中的 `iuuuuuuuu.screenshot-translate-0.4.49.wsplugin`。需要 Windows 10/11 x64 和 WinShun 0.23.0 或更新版本，复用宿主 Qt，无需安装 Python。已有配置与词典、OCR 模型保留。\n\nHTML 按文字显示，Markdown 图片仅显示替代文字。`ecdict-39cfb967-v2.bin` 是可选离线词典，已有词典无需重复下载；两个 `.sha256` 文件用于校验附件。"
   }
 }
