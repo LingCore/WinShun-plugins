@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "1.1.8",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.explorer-tabs-v1.1.8/winshun.explorer-tabs-1.1.8.wsplugin",
-  "sha256": "e4786ae5b608202686fd5d4e126c076e04b7e09fad8f960c23943e097bb6928d",
-  "size": 284826,
+  "version": "1.2.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.explorer-tabs-v1.2.0/winshun.explorer-tabs-1.2.0.wsplugin",
+  "sha256": "00c9c0d6f717dab04079b205b0f8edaaa2e9581128714799d2a00c1d7d0eda83",
+  "size": 302606,
   "name": {
     "en": "Explorer tabs",
     "zh": "资源管理器标签页"
@@ -32,11 +32,11 @@
     "mode": "resident",
     "program": "WinShunExplorerTabs.exe"
   },
-  "minWinShun": "0.57.0",
-  "releaseDate": "2026-11-30T09:30:22Z",
+  "minWinShun": "0.66.0",
+  "releaseDate": "2026-12-04T08:42:27Z",
   "dateAdded": "2026-11-04T03:02:24Z",
   "notes": {
-    "zh": "说明更新：Win顺 0.57.0 起，Win顺 以管理员身份运行时插件也以管理员身份运行，不用再在卡片上点“确认”。随 Win顺 0.57.0 一起编译，要先把 Win顺 更新到 0.57.0。权限不变。",
-    "en": "README: with WinShun 0.57.0 or later the plugin runs as administrator whenever WinShun does, with no confirming on its card. Built with WinShun 0.57.0, which it needs first. Permissions unchanged."
+    "zh": "“打开上次的标签页”找回的是刚关掉的那个窗口和它的标签页，再往前关掉的窗口（最多 5 个）列在下面几行，写着里面有哪些文件夹、多久前关的（#567）。新设置“再打开资源管理器时带回上次的标签页”（默认关）：窗口都关掉以后，下次打开资源管理器，刚关掉的标签页自动加进新窗口，新打开的文件夹仍在最前面（#565）。随 Win顺 0.66.0 一起编译，要先把 Win顺 更新到 0.66.0。权限不变。\n\n最低宿主版本 · Minimum WinShun: 0.66.0",
+    "en": "\"Open the tabs from last time\" brings back the window just closed with its tabs, and the windows closed before it (five at most) are listed under it with their folders and how long ago (#567). New setting, Bring the tabs back when File Explorer opens again (off by default): after the last window was closed, the next one opened gets those tabs again, the folder it opened with staying in front (#565). Built with WinShun 0.66.0, which it needs first. Permissions unchanged."
   }
 }
