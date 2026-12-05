@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.58",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.58/winshun.capture-1.1.58.wsplugin",
-  "sha256": "b5f1b67402d724f732769c9361b1fc0379de387ebfd0b90553611f201ac7d8db",
-  "size": 11492956,
+  "version": "1.1.59",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.59/winshun.capture-1.1.59.wsplugin",
+  "sha256": "9d65f9249936b69dc7199c1aef903e389d27bb20243607b75add493dce7063c4",
+  "size": 11493870,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-05T05:14:06Z",
+  "releaseDate": "2026-12-05T10:33:19Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "文字工具：写完一段字，在图上别处点一下就落定并在点的地方开始下一段，不用再点两次；点快了成了双击也只是开始下一段，不再当成“双击复制”把截图结束掉（#574）。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "Text tool: after typing a text, one click elsewhere sets it down and starts the next one there, with no second click; a quick double click only begins the next text and no longer ends the capture by copying it (#574). Existing permissions apply."
+    "zh": "用 Win顺 0.69.0 的共用代码重新编译：按钮的悬停提示在点击后收起，按钮随窗口移动时不再跟着跑。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "Rebuilt with WinShun 0.69.0's shared code: a button's hover tip goes at the click and no longer rides along when the button moves with its window. Existing permissions apply."
   }
 }

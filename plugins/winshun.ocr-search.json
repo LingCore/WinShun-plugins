@@ -6,10 +6,10 @@
     "search",
     "images"
   ],
-  "version": "1.0.42",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.42/winshun.ocr-search-1.0.42.wsplugin",
-  "sha256": "111b7c01345b689eca5a3ee9f7d301c270977cac5b6792d7f3e128b40ffd5e94",
-  "size": 1409340,
+  "version": "1.0.43",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.43/winshun.ocr-search-1.0.43.wsplugin",
+  "sha256": "63e84e2bd4b97671f358058922dfa5bfcc991f6a9ed5b55ecc03c41144ba53e6",
+  "size": 1409993,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.65.0",
-  "releaseDate": "2026-12-04T05:40:27Z",
+  "minWinShun": "0.69.0",
+  "releaseDate": "2026-12-05T10:33:32Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "用 Win顺 0.65.0 的共用代码重新编译，要先把 Win顺 更新到 0.65.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.65.0",
-    "en": "Rebuilt with WinShun 0.65.0's shared code, which it needs first. Existing permissions apply."
+    "zh": "用 Win顺 0.69.0 的共用代码重新编译（悬停提示在点击后收起），需要先把 Win顺 更新到 0.69.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.69.0",
+    "en": "Rebuilt with WinShun 0.69.0's shared code (a hover tip goes at a click); it needs WinShun 0.69.0 first. Existing permissions apply."
   }
 }

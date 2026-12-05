@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.4.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.4.0/winshun.gestures-2.4.0.wsplugin",
-  "sha256": "12f6fd01a09a8c2f101dbcdc1673a8c26f6216844dc2aa3fec131f34ca3284d7",
-  "size": 1551174,
+  "version": "2.4.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.4.1/winshun.gestures-2.4.1.wsplugin",
+  "sha256": "72963b27c7f8fcf942f9dbc2bf975a58233ada39f83ac7f6565465e711e3aa34",
+  "size": 1551903,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -37,10 +37,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-05T05:13:46Z",
+  "releaseDate": "2026-12-05T10:33:24Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "贴着屏幕边滚滚轮（#570）：鼠标顶住屏幕边再滚滚轮，滚一格做一次；四条边的向上滚、向下滚各设一个动作，在设置窗口“角落和屏幕边”一页下面设置，默认都没设。顶住时那条边上亮起一小段，离开几个像素滚轮就照常滚页面。新动作“亮度加”“亮度减”：调鼠标所在那块屏幕，笔记本自己的屏幕直接调，外接显示器要支持并打开 DDC/CI。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
-    "en": "The wheel at a screen edge (#570): push the pointer against a screen edge and turn the wheel, one action a notch; each edge has one for up and one for down, set at the bottom of the corners and edges page (none by default). A short bar lights up on the edge while the pointer is held there; a few pixels away the wheel scrolls as usual. New actions Brightness up and Brightness down change the screen under the pointer: a laptop's own screen directly, a monitor with DDC/CI turned on. Existing permissions apply."
+    "zh": "用 Win顺 0.69.0 的共用代码重新编译：设置窗口里的悬停提示在点击后收起。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
+    "en": "Rebuilt with WinShun 0.69.0's shared code: hover tips in the settings window go at a click. Existing permissions apply."
   }
 }

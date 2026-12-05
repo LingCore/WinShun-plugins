@@ -6,10 +6,10 @@
     "search",
     "ai"
   ],
-  "version": "1.3.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.semantic-v1.3.1/winshun.semantic-1.3.1.wsplugin",
-  "sha256": "5fe127bc2570a324069f0c2cfd0775593f2d91a78018d0bc64ac4057fb8f4ffe",
-  "size": 331615,
+  "version": "1.3.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.semantic-v1.3.2/winshun.semantic-1.3.2.wsplugin",
+  "sha256": "f700893746fec541bfd949bc87b350e9b13ea17926c649df3f8901a735a1f5e7",
+  "size": 331519,
   "name": {
     "zh": "按意思找",
     "en": "Search by meaning"
@@ -34,10 +34,10 @@
     "program": "WinShunSemantic.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-01T11:31:35Z",
+  "releaseDate": "2026-12-05T10:33:08Z",
   "dateAdded": "2026-11-01T08:10:33Z",
   "notes": {
-    "zh": "同步 Win顺 0.60.0 本机非 NTFS 磁盘与遍历模式内容索引支持，更新空内容索引时的原因提示文案。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.17.0",
-    "en": "Updates empty content-index hint messages to match WinShun 0.60.0 support for non-NTFS drives and walked local folders. Existing permissions apply."
+    "zh": "闲着时把内存还回去（#577）：电脑内存用到七成以上时也照常归还，不再一直占着。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.17.0",
+    "en": "Idle memory goes back (#577), also with 70% or more of the PC's memory in use. Existing permissions apply."
   }
 }

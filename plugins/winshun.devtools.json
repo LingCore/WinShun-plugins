@@ -5,10 +5,10 @@
   "categories": [
     "developer"
   ],
-  "version": "1.0.17",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.17/winshun.devtools-1.0.17.wsplugin",
-  "sha256": "84987c1bef553bcba74466c6b35491e963b57f4777aebb3b778b69b172bf2044",
-  "size": 1084505,
+  "version": "1.0.18",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.18/winshun.devtools-1.0.18.wsplugin",
+  "sha256": "b60e792250e83b6b3d5a16e3bf2f9f9924db457880f5586506096bc480f77a17",
+  "size": 1085289,
   "name": {
     "en": "Developer tools",
     "zh": "开发工具"
@@ -33,11 +33,11 @@
     "mode": "resident",
     "program": "WinShunDevTools.exe"
   },
-  "minWinShun": "0.65.0",
-  "releaseDate": "2026-12-04T05:40:14Z",
+  "minWinShun": "0.69.0",
+  "releaseDate": "2026-12-05T10:33:28Z",
   "dateAdded": "2026-11-18T10:12:26Z",
   "notes": {
-    "zh": "用 Win顺 0.65.0 的共用代码重新编译，要先把 Win顺 更新到 0.65.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.65.0",
-    "en": "Rebuilt with WinShun 0.65.0's shared code, which it needs first. Existing permissions apply."
+    "zh": "用 Win顺 0.69.0 的共用代码重新编译（悬停提示在点击后收起），需要先把 Win顺 更新到 0.69.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.69.0",
+    "en": "Rebuilt with WinShun 0.69.0's shared code (a hover tip goes at a click); it needs WinShun 0.69.0 first. Existing permissions apply."
   }
 }
