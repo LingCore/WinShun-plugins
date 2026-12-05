@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.57",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.57/winshun.capture-1.1.57.wsplugin",
-  "sha256": "bceaa48e0b4f46c7b9612dacb125a61d40cb974fdab93f08b4e07056c7c9633d",
-  "size": 11492835,
+  "version": "1.1.58",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.58/winshun.capture-1.1.58.wsplugin",
+  "sha256": "b5f1b67402d724f732769c9361b1fc0379de387ebfd0b90553611f201ac7d8db",
+  "size": 11492956,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-04T10:38:23Z",
+  "releaseDate": "2026-12-05T05:14:06Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "诊断日志里卡顿时读调用栈的代码换成和主程序共用的一份（Win顺 0.67.0 新加的“空闲时占处理器”记录也用它），用法和记录的内容不变。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "The code that reads the call stacks for the stall records is now shared with the main program (WinShun 0.67.0's new record of what keeps the processor busy at rest uses it too); nothing changes in use or in what is recorded. Existing permissions apply."
+    "zh": "文字工具：写完一段字，在图上别处点一下就落定并在点的地方开始下一段，不用再点两次；点快了成了双击也只是开始下一段，不再当成“双击复制”把截图结束掉（#574）。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "Text tool: after typing a text, one click elsewhere sets it down and starts the next one there, with no second click; a quick double click only begins the next text and no longer ends the capture by copying it (#574). Existing permissions apply."
   }
 }

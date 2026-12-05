@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "1.2.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.explorer-tabs-v1.2.1/winshun.explorer-tabs-1.2.1.wsplugin",
-  "sha256": "21cd4c414c9e3a97059154d1cac0d3c699a6f5296059ea9785c8a4d8b0e1f94e",
-  "size": 302902,
+  "version": "1.3.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.explorer-tabs-v1.3.0/winshun.explorer-tabs-1.3.0.wsplugin",
+  "sha256": "03149fd048b6266d02efda3947a014fe91d4a60b54fe9d528c94ac3225534edd",
+  "size": 311593,
   "name": {
     "en": "Explorer tabs",
     "zh": "资源管理器标签页"
@@ -32,11 +32,11 @@
     "mode": "resident",
     "program": "WinShunExplorerTabs.exe"
   },
-  "minWinShun": "0.66.0",
-  "releaseDate": "2026-12-04T09:52:33Z",
+  "minWinShun": "0.68.0",
+  "releaseDate": "2026-12-05T05:13:56Z",
   "dateAdded": "2026-11-04T03:02:24Z",
   "notes": {
-    "zh": "修复：标签页里开着“此电脑”（或 Win+E 打开的其他位置）、但它不在最前面时，按 Win+E 会把别的标签页关掉，窗口还可能卡死（#567）。现在多开的那个标签页要等 Explorer 建好后才关，只关它自己；关不掉就留着，不动别的标签页。权限不变。\n\n最低宿主版本 · Minimum WinShun: 0.66.0",
-    "en": "Fix: with This PC (or wherever Win+E opens) in a tab that is not in front, Win+E could close another of the window's tabs and hang the window (#567). The extra tab opened meanwhile is now closed only once File Explorer has finished making it, and only that tab; if it cannot be closed it stays, and no other tab is touched. Permissions unchanged."
+    "zh": "只关掉一个标签页也记着（#572）：在资源管理器窗口里按 Ctrl+Shift+T，刚关掉的标签页回到原来的窗口；再按一次是更早关掉的那个，关掉的整个窗口也算，最多 10 个。这个快捷键只在资源管理器窗口在前面时归插件，可在插件设置里关掉。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.19.0",
+    "en": "A single closed tab is remembered too (#572): Ctrl+Shift+T in a File Explorer window brings the tab just closed back to its window; again, the one closed before, whole windows included, up to 10. The key is the plugin's only while File Explorer is in front, and can be turned off in its settings. Existing permissions apply."
   }
 }
