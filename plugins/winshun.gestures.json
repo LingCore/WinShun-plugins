@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.4.2",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.4.2/winshun.gestures-2.4.2.wsplugin",
-  "sha256": "fa318de42052ecea8cb90d7a5deb92b02d310e1cc5e6f2ec42ac78c77f04c5e7",
-  "size": 1551926,
+  "version": "2.4.3",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.4.3/winshun.gestures-2.4.3.wsplugin",
+  "sha256": "14c7ff7b761738acf20de925fb7ac4e08e968411eeef659ee944147b388a30eb",
+  "size": 1553073,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -37,10 +37,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-06T02:20:37Z",
+  "releaseDate": "2026-12-06T09:34:32Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "用 Win顺 0.70.0 的共用代码重新编译。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
-    "en": "Rebuilt with WinShun 0.70.0's shared code. Existing permissions apply."
+    "zh": "关了用户账户控制（UAC）或用内置 Administrator 账户时，画线手势和选中文字手势不触发的问题由 Win顺 0.71.0 修好（#584）；手势因为窗口是管理员身份而放过鼠标时，日志里记一行。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
+    "en": "With UAC off or on the built-in Administrator account, drawn and selected-text gestures never started; WinShun 0.71.0 fixes it (#584). The log now says when a press is left alone for a window run as administrator. Existing permissions apply."
   }
 }
