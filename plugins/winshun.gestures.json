@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.4.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.4.1/winshun.gestures-2.4.1.wsplugin",
-  "sha256": "72963b27c7f8fcf942f9dbc2bf975a58233ada39f83ac7f6565465e711e3aa34",
-  "size": 1551903,
+  "version": "2.4.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.4.2/winshun.gestures-2.4.2.wsplugin",
+  "sha256": "fa318de42052ecea8cb90d7a5deb92b02d310e1cc5e6f2ec42ac78c77f04c5e7",
+  "size": 1551926,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -37,10 +37,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-05T10:33:24Z",
+  "releaseDate": "2026-12-06T02:20:37Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "用 Win顺 0.69.0 的共用代码重新编译：设置窗口里的悬停提示在点击后收起。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
-    "en": "Rebuilt with WinShun 0.69.0's shared code: hover tips in the settings window go at a click. Existing permissions apply."
+    "zh": "用 Win顺 0.70.0 的共用代码重新编译。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
+    "en": "Rebuilt with WinShun 0.70.0's shared code. Existing permissions apply."
   }
 }
