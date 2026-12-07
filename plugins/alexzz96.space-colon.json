@@ -1,0 +1,39 @@
+{
+  "id": "alexzz96.space-colon",
+  "repo": "Alexzz96/winshun-space-colon",
+  "autoUpdate": true,
+  "categories": [
+    "search",
+    "productivity"
+  ],
+  "version": "1.0.0",
+  "url": "https://github.com/Alexzz96/winshun-space-colon/releases/download/v1.0.0/alexzz96.space-colon-1.0.0.wsplugin",
+  "sha256": "7a578b0d297105fe75de884efac82ce071ce4a5ec989cd44be44f7aa6d0494af",
+  "size": 43121,
+  "name": {
+    "zh": "空格补全冒号",
+    "en": "Space to Colon"
+  },
+  "description": {
+    "zh": "在 Win顺 搜索框中输入前缀后按空格自动补全冒号，再按一次空格取消冒号；自动同步 Win顺 自定义前缀",
+    "en": "Press Space after a prefix in WinShun to insert ':', press Space again to cancel; auto-syncs custom WinShun prefixes"
+  },
+  "author": "Alexzz96",
+  "license": "MIT",
+  "homepage": "https://github.com/Alexzz96/winshun-space-colon",
+  "keywords": [
+    "colon",
+    "冒号"
+  ],
+  "permissions": [
+    "ui",
+    "files:read"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "python"
+  },
+  "minWinShun": "0.41.0",
+  "releaseDate": "2026-12-07T11:49:52Z",
+  "dateAdded": "2026-12-07T11:50:20Z"
+}
