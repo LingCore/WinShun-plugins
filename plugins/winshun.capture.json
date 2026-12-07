@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.62",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.62/winshun.capture-1.1.62.wsplugin",
-  "sha256": "2b6c95e41f73bfc1a46d6bcbf7917bd7afcd40217e8dce7e1af4980710512aa7",
-  "size": 11686516,
+  "version": "1.1.63",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.63/winshun.capture-1.1.63.wsplugin",
+  "sha256": "66375d1d7d215572cda666cfa8ef957ed1cbbe20da1573820b55509974ccfd1e",
+  "size": 11688832,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-07T06:39:37Z",
+  "releaseDate": "2026-12-07T09:06:39Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "“识别文字”窗口左边显示原图：右边选中文字，原图上标出位置；在原图的文字上拖动、双击或按住 Shift 单击，右边就选中这些字；大图缩小到整张可见，可放大，也可收起。晾衣绳上的图，鼠标停一下就在下方按原始大小显示，移开就收起，可在截图设置“截图晾衣绳”里关掉（#596）；点图片后的“已复制”不再跟着卡片抖。贴图可以不要边框和阴影（截图设置“贴图”，或单张贴图的右键菜单）。截图设置“识别屏幕文字”里新增“识别出的文字自动合并换行”。标注时放大镜不再挡住画的东西，取色（I）时照常出现；颜色值按 Shift 多了一种不带 # 的 RRGGBB。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "The Recognize text window shows the picture at the left of its words: what you select in the words is marked on the picture, and a drag, a double click or a Shift+click on words in the picture selects them at the right; a large picture is fitted, can be enlarged, and can be put away. A picture on the clothesline is shown at its own size under its card while the pointer rests on it, with a switch in the capture settings (#596); “Copied” no longer shakes with its card. Pins can go without border and shadow (the settings' Pin page, or one pin's menu). “Join line breaks in recognized text” joins a paragraph's lines before the words are shown or copied. The magnifier stays out of the way while annotating and comes back for the eyedropper (I); Shift also gives the colour as RRGGBB without the #. Existing permissions apply."
+    "zh": "工具条的第二排和样式面板靠到鼠标所在的那一头：选区往右拖出来的靠右，往左拖出来的靠左，不用横穿整条工具条去点（#586）。晾衣绳在鼠标移开后更快收起。截图的设置（快捷键、工具条按钮的排法等）随 Win顺 0.73.0 的设置备份一起备份和恢复。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "The toolbar's second row and the style panel stand at the end the pointer is at: the right end after dragging the selection out to the right, the left end after dragging to the left (#586). The clothesline goes back sooner once the pointer leaves. The capture settings (hotkeys, the toolbar's layout and the rest) are part of WinShun 0.73.0's settings backup. Existing permissions apply."
   }
 }
