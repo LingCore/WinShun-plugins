@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.4.3",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.4.3/winshun.gestures-2.4.3.wsplugin",
-  "sha256": "14c7ff7b761738acf20de925fb7ac4e08e968411eeef659ee944147b388a30eb",
-  "size": 1553073,
+  "version": "2.4.4",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.4.4/winshun.gestures-2.4.4.wsplugin",
+  "sha256": "606d3719f7c1e41db340ad386013082424780198b7e40db2f2101f12ae69c44f",
+  "size": 1553317,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -37,10 +37,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-06T09:34:32Z",
+  "releaseDate": "2026-12-07T01:50:25Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "关了用户账户控制（UAC）或用内置 Administrator 账户时，画线手势和选中文字手势不触发的问题由 Win顺 0.71.0 修好（#584）；手势因为窗口是管理员身份而放过鼠标时，日志里记一行。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
-    "en": "With UAC off or on the built-in Administrator account, drawn and selected-text gestures never started; WinShun 0.71.0 fixes it (#584). The log now says when a press is left alone for a window run as administrator. Existing permissions apply."
+    "zh": "Windows 11 26H2 上开着手势时，在桌面和托盘图标上点右键不出菜单的问题：插件重新发出的点击现在按下后隔一小会儿再松开，和手点的一样（#588；没能在 26H2 上实测）。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
+    "en": "On Windows 11 26H2 a right click on the desktop or a tray icon opened no menu with gestures on: a click the plugin sends again is now pressed, then let go a moment later, as a hand does (#588; not run on 26H2). Existing permissions apply."
   }
 }
