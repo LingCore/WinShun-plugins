@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.61",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.61/winshun.capture-1.1.61.wsplugin",
-  "sha256": "4a0fbd30616ad4fb05cefb0bb48c73d20f0400e60f9ac1808d9c617a3db6edfc",
-  "size": 11626360,
+  "version": "1.1.62",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.62/winshun.capture-1.1.62.wsplugin",
+  "sha256": "2b6c95e41f73bfc1a46d6bcbf7917bd7afcd40217e8dce7e1af4980710512aa7",
+  "size": 11686516,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-07T01:50:39Z",
+  "releaseDate": "2026-12-07T06:39:37Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "新增截图晾衣绳：复制、保存或贴出的截图挂在屏幕顶上的一根绳上，平时收在屏幕外；截图后滑下来看一眼，之后鼠标在屏幕顶边中间停一下就放下来。点一下复制，拖出去是 PNG 文件，双击接着编辑（可改成贴到屏幕或识别文字），右键可贴到屏幕、识别文字、另存为、固定、取下；截图设置“截图”里可以关或调整。选区里有二维码时，码的右上角外面出现一个小按钮，鼠标停上去看内容，点一下就读这个码。贴图和晾衣绳的右键菜单多了“复制为文件”：之后在文件夹或桌面按 Ctrl+V 就是 PNG 图片文件（#589）。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "The clothesline: screenshots copied, saved or pinned hang on a line along the top of the screen, out of sight until wanted; it comes down for a moment after a capture and whenever the pointer rests at the middle of the top edge. A click copies, a drag takes the PNG file, a double click edits on (or pins, or reads the words), and the right button has pin, read text, save as, keep and take down; turn it off or adjust it in the capture settings. A QR code in the chosen area gets a small button outside its top right corner: its tip shows what the code holds, a click reads it. The menus of a pin and of the clothesline have Copy as file: Ctrl+V in a folder or on the desktop then makes the PNG file (#589). Existing permissions apply."
+    "zh": "“识别文字”窗口左边显示原图：右边选中文字，原图上标出位置；在原图的文字上拖动、双击或按住 Shift 单击，右边就选中这些字；大图缩小到整张可见，可放大，也可收起。晾衣绳上的图，鼠标停一下就在下方按原始大小显示，移开就收起，可在截图设置“截图晾衣绳”里关掉（#596）；点图片后的“已复制”不再跟着卡片抖。贴图可以不要边框和阴影（截图设置“贴图”，或单张贴图的右键菜单）。截图设置“识别屏幕文字”里新增“识别出的文字自动合并换行”。标注时放大镜不再挡住画的东西，取色（I）时照常出现；颜色值按 Shift 多了一种不带 # 的 RRGGBB。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "The Recognize text window shows the picture at the left of its words: what you select in the words is marked on the picture, and a drag, a double click or a Shift+click on words in the picture selects them at the right; a large picture is fitted, can be enlarged, and can be put away. A picture on the clothesline is shown at its own size under its card while the pointer rests on it, with a switch in the capture settings (#596); “Copied” no longer shakes with its card. Pins can go without border and shadow (the settings' Pin page, or one pin's menu). “Join line breaks in recognized text” joins a paragraph's lines before the words are shown or copied. The magnifier stays out of the way while annotating and comes back for the eyedropper (I); Shift also gives the colour as RRGGBB without the #. Existing permissions apply."
   }
 }
