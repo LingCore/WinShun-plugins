@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.63",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.63/winshun.capture-1.1.63.wsplugin",
-  "sha256": "66375d1d7d215572cda666cfa8ef957ed1cbbe20da1573820b55509974ccfd1e",
-  "size": 11688832,
+  "version": "1.1.64",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.64/winshun.capture-1.1.64.wsplugin",
+  "sha256": "73d18143bbe32fb7e63dd4b617ef4dcb247d4850f4e424235d7e464b30c216d6",
+  "size": 11696068,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-07T09:06:39Z",
+  "releaseDate": "2026-12-08T01:43:33Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "工具条的第二排和样式面板靠到鼠标所在的那一头：选区往右拖出来的靠右，往左拖出来的靠左，不用横穿整条工具条去点（#586）。晾衣绳在鼠标移开后更快收起。截图的设置（快捷键、工具条按钮的排法等）随 Win顺 0.73.0 的设置备份一起备份和恢复。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "The toolbar's second row and the style panel stand at the end the pointer is at: the right end after dragging the selection out to the right, the left end after dragging to the left (#586). The clothesline goes back sooner once the pointer leaves. The capture settings (hotkeys, the toolbar's layout and the rest) are part of WinShun 0.73.0's settings backup. Existing permissions apply."
+    "zh": "晾衣绳有两种样式，在截图设置“截图晾衣绳”的“样式”里选：玻璃丝（默认，一根透明的细线和小白夹，图片不加边框）和麻绳木夹（麻绳、小木夹，图片带一圈相纸白边）。点图右上角的 × 取下一张后，下一张滑到鼠标下面，可以连着取，绳子不再跟着收起。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "The clothesline has two styles, chosen under Style in the capture settings' Screenshot clothesline part: Glass thread (the default: a clear thin line and a small white clip, the pictures without a border) and Twine and pegs (twine, small wooden pegs, a white border round each picture like a print's). After a picture is taken down by its ×, the next one slides under the pointer, so several can be taken down one after another, and the line no longer goes up meanwhile. Existing permissions apply."
   }
 }
