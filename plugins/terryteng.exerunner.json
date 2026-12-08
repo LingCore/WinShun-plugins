@@ -1,0 +1,42 @@
+{
+  "id": "terryteng.exerunner",
+  "repo": "TerryTeng-TTG/winshun-exerunner",
+  "autoUpdate": true,
+  "categories": [
+    "productivity",
+    "developer"
+  ],
+  "version": "1.0.0",
+  "url": "https://github.com/TerryTeng-TTG/winshun-exerunner/releases/download/v1.0.0/terryteng.exerunner-1.0.0.wsplugin",
+  "sha256": "f415e25ef7f54b19a7db79876d1a9772f2fa36781a60e550e0c606771ca5bc3d",
+  "size": 68282,
+  "name": {
+    "zh": "快捷启动",
+    "en": "Exe Runner"
+  },
+  "description": {
+    "zh": "把程序和它的启动参数存成启动项：输入 run 名称，回车就按这些参数启动（例如带 /K 参数的 cmd.exe）",
+    "en": "Save programs with their command-line arguments as launch entries: type run <name> and press Enter to start one (e.g. cmd.exe with /K arguments)"
+  },
+  "author": "terryteng",
+  "license": "MIT",
+  "homepage": "",
+  "keywords": [
+    "run"
+  ],
+  "permissions": [
+    "processes",
+    "ui"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "powershell"
+  },
+  "minWinShun": "0.55.0",
+  "releaseDate": "2026-12-07T08:48:57Z",
+  "dateAdded": "2026-12-07T08:53:01Z",
+  "notes": {
+    "zh": "第一版：把程序和它的启动参数、工作目录存成启动项，输入 run 名称回车就按这些参数启动（比如带 /K 参数的 cmd.exe）。启动项在 Win顺 原生的编辑窗口里增删改，也可以手改 apps.json；可加入收藏夹并起自己的关键词。",
+    "en": "First release: save programs with their command-line arguments and working folder as entries, then type run <name> and press Enter to start one (for example cmd.exe with /K arguments). Entries are edited in a native Win顺 window or by hand in apps.json, and can be added to favorites with a keyword of their own."
+  }
+}
