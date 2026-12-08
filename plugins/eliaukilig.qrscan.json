@@ -1,0 +1,50 @@
+{
+  "id": "eliaukilig.qrscan",
+  "repo": "eliaukilig/winshun-qrscan",
+  "autoUpdate": true,
+  "review": "unreviewed-native",
+  "categories": [
+    "images",
+    "productivity"
+  ],
+  "version": "1.1.0",
+  "url": "https://github.com/eliaukilig/winshun-qrscan/releases/download/v1.1.0/eliaukilig.qrscan-1.1.0.wsplugin",
+  "sha256": "2497a4d9b06c0845a2de29bf3899b900fcab8c934aaf047d7fe806879986c7f0",
+  "size": 477486,
+  "name": {
+    "zh": "二维码扫描",
+    "en": "QR Code Scanner"
+  },
+  "description": {
+    "zh": "框选屏幕、识别全屏、剪贴板或本地图片中的二维码与条形码，纯本地离线解码，支持链接、Wi-Fi 解析与原生结果窗口",
+    "en": "Offline QR & barcode scanner for screen snip, full screen, clipboard, and image files with native WinShun UI"
+  },
+  "author": "eliaukilig",
+  "license": "MIT",
+  "homepage": "https://github.com/eliaukilig/winshun-qrscan",
+  "keywords": [
+    "scan",
+    "qrscan",
+    "扫码",
+    "扫"
+  ],
+  "permissions": [
+    "processes",
+    "clipboard:read",
+    "clipboard:write",
+    "ui",
+    "winshun:open",
+    "files:read"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "node"
+  },
+  "minWinShun": "0.55.0",
+  "releaseDate": "2026-12-08T19:20:40Z",
+  "dateAdded": "2026-12-08T19:21:21Z",
+  "notes": {
+    "zh": "支持框选屏幕扫码、一键全屏扫码、剪贴板图片扫码与本地图片/右键菜单扫码；采用原生 GDI BitBlt 高刷选区、常驻预热辅助进程、原始 RGBA 直通解码与 3 阶段渐进识别，纯本地离线运行并接入 Win顺 原生结果窗口。",
+    "en": "Offline QR code and barcode scanner for WinShun supporting screen snip, full-screen scan, clipboard images, local image paths, and file context menus. Built with high-FPS native GDI BitBlt overlay, warm capture helper daemon, raw RGBA WASM decoding, progressive 3-pass scanning, and native hostUi window."
+  }
+}
