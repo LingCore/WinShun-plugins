@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.64",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.64/winshun.capture-1.1.64.wsplugin",
-  "sha256": "73d18143bbe32fb7e63dd4b617ef4dcb247d4850f4e424235d7e464b30c216d6",
-  "size": 11696068,
+  "version": "1.1.65",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.65/winshun.capture-1.1.65.wsplugin",
+  "sha256": "83124ece2f3be0c4f4e001c4d1b72fade931502b249fd85d211d7348e81ce85e",
+  "size": 11728387,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-08T01:43:33Z",
+  "releaseDate": "2026-12-08T08:51:11Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "晾衣绳有两种样式，在截图设置“截图晾衣绳”的“样式”里选：玻璃丝（默认，一根透明的细线和小白夹，图片不加边框）和麻绳木夹（麻绳、小木夹，图片带一圈相纸白边）。点图右上角的 × 取下一张后，下一张滑到鼠标下面，可以连着取，绳子不再跟着收起。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "The clothesline has two styles, chosen under Style in the capture settings' Screenshot clothesline part: Glass thread (the default: a clear thin line and a small white clip, the pictures without a border) and Twine and pegs (twine, small wooden pegs, a white border round each picture like a print's). After a picture is taken down by its ×, the next one slides under the pointer, so several can be taken down one after another, and the line no longer goes up meanwhile. Existing permissions apply."
+    "zh": "资源管理器里右键图片文件多了“挂到晾衣绳（Win顺）”（要 Win顺 0.75.0）。标注：箭头可以画折线，直线可以画成两端带短横的尺寸线，聚光灯多了手画的“任意”形状；按住 Ctrl 时线和箭头的端点吸到别的线的端点和拐角，序号按住 Shift 拖带一支箭头。选区外单击扩大选区；可以显示三分线、选好区域后直接拿起上次的工具（默认关）。新增“截当前窗口”“截当前屏幕”，截完做什么各自可选。录屏工具条上多了一支笔，边录边画。修复：从剪贴板历史复制图片后马上贴图贴出上一张截图（要 Win顺 0.75.0）、输入中的文字在选区外点一下丢失、64 像素以上的大号文字不在图上（感谢 @csdjk）。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "Hang on clothesline (WinShun) on a picture's menu in File Explorer (needs WinShun 0.75.0). Annotating: polyline arrows, dimension lines with a short bar across each end, a spotlight drawn by hand; with Ctrl the end of a line or arrow snaps onto another line's end or corner, and a number dragged with Shift points an arrow. A click beside the selection grows it; thirds on the selection and the last tool on at once are options (off by default). Capture this window and Capture this screen in one go, each with its own next step. A pen on the recording bar draws while it records. Fixed: a pin right after copying a picture from the clipboard history pinned the last screenshot (needs WinShun 0.75.0), words being typed were lost at a press outside the selection, text over 64 px was not on the picture (thanks to @csdjk). Existing permissions apply."
   }
 }
