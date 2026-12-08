@@ -5,10 +5,10 @@
   "categories": [
     "ai"
   ],
-  "version": "1.2.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localmodel-v1.2.0/winshun.localmodel-1.2.0.wsplugin",
-  "sha256": "e76e7a30110d85c8b76fc4e0a1b86cd59cc27c862b1ff76e6cfc4e990994bdc0",
-  "size": 33538852,
+  "version": "1.2.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localmodel-v1.2.1/winshun.localmodel-1.2.1.wsplugin",
+  "sha256": "3437d6b583618c90a2e174b9f7ddc491bf71bb1683b90f36aa1ab6433e00ca2f",
+  "size": 33538875,
   "name": {
     "zh": "本地模型",
     "en": "Local models"
@@ -35,10 +35,10 @@
     "program": "WinShunLocalModel.exe"
   },
   "minWinShun": "0.49.0",
-  "releaseDate": "2026-11-30T12:17:49Z",
+  "releaseDate": "2026-12-08T12:24:56Z",
   "dateAdded": "2026-11-26T06:50:21Z",
   "notes": {
-    "zh": "选 Qwen 时，模型选择框旁边就有“下载模型并开始对话”：下载并校验完，浏览器自动打开聊天页；以后点“开始对话”。下载中这个按钮变成“取消下载”。只会翻译的 HY-MT 不显示对话按钮。选择框旁的按钮要 Win顺 0.58.0，更早的 Win顺 照旧在卡片上显示“和它对话”。权限不变。",
-    "en": "Choose Qwen and the model box has Download model and start chat beside it: once the download is verified, the chat page opens in your browser; later, Start chat. While downloading, the button is Cancel download. The translation-only HY-MT models show no chat button. The button beside the box needs WinShun 0.58.0; earlier versions keep Chat with it on the card. Permissions unchanged."
+    "zh": "下载失败时，日志里为每个没给出文件的下载源各记一行（状态、错误、收到多少、用了多久），方便看出是哪一处连不上（#603）。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.49.0",
+    "en": "When a download fails, the log has a line for each source that did not give the file (status, error, bytes, time), so it shows which could not be reached (#603). Existing permissions apply."
   }
 }

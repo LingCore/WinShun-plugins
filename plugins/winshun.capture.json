@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.65",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.65/winshun.capture-1.1.65.wsplugin",
-  "sha256": "83124ece2f3be0c4f4e001c4d1b72fade931502b249fd85d211d7348e81ce85e",
-  "size": 11728387,
+  "version": "1.1.66",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.66/winshun.capture-1.1.66.wsplugin",
+  "sha256": "4399f950585b4376ac09c02a445ec17a1f372e781c2d710780fbf9af3e4c42cc",
+  "size": 11752734,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-08T08:51:11Z",
+  "releaseDate": "2026-12-08T12:24:03Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "资源管理器里右键图片文件多了“挂到晾衣绳（Win顺）”（要 Win顺 0.75.0）。标注：箭头可以画折线，直线可以画成两端带短横的尺寸线，聚光灯多了手画的“任意”形状；按住 Ctrl 时线和箭头的端点吸到别的线的端点和拐角，序号按住 Shift 拖带一支箭头。选区外单击扩大选区；可以显示三分线、选好区域后直接拿起上次的工具（默认关）。新增“截当前窗口”“截当前屏幕”，截完做什么各自可选。录屏工具条上多了一支笔，边录边画。修复：从剪贴板历史复制图片后马上贴图贴出上一张截图（要 Win顺 0.75.0）、输入中的文字在选区外点一下丢失、64 像素以上的大号文字不在图上（感谢 @csdjk）。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "Hang on clothesline (WinShun) on a picture's menu in File Explorer (needs WinShun 0.75.0). Annotating: polyline arrows, dimension lines with a short bar across each end, a spotlight drawn by hand; with Ctrl the end of a line or arrow snaps onto another line's end or corner, and a number dragged with Shift points an arrow. A click beside the selection grows it; thirds on the selection and the last tool on at once are options (off by default). Capture this window and Capture this screen in one go, each with its own next step. A pen on the recording bar draws while it records. Fixed: a pin right after copying a picture from the clipboard history pinned the last screenshot (needs WinShun 0.75.0), words being typed were lost at a press outside the selection, text over 64 px was not on the picture (thanks to @csdjk). Existing permissions apply."
+    "zh": "晾衣绳上的图可以排顺序：按住一张沿着绳子左右拖，其他图给它让位，松手就挂在那里；往下拖离绳子仍是把图片文件拖出去。晾衣绳可以设成按住 Ctrl 或 Shift、鼠标再停到屏幕顶边才放下（“同时要按住的键”，默认不用按）。停在图上放大查看时只显示图片和淡淡的阴影，不再套边框。新增“截图并直接复制”快捷键（默认没有，托盘菜单和 cap 里也有）：松手就复制并结束，不出工具条（#612）。“选好就复制”开着时，工具条页写明不会出工具条并带一个关掉它的按钮（#589）。别的插件可以把图片交给标注编辑器（picture_edit，要 Win顺 0.76.0）。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "Pictures on the clothesline can be put in order: hold one and move it along the line, the others make room, and it hangs where you let go; pulled down off the line it still goes out as a file. The line can wait for Ctrl or Shift at the top edge (Key to hold as well, none by default). The larger picture under a card is the picture over a faint shadow, without a frame. A Capture and copy shortcut (none by default; also in the tray menu and cap): on release the picture is copied and the capture closes, with no toolbar (#612). With Copy as soon as it is picked on, the Toolbar page says that no toolbar comes and has a button that turns it off (#589). Another plugin can lend a picture to the annotation editor (picture_edit, needs WinShun 0.76.0). Existing permissions apply."
   }
 }

@@ -5,10 +5,10 @@
   "categories": [
     "ai"
   ],
-  "version": "2.6.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.6.0/winshun.translate-2.6.0.wsplugin",
-  "sha256": "ff540bbcd7c6cec203b6ba0fbcea939dbef2b5085bd656aac43ab501f3e4ec5b",
-  "size": 261155,
+  "version": "2.7.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.7.0/winshun.translate-2.7.0.wsplugin",
+  "sha256": "843edd7878bd9d438e4ad128ccaf0f413816ad887779dd3c4d18b3723ff1a373",
+  "size": 268508,
   "name": {
     "zh": "翻译",
     "en": "Translate"
@@ -34,10 +34,10 @@
     "program": "WinShunTranslate.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-11-30T09:29:22Z",
+  "releaseDate": "2026-12-08T12:24:13Z",
   "dateAdded": "2026-10-23T09:12:43Z",
   "notes": {
-    "zh": "还没填密钥、这台电脑上又有能对话的本地模型时，tr 先用本地模型翻译（那一行写“本地模型（智谱 GLM 还差密钥）”），卡片上有“获取密钥”和“就用本地模型”；没选服务时卡片上有“用本地模型”。AI 词典不交给只会翻译的模型，会告诉你选 Qwen3.5 2B；测试本地模型失败时也给出去本地模型卡片的按钮。卡片上的按钮要 Win顺 0.57.0。权限不变。",
-    "en": "While the chosen service still lacks its key and this PC has a local model that chats, tr translates with that model meanwhile (the row says so), and the card offers to get a key or to use the local model for good; with no service chosen it offers the local model. The AI dictionary is never sent to a translation-only model and says to choose Qwen3.5 2B; a failed test of the local model offers Local model's card too. The card's buttons need WinShun 0.57.0. Permissions unchanged."
+    "zh": "会思考的模型不再让你干等（#611）：请求里按各家的写法让模型不要先思考（智谱、火山方舟、DeepSeek、硅基流动、阿里百炼、OpenRouter 和常见的自建服务），不认这个参数的服务会自动不带它再请求一次；模型仍在思考时，结果行写明“模型在先思考，译文稍后出来…”。OpenAI 兼容服务新增“额外请求参数”，可以填一段 JSON 合并进请求。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.17.0",
+    "en": "A model that reasons no longer keeps you waiting (#611): the request asks each service in its own words not to think first (Zhipu, Ark, DeepSeek, SiliconFlow, DashScope, OpenRouter and the usual self-hosted servers), and a service that refuses the field is asked again without it; while a model does think, the row says so. OpenAI-compatible services have Extra request parameters, a JSON object merged into the request. Existing permissions apply."
   }
 }

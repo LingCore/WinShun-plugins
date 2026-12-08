@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.4.6",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.4.6/winshun.gestures-2.4.6.wsplugin",
-  "sha256": "2eac1f58e3ae6ff7b7d7382fbd02d56679dde57e4ae152402f85cf4f198da77f",
-  "size": 1562437,
+  "version": "2.5.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.5.0/winshun.gestures-2.5.0.wsplugin",
+  "sha256": "a3a24de0b355c95d57669fc4fb205d629b15cb02d5119e2298699d7aef330107",
+  "size": 1568533,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -37,10 +37,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-08T08:51:16Z",
+  "releaseDate": "2026-12-08T12:24:07Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "设置里选动作的面板原先只留 12 行，而“系统”一类有 14 个动作，最后几个压在说明上、伸到面板外（#610）；现在面板和最长的一类一样高，窗口太矮时在里面滚动，滚到头也不会把面板关掉。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
-    "en": "The action picker kept 12 rows while System has 14 actions, so the last ones ran over the hint and out of the panel (#610); it is now as tall as its longest category, scrolls inside when the window is too low, and the wheel at the end of a list no longer closes it. Existing permissions apply."
+    "zh": "可以设置斜着画的手势 ↗ ↘ ↙ ↖（#616）：在设置窗口的画板上斜着画一笔，选上动作就行。只认一笔直的斜线，不和别的方向连着画；没设斜向手势时，画起来和以前一样。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
+    "en": "Slanted gestures ↗ ↘ ↙ ↖ (#616): draw one slanted stroke on the pad in the settings and choose its action. One straight slant alone, not joined to other directions; with none set, drawing is as it was. Existing permissions apply."
   }
 }
