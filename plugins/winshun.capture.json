@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.67",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.67/winshun.capture-1.1.67.wsplugin",
-  "sha256": "2a97ed14cedf446006bb8292281fdd8cbbd5a466310543696521cc1496ea7d09",
-  "size": 11767155,
+  "version": "1.1.68",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.68/winshun.capture-1.1.68.wsplugin",
+  "sha256": "a3244f668af6269908d662c63b8b4a91a27398ec3c9481a1a3b977120c0fbd1c",
+  "size": 11818821,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-09T01:45:35Z",
+  "releaseDate": "2026-12-09T07:19:30Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "晾衣绳上只挂你送上去的图：“挂到晾衣绳”成了和复制、保存、贴图并列的一个去向（截图时按 F4 或点工具条上的衣架按钮，编辑窗口、贴图菜单里也有），随手截的图默认不再自己上绳，想要以前那样在截图设置“截图晾衣绳”里打开。鼠标停在屏幕顶边中间偏左或偏右时，晾衣绳不再反复出现、消失（#620）。玩游戏、看全屏视频时按截图快捷键可以设成“再按一次才截”。译文贴图上“识别文字”变成“原文和译文”，可以对照、改原文重译。“识别后显示结果卡片”关着时，工具条、贴图和编辑窗口的“识别文字”也直接复制；识别窗口更紧凑。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "Only what you send hangs on the clothesline: Hang on clothesline is a place a picture goes beside copying, saving and pinning (F4 or the hanger button while capturing, also in the editing window and a pin's menu); screenshots no longer hang by themselves by default, and the clothesline's settings bring that back. The line no longer comes and goes over and over with the pointer resting at the top edge to one side of the pictures (#620). A capture hotkey in a game or a full-screen program can wait for a second press. On the pin of a screen translation, Read text is Words and translation: both side by side, the words changeable and translated again. With the result card off, Read text on the toolbar, a pin and the editing window copies too; its window is compact. Existing permissions apply."
+    "zh": "标注新增实线/虚线/点线、矩形圆角与荧光笔不透明度（#625）；保存对话框、保存下拉菜单、贴图与晾衣绳菜单支持直接保存为 PDF（超长图自动多页切片）；贴图与识别气泡新增“复制为表格”（OCR 表格识别）；截图设置新增“找回穿透贴图”全局快捷键；16×16 遮罩预热与样式缓存优化，降低日常与闲置内存。沿用现有权限。",
+    "en": "Richer annotation styles (solid/dashed/dotted, corner radius, highlighter opacity, #625), direct Save as PDF (auto-slicing long captures), OCR Copy as table on pins/bubbles, global Restore click-through pins hotkey, and lower active/idle memory. Existing permissions apply."
   }
 }

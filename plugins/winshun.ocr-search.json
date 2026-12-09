@@ -6,10 +6,10 @@
     "search",
     "images"
   ],
-  "version": "1.0.45",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.45/winshun.ocr-search-1.0.45.wsplugin",
-  "sha256": "67df63be3680eab8a300d4e03dd2c348e1b989394190cc3238ac49aab7c62268",
-  "size": 1410743,
+  "version": "1.0.46",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.46/winshun.ocr-search-1.0.46.wsplugin",
+  "sha256": "1d70865d04f03c6a61b4530e3a8c974845f706cf7ba000f5bca6538cc18320b8",
+  "size": 1428136,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.77.0",
-  "releaseDate": "2026-12-09T01:46:04Z",
+  "minWinShun": "0.78.0",
+  "releaseDate": "2026-12-09T07:19:05Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "电脑内存还够用时，闲着的时候照常把占用的内存还给系统：原先只看“内存用了七成”就不还，内存大的电脑上几乎总是不还。用 Win顺 0.77.0 的共用代码重新编译，需要先把 Win顺 更新到 0.77.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.77.0",
-    "en": "Memory goes back to Windows while the plugin sits unused as long as the PC has memory to spare: 70 % in use alone used to count as short of memory, which on a PC with much memory was nearly always. Rebuilt with WinShun 0.77.0's shared code: update WinShun to 0.77.0 first. Existing permissions apply."
+    "zh": "同步 Win顺 0.78.0 的共享图标纹理、C++ 样式挂钩与懒加载优化，降低内存占用；需要先把 Win顺 更新到 0.78.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.78.0",
+    "en": "Rebuilt with WinShun 0.78.0's shared glyph/style and lazy-loading memory optimizations: update WinShun to 0.78.0 first. Existing permissions apply."
   }
 }
