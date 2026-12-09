@@ -6,10 +6,10 @@
     "search",
     "images"
   ],
-  "version": "1.0.44",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.44/winshun.ocr-search-1.0.44.wsplugin",
-  "sha256": "3040477b659b701e639d91e2533c3643831926571a87acbf8bcc9cab51b584f5",
-  "size": 1410220,
+  "version": "1.0.45",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.45/winshun.ocr-search-1.0.45.wsplugin",
+  "sha256": "67df63be3680eab8a300d4e03dd2c348e1b989394190cc3238ac49aab7c62268",
+  "size": 1410743,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.70.0",
-  "releaseDate": "2026-12-06T02:20:45Z",
+  "minWinShun": "0.77.0",
+  "releaseDate": "2026-12-09T01:46:04Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "用 Win顺 0.70.0 的共用代码重新编译，需要先把 Win顺 更新到 0.70.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.70.0",
-    "en": "Rebuilt with WinShun 0.70.0's shared code; it needs WinShun 0.70.0 first. Existing permissions apply."
+    "zh": "电脑内存还够用时，闲着的时候照常把占用的内存还给系统：原先只看“内存用了七成”就不还，内存大的电脑上几乎总是不还。用 Win顺 0.77.0 的共用代码重新编译，需要先把 Win顺 更新到 0.77.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.77.0",
+    "en": "Memory goes back to Windows while the plugin sits unused as long as the PC has memory to spare: 70 % in use alone used to count as short of memory, which on a PC with much memory was nearly always. Rebuilt with WinShun 0.77.0's shared code: update WinShun to 0.77.0 first. Existing permissions apply."
   }
 }

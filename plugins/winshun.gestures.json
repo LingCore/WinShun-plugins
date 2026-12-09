@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.5.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.5.0/winshun.gestures-2.5.0.wsplugin",
-  "sha256": "a3a24de0b355c95d57669fc4fb205d629b15cb02d5119e2298699d7aef330107",
-  "size": 1568533,
+  "version": "2.5.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.5.1/winshun.gestures-2.5.1.wsplugin",
+  "sha256": "25c0f12aa916ccabf4d595b2e6cdf7f5c4067fd78dcf3ef0a5514061bd953b03",
+  "size": 1569005,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -37,10 +37,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-08T12:24:07Z",
+  "releaseDate": "2026-12-09T01:45:45Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "可以设置斜着画的手势 ↗ ↘ ↙ ↖（#616）：在设置窗口的画板上斜着画一笔，选上动作就行。只认一笔直的斜线，不和别的方向连着画；没设斜向手势时，画起来和以前一样。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
-    "en": "Slanted gestures ↗ ↘ ↙ ↖ (#616): draw one slanted stroke on the pad in the settings and choose its action. One straight slant alone, not joined to other directions; with none set, drawing is as it was. Existing permissions apply."
+    "zh": "电脑内存还够用时，闲着的时候照常把占用的内存还给系统：原先只看“内存用了七成”就不还，内存大的电脑上几乎总是不还。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.41.0",
+    "en": "Memory goes back to Windows while the plugin sits unused as long as the PC has memory to spare: 70 % in use alone used to count as short of memory, which on a PC with much memory was nearly always. Existing permissions apply."
   }
 }

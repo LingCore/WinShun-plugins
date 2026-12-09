@@ -5,10 +5,10 @@
   "categories": [
     "developer"
   ],
-  "version": "1.0.19",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.19/winshun.devtools-1.0.19.wsplugin",
-  "sha256": "4692f43b0366cf6124c7913c13cb6893557350bc5d42587327a565735532099f",
-  "size": 1085276,
+  "version": "1.0.20",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.20/winshun.devtools-1.0.20.wsplugin",
+  "sha256": "aa0aa465ba714ca8b533686f2bb55d61294031cc4af87f26c71b76e994da4f5f",
+  "size": 1085733,
   "name": {
     "en": "Developer tools",
     "zh": "开发工具"
@@ -33,11 +33,11 @@
     "mode": "resident",
     "program": "WinShunDevTools.exe"
   },
-  "minWinShun": "0.70.0",
-  "releaseDate": "2026-12-06T02:20:41Z",
+  "minWinShun": "0.77.0",
+  "releaseDate": "2026-12-09T01:45:58Z",
   "dateAdded": "2026-11-18T10:12:26Z",
   "notes": {
-    "zh": "用 Win顺 0.70.0 的共用代码重新编译，需要先把 Win顺 更新到 0.70.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.70.0",
-    "en": "Rebuilt with WinShun 0.70.0's shared code; it needs WinShun 0.70.0 first. Existing permissions apply."
+    "zh": "电脑内存还够用时，闲着的时候照常把占用的内存还给系统：原先只看“内存用了七成”就不还，内存大的电脑上几乎总是不还。用 Win顺 0.77.0 的共用代码重新编译，需要先把 Win顺 更新到 0.77.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.77.0",
+    "en": "Memory goes back to Windows while the plugin sits unused as long as the PC has memory to spare: 70 % in use alone used to count as short of memory, which on a PC with much memory was nearly always. Rebuilt with WinShun 0.77.0's shared code: update WinShun to 0.77.0 first. Existing permissions apply."
   }
 }

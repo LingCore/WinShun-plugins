@@ -5,10 +5,10 @@
   "categories": [
     "ai"
   ],
-  "version": "2.7.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.7.0/winshun.translate-2.7.0.wsplugin",
-  "sha256": "843edd7878bd9d438e4ad128ccaf0f413816ad887779dd3c4d18b3723ff1a373",
-  "size": 268508,
+  "version": "2.8.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.8.0/winshun.translate-2.8.0.wsplugin",
+  "sha256": "5df38b83f98b35311e33f44d743dd96dfd65b7db6d63520a1c166a37191f95cf",
+  "size": 269556,
   "name": {
     "zh": "翻译",
     "en": "Translate"
@@ -34,10 +34,10 @@
     "program": "WinShunTranslate.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-08T12:24:13Z",
+  "releaseDate": "2026-12-09T01:45:40Z",
   "dateAdded": "2026-10-23T09:12:43Z",
   "notes": {
-    "zh": "会思考的模型不再让你干等（#611）：请求里按各家的写法让模型不要先思考（智谱、火山方舟、DeepSeek、硅基流动、阿里百炼、OpenRouter 和常见的自建服务），不认这个参数的服务会自动不带它再请求一次；模型仍在思考时，结果行写明“模型在先思考，译文稍后出来…”。OpenAI 兼容服务新增“额外请求参数”，可以填一段 JSON 合并进请求。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.17.0",
-    "en": "A model that reasons no longer keeps you waiting (#611): the request asks each service in its own words not to think first (Zhipu, Ark, DeepSeek, SiliconFlow, DashScope, OpenRouter and the usual self-hosted servers), and a service that refuses the field is asked again without it; while a model does think, the row says so. OpenAI-compatible services have Extra request parameters, a JSON object merged into the request. Existing permissions apply."
+    "zh": "输入 tr 或 fy 后什么都不打，第二行是“截图翻译”，回车开始框选屏幕上的一块直接出译文（由“截图与录屏”插件完成，没装时打开它的安装卡片；需要 Win顺 0.77.0）。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.17.0",
+    "en": "With nothing typed after tr or fy, the second row is Screen translation: Enter starts picking an area of the screen, translated in place (done by Screenshot and recording; without it, its card to install it; needs WinShun 0.77.0). Existing permissions apply."
   }
 }

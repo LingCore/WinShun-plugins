@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.66",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.66/winshun.capture-1.1.66.wsplugin",
-  "sha256": "4399f950585b4376ac09c02a445ec17a1f372e781c2d710780fbf9af3e4c42cc",
-  "size": 11752734,
+  "version": "1.1.67",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.67/winshun.capture-1.1.67.wsplugin",
+  "sha256": "2a97ed14cedf446006bb8292281fdd8cbbd5a466310543696521cc1496ea7d09",
+  "size": 11767155,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-08T12:24:03Z",
+  "releaseDate": "2026-12-09T01:45:35Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "晾衣绳上的图可以排顺序：按住一张沿着绳子左右拖，其他图给它让位，松手就挂在那里；往下拖离绳子仍是把图片文件拖出去。晾衣绳可以设成按住 Ctrl 或 Shift、鼠标再停到屏幕顶边才放下（“同时要按住的键”，默认不用按）。停在图上放大查看时只显示图片和淡淡的阴影，不再套边框。新增“截图并直接复制”快捷键（默认没有，托盘菜单和 cap 里也有）：松手就复制并结束，不出工具条（#612）。“选好就复制”开着时，工具条页写明不会出工具条并带一个关掉它的按钮（#589）。别的插件可以把图片交给标注编辑器（picture_edit，要 Win顺 0.76.0）。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
-    "en": "Pictures on the clothesline can be put in order: hold one and move it along the line, the others make room, and it hangs where you let go; pulled down off the line it still goes out as a file. The line can wait for Ctrl or Shift at the top edge (Key to hold as well, none by default). The larger picture under a card is the picture over a faint shadow, without a frame. A Capture and copy shortcut (none by default; also in the tray menu and cap): on release the picture is copied and the capture closes, with no toolbar (#612). With Copy as soon as it is picked on, the Toolbar page says that no toolbar comes and has a button that turns it off (#589). Another plugin can lend a picture to the annotation editor (picture_edit, needs WinShun 0.76.0). Existing permissions apply."
+    "zh": "晾衣绳上只挂你送上去的图：“挂到晾衣绳”成了和复制、保存、贴图并列的一个去向（截图时按 F4 或点工具条上的衣架按钮，编辑窗口、贴图菜单里也有），随手截的图默认不再自己上绳，想要以前那样在截图设置“截图晾衣绳”里打开。鼠标停在屏幕顶边中间偏左或偏右时，晾衣绳不再反复出现、消失（#620）。玩游戏、看全屏视频时按截图快捷键可以设成“再按一次才截”。译文贴图上“识别文字”变成“原文和译文”，可以对照、改原文重译。“识别后显示结果卡片”关着时，工具条、贴图和编辑窗口的“识别文字”也直接复制；识别窗口更紧凑。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.23.0",
+    "en": "Only what you send hangs on the clothesline: Hang on clothesline is a place a picture goes beside copying, saving and pinning (F4 or the hanger button while capturing, also in the editing window and a pin's menu); screenshots no longer hang by themselves by default, and the clothesline's settings bring that back. The line no longer comes and goes over and over with the pointer resting at the top edge to one side of the pictures (#620). A capture hotkey in a game or a full-screen program can wait for a second press. On the pin of a screen translation, Read text is Words and translation: both side by side, the words changeable and translated again. With the result card off, Read text on the toolbar, a pin and the editing window copies too; its window is compact. Existing permissions apply."
   }
 }
