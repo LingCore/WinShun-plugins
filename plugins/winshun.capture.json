@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.68",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.68/winshun.capture-1.1.68.wsplugin",
-  "sha256": "a3244f668af6269908d662c63b8b4a91a27398ec3c9481a1a3b977120c0fbd1c",
-  "size": 11818821,
+  "version": "1.1.69",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.69/winshun.capture-1.1.69.wsplugin",
+  "sha256": "454469bf253598bcc016bbe493533cc7b68aa2ffed33fae34e979effcbcc7177",
+  "size": 11857773,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-09T07:19:30Z",
+  "releaseDate": "2026-12-09T13:55:42Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "标注新增实线/虚线/点线、矩形圆角与荧光笔不透明度（#625）；保存对话框、保存下拉菜单、贴图与晾衣绳菜单支持直接保存为 PDF（超长图自动多页切片）；贴图与识别气泡新增“复制为表格”（OCR 表格识别）；截图设置新增“找回穿透贴图”全局快捷键；16×16 遮罩预热与样式缓存优化，降低日常与闲置内存。沿用现有权限。",
-    "en": "Richer annotation styles (solid/dashed/dotted, corner radius, highlighter opacity, #625), direct Save as PDF (auto-slicing long captures), OCR Copy as table on pins/bubbles, global Restore click-through pins hotkey, and lower active/idle memory. Existing permissions apply."
+    "zh": "贴图在重启后还在（#629）：Win顺 更新、重新启动或电脑重启后，屏幕上的贴图回到原来的位置，大小、透明度、置顶、穿透、收起的样子和分组都不变，标注还能再编辑；自己关掉的不会回来。贴图的图片保存在本机的插件数据里，不想要可在截图设置“贴图”里关掉“重启后恢复贴图”。录屏的按键提示可以选位置（#628）：四个角或上下边的中间，默认右下角；键帽滑进来、互相让位，不再一下子跳出来。沿用现有权限。源码：LingCore/WinShun 6ba53dc9。",
+    "en": "Pins come back after WinShun or the computer restarts, where they were and as they were (size, opacity, on top, click-through, collapsed, group, editable annotations); a pin you closed does not, and “Restore pins after a restart” in the settings turns it off (#629). A recording's keys can show at any corner or the middle of the top or bottom edge, and slide in instead of jumping (#628). Existing permissions apply. Source: LingCore/WinShun 6ba53dc9."
   }
 }

@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.6.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.6.0/winshun.gestures-2.6.0.wsplugin",
-  "sha256": "e4e5ab12dd285c2bb56057edfd34d24298e213471f074e120f081353625d8f41",
-  "size": 1590449,
+  "version": "2.6.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.6.1/winshun.gestures-2.6.1.wsplugin",
+  "sha256": "ebc127a542edf9831fe2fdd130822cfbdc359dfa6c9eba022ec849a18b9e5103",
+  "size": 1591859,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -37,10 +37,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-09T07:19:06Z",
+  "releaseDate": "2026-12-09T13:55:38Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "亮度加/减默认步长调整为 5%，可在“常规 › 亮度调节步长”按 1%–25% 自定义，离散档位笔记本面板与小范围 DDC/CI 显示器自动防卡档（#623）；同步共享图标纹理与样式缓存优化。沿用现有权限。",
-    "en": "Brightness up/down now defaults to 5% and is customizable from 1% to 25% under General › Brightness step with anti-stall handling (#623), plus shared glyph/style memory optimizations. Existing permissions apply."
+    "zh": "按右键没画手势、补发的那一下右键，每次运行的前几次会在日志里记一行（指针下面是什么窗口、系统收没收下这次点击；不记窗口标题和内容），用来排查“开着手势时桌面和托盘图标不出右键菜单”（#588）。行为没有变化，沿用现有权限。源码：LingCore/WinShun 6ba53dc9。",
+    "en": "The right click sent again after a press that drew no gesture leaves a line in the log for its first few times a run (the window class under the pointer and whether Windows took the click; no titles or contents), to find why the desktop and tray icons open no menu for one reporter (#588). No change in behaviour; existing permissions apply. Source: LingCore/WinShun 6ba53dc9."
   }
 }
