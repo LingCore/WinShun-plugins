@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.71",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.71/winshun.capture-1.1.71.wsplugin",
-  "sha256": "6e3b9ff38f34fa0cdeb4fbb15f923fe9b4ae3a9211aaae570ebf4ccb12e0d235",
-  "size": 11876102,
+  "version": "1.1.72",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.72/winshun.capture-1.1.72.wsplugin",
+  "sha256": "20e9ad6021c429b652c8b551bf89dc4c37950cedac0ffc3b9b07a31f668293e3",
+  "size": 11877822,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-10T09:09:56Z",
+  "releaseDate": "2026-12-10T14:18:48Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "荧光笔的矩形可以调圆角，和矩形工具一样。修好“省内存”绘制方式下（内存不到 8 GB 的电脑默认就是）在编辑窗口里画框、打码后画面错位、出现大块空白（#632）。沿用现有权限。源码：LingCore/WinShun 1f2ec267。",
-    "en": "The highlighter's rectangle can round its corners, as the rectangle tool does. Fixes ghost pictures and blank blocks in the editing window in the memory-saving drawing mode, the default under 8 GB of RAM (#632). Existing permissions apply. Source: LingCore/WinShun 1f2ec267."
+    "zh": "用序号工具时直接按住拖动，序号和指向的箭头一次画好（以前要按住 Shift），点一下还是只放序号；按住 Shift 拖，箭头吸附 15°。箭头往右指时，序号旁的字挪到上方或下方，不压在箭头上（#639）。沿用现有权限。源码：LingCore/WinShun ff1af3f9。",
+    "en": "Drag with the number tool and the number gets an arrow to where you let go (it took Shift before); a click still places a number alone, and Shift snaps the arrow to 15°. Words beside a number move above or below it when its arrow points right (#639). Existing permissions apply. Source: LingCore/WinShun ff1af3f9."
   }
 }
