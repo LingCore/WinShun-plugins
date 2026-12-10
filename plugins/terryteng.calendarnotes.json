@@ -5,9 +5,9 @@
   "categories": [
     "productivity"
   ],
-  "version": "0.6.2",
-  "url": "https://github.com/TerryTeng-TTG/winshun-calendarnotes/releases/download/v0.6.2/terryteng.calendarnotes-0.6.2.wsplugin",
-  "sha256": "40a77e5a15e6d3fcf91eee772f526402bc4ccf5bf053df3dd6309453616c795a",
+  "version": "1.0.0",
+  "url": "https://github.com/TerryTeng-TTG/winshun-calendarnotes/releases/download/v1.0.0/terryteng.calendarnotes-1.0.0.wsplugin",
+  "sha256": "9c6ecbeb3ccb998af7993131a95bcd6fea3d9f5d5965c32c2b3dafa36c2e74aa",
   "size": 165956,
   "name": {
     "zh": "日历笔记",
@@ -34,10 +34,10 @@
     "program": "python"
   },
   "minWinShun": "",
-  "releaseDate": "2026-12-10T08:14:36Z",
+  "releaseDate": "2026-12-10T08:17:46Z",
   "dateAdded": "2026-12-10T08:14:41Z",
   "notes": {
-    "zh": "点击日期格即可添加或编辑当天的笔记。月历支持笔记预览、全文搜索、日期跳转、农历、节气和中国大陆节假日标记。在插件详情页可以导入和导出 JSON 备份。\n\n安装时下载下方 .wsplugin 文件，在 Win顺「设置 → 插件 → 从压缩包安装」中打开，然后启用插件。需 Python 3.8 或更高版本，导入导出使用 tkinter。",
-    "en": "点击日期格即可添加或编辑当天的笔记。月历支持笔记预览、全文搜索、日期跳转、农历、节气和中国大陆节假日标记。在插件详情页可以导入和导出 JSON 备份。\n\n安装时下载下方 .wsplugin 文件，在 Win顺「设置 → 插件 → 从压缩包安装」中打开，然后启用插件。需 Python 3.8 或更高版本，导入导出使用 tkinter。"
+    "zh": "日历笔记 1.0.0 正式版。点击日期格可添加或编辑笔记，支持全文搜索、日期定位、农历、节气、节假日标记和 JSON 备份。\n\n安装时下载下方的 .wsplugin 文件，在 Win顺「设置 → 插件 → 从压缩包安装」中打开，然后启用插件。",
+    "en": "日历笔记 1.0.0 正式版。点击日期格可添加或编辑笔记，支持全文搜索、日期定位、农历、节气、节假日标记和 JSON 备份。\n\n安装时下载下方的 .wsplugin 文件，在 Win顺「设置 → 插件 → 从压缩包安装」中打开，然后启用插件。"
   }
 }
