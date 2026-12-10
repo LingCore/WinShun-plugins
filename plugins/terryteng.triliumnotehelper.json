@@ -5,10 +5,10 @@
   "categories": [
     "productivity"
   ],
-  "version": "1.0.0",
-  "url": "https://github.com/TerryTeng-TTG/winshun-triliumnotehelper/releases/download/v1.0.0/terryteng.triliumnotehelper-1.0.0.wsplugin",
-  "sha256": "692fbbe61a05f7d4f356f3c4e5f377ce133e2e84e7a7935861b53200a8187449",
-  "size": 71669,
+  "version": "1.0.1",
+  "url": "https://github.com/TerryTeng-TTG/winshun-triliumnotehelper/releases/download/v1.0.1/terryteng.triliumnotehelper-1.0.1.wsplugin",
+  "sha256": "c0b4ceb3fe22c0c76d032e1a62e2d50a9f80ad3a819de93b7ba5f888aea5b0f9",
+  "size": 72291,
   "name": {
     "zh": "Trilium 笔记助手",
     "en": "Trilium Note Helper"
@@ -37,10 +37,6 @@
     "program": "powershell"
   },
   "minWinShun": "0.55.0",
-  "releaseDate": "2026-12-08T07:45:55Z",
-  "dateAdded": "2026-12-08T07:46:56Z",
-  "notes": {
-    "zh": "第一版：在 Win顺 里用 tn 搜索 TriliumNext 笔记（标题和正文，支持 Trilium 搜索语法），回车让 Trilium 桌面版跳到这篇笔记，也可以用浏览器打开或复制链接；tnew 新建笔记，可以用 @ 选父笔记、用 | 写正文；tday 打开今天或任意日期的日记和月记，后面写文字就追加到今日日记。只连你在设置里填的 Trilium 地址，用 ETAPI 令牌验证。",
-    "en": "First release: search TriliumNext notes with tn (titles and content, Trilium search syntax works) and press Enter to jump to the note in the Trilium desktop app, or open it in the browser or copy its link; create notes with tnew (pick a parent with @, add content after |); open today's or any day's note and month note with tday, or type text after it to append to today's journal. It talks only to the Trilium URL you configure, authenticated with an ETAPI token."
-  }
+  "releaseDate": "2026-12-10T02:09:03Z",
+  "dateAdded": "2026-12-08T07:46:56Z"
 }
