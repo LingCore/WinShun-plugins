@@ -1,0 +1,39 @@
+{
+  "id": "lifei6671.ip-location",
+  "repo": "lifei6671/winshun-ip-location",
+  "autoUpdate": true,
+  "review": "unreviewed-native",
+  "categories": [
+    "system",
+    "developer"
+  ],
+  "version": "0.1.4",
+  "url": "https://github.com/lifei6671/winshun-ip-location/releases/download/v0.1.4/lifei6671.ip-location-0.1.4.wsplugin",
+  "sha256": "519064005f4dbccdb9a8be0b7c60a2385436bfa60d9f7bcad5977cb28cf6535c",
+  "size": 2164293,
+  "name": "IP 归属地",
+  "description": "查询 IP 归属地，支持在线通路和离线库",
+  "author": "lifei6671",
+  "license": "GPL-3.0-only",
+  "homepage": "https://github.com/lifei6671/winshun-ip-location",
+  "keywords": [
+    "ip"
+  ],
+  "permissions": [
+    "files:write",
+    "clipboard:write",
+    "network",
+    "files:read"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "winshun-ip-location.exe"
+  },
+  "minWinShun": "0.53.0",
+  "releaseDate": "2026-12-10T09:11:05Z",
+  "dateAdded": "2026-12-10T09:11:58Z",
+  "notes": {
+    "zh": "## 0.1.4 - 2026-12-10\n\n- 修正插件 ID 的拼写为 `lifei6671.ip-location`，安装包及插件库条目同步使用正确 ID。\n- 下载的离线库继续比对预置 SHA-256 和文件大小，校验失败保留原有库；手动导入继续执行结构校验并记录内容哈希。\n- 新 ID 与旧测试插件分别保存设置和离线库，不自动迁移旧数据。\n\n安装：\n\n最低 WinShun：0.53.0。社区未审核原生插件，运行时无需 Python。\n\n构建记录：https://github.com/lifei6671/winshun-ip-location/actions/runs/48511056430",
+    "en": "## 0.1.4 - 2026-12-10\n\n- 修正插件 ID 的拼写为 `lifei6671.ip-location`，安装包及插件库条目同步使用正确 ID。\n- 下载的离线库继续比对预置 SHA-256 和文件大小，校验失败保留原有库；手动导入继续执行结构校验并记录内容哈希。\n- 新 ID 与旧测试插件分别保存设置和离线库，不自动迁移旧数据。\n\n安装：\n\n最低 WinShun：0.53.0。社区未审核原生插件，运行时无需 Python。\n\n构建记录：https://github.com/lifei6671/winshun-ip-location/actions/runs/48511056430"
+  }
+}
