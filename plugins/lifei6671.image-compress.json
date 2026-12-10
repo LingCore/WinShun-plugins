@@ -1,0 +1,41 @@
+{
+  "id": "lifei6671.image-compress",
+  "repo": "lifei6671/winshun-image-compress",
+  "autoUpdate": true,
+  "review": "unreviewed-native",
+  "categories": [
+    "images"
+  ],
+  "version": "3.1.2",
+  "url": "https://github.com/lifei6671/winshun-image-compress/releases/download/v3.1.2/lifei6671.image-compress-3.1.2.wsplugin",
+  "sha256": "6141813076dcd324f28a6df79cae4188a9655ec678933a3bd34174683fc2fe1f",
+  "size": 17860777,
+  "name": "图片压缩与格式转换",
+  "description": "本地智能压缩与格式转换，逐张检查画质，保留原图",
+  "author": "Image Compress",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/lifei6671/winshun-image-compress",
+  "keywords": [
+    "img",
+    "图片压缩",
+    "image-compress"
+  ],
+  "permissions": [
+    "files:write",
+    "processes",
+    "ui",
+    "winshun:open",
+    "files:read"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "WinShunImageCompress.exe"
+  },
+  "minWinShun": "0.23.0",
+  "releaseDate": "2026-12-10T08:44:43Z",
+  "dateAdded": "2026-12-10T08:46:25Z",
+  "notes": {
+    "zh": "本地智能图片压缩与格式转换，支持拖放与右键操作。版本 3.1.2 的构建及对应源码见本 Release 附件。Windows x64 的独立绿色版解压后运行 ImageCompress.exe，无需 Win顺或 Python；插件版需要提供 Qt 6.12 的 Win顺 0.23.0 或更高版本。HEIC 的复杂图层/HDR 会按能力保留原文件或拒绝转换。\n\n源码提交为 8e4715ba1c31062a98fa371e9157c9885638f9efcc2a1775bc50d4d8afd6e146。对应源码和第三方源归档附在本 Release 中。构建与限制见仓库 README、RELEASE.md 和 THIRD-PARTY.md。本包按未审核原生插件收录。",
+    "en": "Local image compression and conversion with bounded quality checks. The standalone Windows x64 portable ZIP includes its Qt runtime and needs no WinShun or Python installation. The plugin edition uses Qt 6.12 supplied by WinShun 0.23.0 or newer. Complex HEIC/HDR sources are preserved or rejected when complete conversion cannot be verified."
+  }
+}
