@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.6.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.6.1/winshun.gestures-2.6.1.wsplugin",
-  "sha256": "ebc127a542edf9831fe2fdd130822cfbdc359dfa6c9eba022ec849a18b9e5103",
-  "size": 1591859,
+  "version": "2.6.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.6.2/winshun.gestures-2.6.2.wsplugin",
+  "sha256": "f6aa6085d2f9b7bfa5674f1bbb6d3cbb56f0e3ccd77a7f26af337bda66e2edac",
+  "size": 1592563,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -37,10 +37,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-09T13:55:38Z",
+  "releaseDate": "2026-12-10T06:14:01Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "按右键没画手势、补发的那一下右键，每次运行的前几次会在日志里记一行（指针下面是什么窗口、系统收没收下这次点击；不记窗口标题和内容），用来排查“开着手势时桌面和托盘图标不出右键菜单”（#588）。行为没有变化，沿用现有权限。源码：LingCore/WinShun 6ba53dc9。",
-    "en": "The right click sent again after a press that drew no gesture leaves a line in the log for its first few times a run (the window class under the pointer and whether Windows took the click; no titles or contents), to find why the desktop and tray icons open no menu for one reporter (#588). No change in behaviour; existing permissions apply. Source: LingCore/WinShun 6ba53dc9."
+    "zh": "设置窗口挪到缩放比例不同的另一块屏幕上时，内容铺满窗口（#631）。用 Win顺 0.80.0 的共用代码重新编译。沿用现有权限。源码：LingCore/WinShun 86391e83。",
+    "en": "The settings window fills correctly on a screen of another scale (#631). Rebuilt with WinShun 0.80.0's shared code. Existing permissions apply. Source: LingCore/WinShun 86391e83."
   }
 }

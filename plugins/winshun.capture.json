@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.69",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.69/winshun.capture-1.1.69.wsplugin",
-  "sha256": "454469bf253598bcc016bbe493533cc7b68aa2ffed33fae34e979effcbcc7177",
-  "size": 11857773,
+  "version": "1.1.70",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.70/winshun.capture-1.1.70.wsplugin",
+  "sha256": "1ba140c3bf3bc2be1cc6b1b1723ba9c10e4d52c26c83f0a7f2aca46fc32c4c6f",
+  "size": 11874945,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-09T13:55:42Z",
+  "releaseDate": "2026-12-10T06:13:51Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "贴图在重启后还在（#629）：Win顺 更新、重新启动或电脑重启后，屏幕上的贴图回到原来的位置，大小、透明度、置顶、穿透、收起的样子和分组都不变，标注还能再编辑；自己关掉的不会回来。贴图的图片保存在本机的插件数据里，不想要可在截图设置“贴图”里关掉“重启后恢复贴图”。录屏的按键提示可以选位置（#628）：四个角或上下边的中间，默认右下角；键帽滑进来、互相让位，不再一下子跳出来。沿用现有权限。源码：LingCore/WinShun 6ba53dc9。",
-    "en": "Pins come back after WinShun or the computer restarts, where they were and as they were (size, opacity, on top, click-through, collapsed, group, editable annotations); a pin you closed does not, and “Restore pins after a restart” in the settings turns it off (#629). A recording's keys can show at any corner or the middle of the top or bottom edge, and slide in instead of jumping (#628). Existing permissions apply. Source: LingCore/WinShun 6ba53dc9."
+    "zh": "在搜索框直接打功能名就能用，不用先打 cap：录屏、长截图、贴图、识别文字、截图翻译、白板等（拼音和英文也认）；录屏和长截图可以直接开始，托盘“截图”菜单里也有。框选时按住 Shift 拖出正方形；透明底的图片能透明地贴在屏幕上；贴图旁多了“⋯”菜单按钮；识别文字窗口里选中文字会出现“复制”按钮，还能直达“识别其他语言”。游戏里截图键设成“不响应”时，这个键照常给游戏；缩放比例不同的屏幕上窗口内容铺满（#631）。沿用现有权限。源码：LingCore/WinShun 86391e83。",
+    "en": "Type a function's name in the search box (record screen, long screenshot, ocr, whiteboard…; Chinese and pinyin too) and Enter does it, no cap first; Record screen and Long screenshot start straight from there and from the tray menu. Hold Shift while dragging for a square; see-through pictures pin see-through; a ⋯ button opens a pin's menu; a Copy button comes beside words selected in the text window, with a way to read other languages. With Ignore chosen for games, the capture key reaches the game; windows fill correctly on a screen of another scale (#631). Existing permissions apply. Source: LingCore/WinShun 86391e83."
   }
 }

@@ -5,10 +5,10 @@
   "categories": [
     "developer"
   ],
-  "version": "1.0.21",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.21/winshun.devtools-1.0.21.wsplugin",
-  "sha256": "20693a5856c0a9a13df9c275ed69cbb79a0929c797f12ac2ad4a1a481428f3ab",
-  "size": 1103677,
+  "version": "1.0.22",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.22/winshun.devtools-1.0.22.wsplugin",
+  "sha256": "cc13631dcd0335f026759bc6c9efee6fe6401d52abd61301e56bc005c69031a9",
+  "size": 1104251,
   "name": {
     "en": "Developer tools",
     "zh": "开发工具"
@@ -33,11 +33,11 @@
     "mode": "resident",
     "program": "WinShunDevTools.exe"
   },
-  "minWinShun": "0.78.0",
-  "releaseDate": "2026-12-09T07:19:05Z",
+  "minWinShun": "0.80.0",
+  "releaseDate": "2026-12-10T06:14:09Z",
   "dateAdded": "2026-11-18T10:12:26Z",
   "notes": {
-    "zh": "同步 Win顺 0.78.0 的共享图标纹理、C++ 样式挂钩与懒加载优化，降低内存占用；需要先把 Win顺 更新到 0.78.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.78.0",
-    "en": "Rebuilt with WinShun 0.78.0's shared glyph/style and lazy-loading memory optimizations: update WinShun to 0.78.0 first. Existing permissions apply."
+    "zh": "窗口挪到缩放比例不同的另一块屏幕上时，内容铺满窗口（#631）。用 Win顺 0.80.0 的共用代码重新编译，需要先把 Win顺 更新到 0.80.0。沿用现有权限。源码：LingCore/WinShun 86391e83。",
+    "en": "Windows fill correctly on a screen of another scale (#631). Rebuilt with WinShun 0.80.0's shared code, which it needs first. Existing permissions apply. Source: LingCore/WinShun 86391e83."
   }
 }

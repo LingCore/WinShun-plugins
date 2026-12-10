@@ -6,10 +6,10 @@
     "search",
     "images"
   ],
-  "version": "1.0.46",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.46/winshun.ocr-search-1.0.46.wsplugin",
-  "sha256": "1d70865d04f03c6a61b4530e3a8c974845f706cf7ba000f5bca6538cc18320b8",
-  "size": 1428136,
+  "version": "1.0.47",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.47/winshun.ocr-search-1.0.47.wsplugin",
+  "sha256": "28dd8b3e51f63dd02a728c242d62d1964ce9973811d04ee644f5d68d9a4489dc",
+  "size": 1432951,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.78.0",
-  "releaseDate": "2026-12-09T07:19:05Z",
+  "minWinShun": "0.80.0",
+  "releaseDate": "2026-12-10T06:14:17Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "同步 Win顺 0.78.0 的共享图标纹理、C++ 样式挂钩与懒加载优化，降低内存占用；需要先把 Win顺 更新到 0.78.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.78.0",
-    "en": "Rebuilt with WinShun 0.78.0's shared glyph/style and lazy-loading memory optimizations: update WinShun to 0.78.0 first. Existing permissions apply."
+    "zh": "窗口挪到缩放比例不同的另一块屏幕上时，内容铺满窗口（#631）。用 Win顺 0.80.0 的共用代码重新编译，需要先把 Win顺 更新到 0.80.0。沿用现有权限。源码：LingCore/WinShun 86391e83。",
+    "en": "Windows fill correctly on a screen of another scale (#631). Rebuilt with WinShun 0.80.0's shared code, which it needs first. Existing permissions apply. Source: LingCore/WinShun 86391e83."
   }
 }
