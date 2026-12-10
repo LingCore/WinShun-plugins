@@ -6,13 +6,13 @@
   "categories": [
     "images"
   ],
-  "version": "3.1.2",
-  "url": "https://github.com/lifei6671/winshun-image-compress/releases/download/v3.1.2/lifei6671.image-compress-3.1.2.wsplugin",
-  "sha256": "6141813076dcd324f28a6df79cae4188a9655ec678933a3bd34174683fc2fe1f",
-  "size": 17860777,
+  "version": "3.1.3",
+  "url": "https://github.com/lifei6671/winshun-image-compress/releases/download/v3.1.3/lifei6671.image-compress-3.1.3.wsplugin",
+  "sha256": "d8d7c342add19dcdd53a4629609242d16fbca9c46510b2dda28144f573dc7b07",
+  "size": 17910682,
   "name": "图片压缩与格式转换",
   "description": "本地智能压缩与格式转换，逐张检查画质，保留原图",
-  "author": "Image Compress",
+  "author": "lifei6671",
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/lifei6671/winshun-image-compress",
   "keywords": [
@@ -32,10 +32,10 @@
     "program": "WinShunImageCompress.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-10T08:44:43Z",
+  "releaseDate": "2026-12-10T14:53:19Z",
   "dateAdded": "2026-12-10T08:46:25Z",
   "notes": {
-    "zh": "本地智能图片压缩与格式转换，支持拖放与右键操作。版本 3.1.2 的构建及对应源码见本 Release 附件。Windows x64 的独立绿色版解压后运行 ImageCompress.exe，无需 Win顺或 Python；插件版需要提供 Qt 6.12 的 Win顺 0.23.0 或更高版本。HEIC 的复杂图层/HDR 会按能力保留原文件或拒绝转换。\n\n源码提交为 8e4715ba1c31062a98fa371e9157c9885638f9efcc2a1775bc50d4d8afd6e146。对应源码和第三方源归档附在本 Release 中。构建与限制见仓库 README、RELEASE.md 和 THIRD-PARTY.md。本包按未审核原生插件收录。",
+    "zh": "## 更新内容\n\n- 新增专用设置窗口，支持全局快捷键录制、清除和注册状态显示。\n- 右键菜单支持勾选保留项、拖拽排序，以及一级入口与二级子菜单之间移动。\n- 转换页和设置页统一标题栏、字体、字号、按钮、下拉框、输入框及禁用状态；插件复用宿主字体，独立版附带同款字体。\n- 加高转换列表表头，双击结果行可在内置图片浏览器中查看成品，支持缩放和平移。\n- 补齐右键菜单归属检查与双版本共存保护，修复录制快捷键时退出的销毁顺序。\n- 从主分支移除旧 Python 版程序、测试、依赖锁和基准资料，历史版本保留在 `archive/python-2.1.2` 分支。\n- 保留当前 C++ 版使用的开发工具，并更新质量校准资料的归档引用。\n\n## 版本说明\n\n本地智能图片压缩与格式转换，支持拖放与右键操作。版本 3.1.3 的构建及对应源码见本 Release 附件。Windows x64 的独立绿色版解压后运行 ImageCompress.exe，无需 Win顺或 Python；插件版需要提供 Qt 6.12 的 Win顺 0.23.0 或更高版本。HEIC 的复杂图层/HDR 会按能力保留原文件或拒绝转换。\n\n源码提交为 195f5aa0aecc58523921f0514470038a4f9d962df53bb995394916ad839233ea。对应源码和第三方源归档附在本 Release 中。构建与限制见仓库 README、RELEASE.md 和 THIRD-PARTY.md。本包按未审核原生插件收录。",
     "en": "Local image compression and conversion with bounded quality checks. The standalone Windows x64 portable ZIP includes its Qt runtime and needs no WinShun or Python installation. The plugin edition uses Qt 6.12 supplied by WinShun 0.23.0 or newer. Complex HEIC/HDR sources are preserved or rejected when complete conversion cannot be verified."
   }
 }
