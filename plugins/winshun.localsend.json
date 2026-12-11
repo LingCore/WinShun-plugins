@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.0.10",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localsend-v1.0.10/winshun.localsend-1.0.10.wsplugin",
-  "sha256": "78dc466be10dc3587f33272f0394708033bc1bff9f388c20549da46bbbebb42d",
-  "size": 465942,
+  "version": "1.0.11",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localsend-v1.0.11/winshun.localsend-1.0.11.wsplugin",
+  "sha256": "f707631838534e6bfea3cb3158d330181e5241bbcfd055482423955186072d07",
+  "size": 473838,
   "name": {
     "zh": "局域网传输",
     "en": "LAN transfer"
@@ -36,10 +36,10 @@
     "program": "WinShunLocalSend.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-11-25T06:07:04Z",
+  "releaseDate": "2026-12-11T04:21:14Z",
   "dateAdded": "2026-11-01T08:10:31Z",
   "notes": {
-    "zh": "跟着 Win顺 0.46.0 的插件开发包重新构建，用起来没有变化。权限不变。",
-    "en": "Rebuilt with WinShun 0.46.0's plugin SDK; nothing changes in use. Permissions unchanged."
+    "zh": "一个设备都没找到时，那一行写着对方要装好并打开 LocalSend，并显示这台电脑的 IP，方便确认是不是在同一个网络；每次搜索看到了什么记进日志，反馈问题时带上诊断包就能看出卡在哪一步。权限不变。源码：LingCore/WinShun 8bbc6d60。",
+    "en": "When no device is found, the row says what the other side needs and shows this PC's IP address to compare with the phone's; each search logs what it saw, so a diagnostics package shows where it stopped. Existing permissions apply. Source: LingCore/WinShun 8bbc6d60."
   }
 }
