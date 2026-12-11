@@ -6,10 +6,10 @@
     "files",
     "developer"
   ],
-  "version": "1.0.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.0.0/winshun.models-1.0.0.wsplugin",
-  "sha256": "0faf95bf7c80930ccdcfd69d0d7672164a5e1e0d60a1daefe98d4c585409f731",
-  "size": 1270621,
+  "version": "1.0.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.0.1/winshun.models-1.0.1.wsplugin",
+  "sha256": "062e904b01c2bca94c61f542a6f7d705650f587389c882f95661f8b64d2557ac",
+  "size": 1270620,
   "name": {
     "en": "Model preview",
     "zh": "模型预览"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunModels.exe"
   },
-  "minWinShun": "0.85.0",
-  "releaseDate": "2026-12-11T08:07:13Z",
+  "minWinShun": "0.86.0",
+  "releaseDate": "2026-12-11T11:23:37Z",
   "dateAdded": "2026-12-11T08:07:37Z",
   "notes": {
-    "zh": "打开 FBX 模型旋转、平移、缩放着看，几个模型各开一个标签页。搜索框输入“模型”打开，或右键 .fbx 选“预览模型”；想双击 .fbx 直接看，在窗口右上角打开开关。需要 Win顺 0.85.0。感谢 @csdjk 贡献。源码：LingCore/WinShun 881dc021。",
-    "en": "Turn, move and zoom an FBX model, one tab each. Type \"model\" in the search box or right-click a .fbx for Preview model; a switch in the window has a double-click open them. Needs WinShun 0.85.0. Thanks to @csdjk. Source: LingCore/WinShun 881dc021."
+    "zh": "用 Win顺 0.86.0 的共用代码重新编译，需要先把 Win顺 更新到 0.86.0。沿用现有权限。源码：LingCore/WinShun d9986d50。",
+    "en": "Rebuilt with WinShun 0.86.0's shared code; needs WinShun 0.86.0. Same permissions. Source: LingCore/WinShun d9986d50."
   }
 }

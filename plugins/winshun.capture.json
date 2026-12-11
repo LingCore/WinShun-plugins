@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.75",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.75/winshun.capture-1.1.75.wsplugin",
-  "sha256": "53d49331d3e3fad915b798ab00af12e3262efcdabd543f17bf7fbb58e2bce5cf",
-  "size": 11909538,
+  "version": "1.1.76",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.76/winshun.capture-1.1.76.wsplugin",
+  "sha256": "23970cd4532e2b44bf2cc0f9fa71c90e81b3d247e6ee1c0490d351db8a461a6a",
+  "size": 11910653,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-11T08:07:03Z",
+  "releaseDate": "2026-12-11T11:23:15Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "浏览器、VS Code、微信、QQ 里截图时，按钮、输入框、图片、聊天气泡、表格单元格也能指到就框住（以前只能框整个窗口）。工具条上“识别文字”旁边多了“识别表格”按钮，托盘的截图菜单精简到七项。插件卡片上“截图”旁边录的快捷键现在直接开始截图（要 Win顺 0.85.0）。沿用现有权限。源码：LingCore/WinShun 881dc021。",
-    "en": "Screenshots now pick elements inside browsers, VS Code and chat apps: buttons, fields, pictures, message bubbles, table cells. A Table button joined the toolbar and the tray's screenshot menu is much shorter. The shortcut recorded beside Screenshot on the plugin card takes a screenshot at once (WinShun 0.85.0). Same permissions. Source: LingCore/WinShun 881dc021."
+    "zh": "修复显示器拔插过、休眠唤醒或远程连接之后，截图时整个屏幕变黑。装了酷呆桌面这类软件时，桌面不再被当成全屏程序。沿用现有权限。源码：LingCore/WinShun d9986d50。",
+    "en": "Fixes the screen going black on a screenshot after a monitor was unplugged, asleep or reached over a remote session. A desktop organiser's desktop no longer counts as a full-screen program. Same permissions. Source: LingCore/WinShun d9986d50."
   }
 }

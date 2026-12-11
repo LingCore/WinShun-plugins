@@ -5,23 +5,24 @@
   "categories": [
     "windows"
   ],
-  "version": "2.8.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.8.0/winshun.gestures-2.8.0.wsplugin",
-  "sha256": "7cb0f6a4618fd8a5e1dd0141e1783a40aa3e985184a30043036f70ff70b3cd4b",
-  "size": 1637417,
+  "version": "2.9.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.9.0/winshun.gestures-2.9.0.wsplugin",
+  "sha256": "518cfb641176054ed2fb56d252ad7634bca8498c39721152f504c491f9722ec2",
+  "size": 1658588,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
   },
   "description": {
-    "zh": "按住右键、中键或侧键画一下，或配合另一个鼠标键做组合手势：后退、关窗口、切标签页；选中文字后画一下或按快捷键：复制、搜索、翻译；画个圈、推到屏幕角落、在屏幕边上来回蹭、贴着屏幕边滚滚轮、按住手势键滚滚轮，都能设成按键、打开程序、输入文字或关机重启。可以只在某个程序里、某个角落里生效。要在管理员身份运行的窗口里用，让 Win顺 也以管理员身份运行",
-    "en": "Hold the right, middle or side button and draw, or combine with a second mouse button: back, close the window, switch tabs. Select words, then draw or press a shortcut: copy, search, translate. Circles, the screen's corners and edges, the wheel at a screen edge or with a trigger button held can press keys, open programs, type text, shut down or restart. A rule can hold in one program or one corner only. For windows run as administrator, run WinShun as administrator too"
+    "zh": "按住右键、中键或侧键画一下，或配合另一个鼠标键做组合手势：后退、关窗口、切标签页；选中文字后弹出工具条、画一下或按快捷键：复制、搜索、翻译、生成二维码；画个圈、推到屏幕角落、在屏幕边上来回蹭、贴着屏幕边滚滚轮、按住手势键滚滚轮，都能设成按键、打开程序、输入文字或关机重启。可以只在某个程序里、某个角落里生效。要在管理员身份运行的窗口里用，让 Win顺 也以管理员身份运行",
+    "en": "Hold the right, middle or side button and draw, or combine with a second mouse button: back, close the window, switch tabs. Select words and a toolbar comes up, or draw or press a shortcut: copy, search, translate, a QR code. Circles, the screen's corners and edges, the wheel at a screen edge or with a trigger button held can press keys, open programs, type text, shut down or restart. A rule can hold in one program or one corner only. For windows run as administrator, run WinShun as administrator too"
   },
   "author": "LingCore",
   "license": "MIT",
   "homepage": "https://github.com/LingCore/WinShun",
   "keywords": [
     "手势",
+    "划词",
     "gestures"
   ],
   "permissions": [
@@ -38,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-11T08:07:08Z",
+  "releaseDate": "2026-12-11T11:23:21Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "手势能做更多事：运行命令、打开下载等文件夹、截图、贴图、识别文字（运行命令和截图这几项要 Win顺 0.85.0）；选中文字画一下生成二维码，手机一扫就拿到。浏览器里选中的文字也能用手势复制、搜索、翻译了。沿用现有权限。源码：LingCore/WinShun 881dc021。",
-    "en": "Gestures do more: run a command, open the Downloads and other folders, take a screenshot, pin an image or read text (the command and screenshot actions need WinShun 0.85.0), and show the selected words as a QR code. Text gestures now work in browsers. Same permissions. Source: LingCore/WinShun 881dc021."
+    "zh": "新增划词工具条：选中文字，旁边弹出复制、搜索、翻译、二维码按钮（默认关，在设置的“选中文字时”一页打开）。修复任务管理器这类管理员窗口在最前面时右键偶尔没反应。沿用现有权限。源码：LingCore/WinShun d9986d50。",
+    "en": "New selection toolbar: select words and Copy, Search, Translate and QR code appear beside them (off by default, on the Words selected page). Fixes right clicks lost while a window run as administrator, such as Task Manager, is in front. Same permissions. Source: LingCore/WinShun d9986d50."
   }
 }

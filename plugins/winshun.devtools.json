@@ -5,10 +5,10 @@
   "categories": [
     "developer"
   ],
-  "version": "1.0.22",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.22/winshun.devtools-1.0.22.wsplugin",
-  "sha256": "cc13631dcd0335f026759bc6c9efee6fe6401d52abd61301e56bc005c69031a9",
-  "size": 1104251,
+  "version": "1.0.23",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.23/winshun.devtools-1.0.23.wsplugin",
+  "sha256": "6744bb34c782577b5118018dac794250324ddbc29b9cd0503298cab30f64fb47",
+  "size": 1108208,
   "name": {
     "en": "Developer tools",
     "zh": "开发工具"
@@ -33,11 +33,11 @@
     "mode": "resident",
     "program": "WinShunDevTools.exe"
   },
-  "minWinShun": "0.80.0",
-  "releaseDate": "2026-12-10T06:14:09Z",
+  "minWinShun": "0.86.0",
+  "releaseDate": "2026-12-11T11:23:26Z",
   "dateAdded": "2026-11-18T10:12:26Z",
   "notes": {
-    "zh": "窗口挪到缩放比例不同的另一块屏幕上时，内容铺满窗口（#631）。用 Win顺 0.80.0 的共用代码重新编译，需要先把 Win顺 更新到 0.80.0。沿用现有权限。源码：LingCore/WinShun 86391e83。",
-    "en": "Windows fill correctly on a screen of another scale (#631). Rebuilt with WinShun 0.80.0's shared code, which it needs first. Existing permissions apply. Source: LingCore/WinShun 86391e83."
+    "zh": "用 Win顺 0.86.0 的共用代码重新编译，需要先把 Win顺 更新到 0.86.0。沿用现有权限。源码：LingCore/WinShun d9986d50。",
+    "en": "Rebuilt with WinShun 0.86.0's shared code; needs WinShun 0.86.0. Same permissions. Source: LingCore/WinShun d9986d50."
   }
 }
