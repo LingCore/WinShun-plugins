@@ -1,0 +1,44 @@
+{
+  "id": "crazy-zxx.themeauto",
+  "repo": "crazy-zxx/winshun-themeauto",
+  "autoUpdate": true,
+  "categories": [
+    "system",
+    "productivity"
+  ],
+  "version": "1.0.1",
+  "url": "https://github.com/crazy-zxx/winshun-themeauto/releases/download/v1.0.1/crazy-zxx.themeauto-1.0.1.wsplugin",
+  "sha256": "e26f3c38802d6c9e7dde2fd840d28c3d088b9eb9b12c7312bbf6aa76e335e7b6",
+  "size": 125538,
+  "name": {
+    "zh": "系统主题自动换",
+    "en": "Theme Auto"
+  },
+  "description": {
+    "zh": "到点自动切换 Windows 11 的浅色/深色主题：自定义时间、日出日落（网络定位或指定坐标），或跟随 Windows 夜间模式。",
+    "en": "Switch Windows 11 between light and dark at set times, at sunrise and sunset, or together with Windows Night light."
+  },
+  "author": "Xiangxin (@crazy-zxx)",
+  "license": "MIT",
+  "homepage": "",
+  "keywords": [
+    "主题",
+    "zt",
+    "theme"
+  ],
+  "permissions": [
+    "ui",
+    "network"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "python"
+  },
+  "minWinShun": "0.53.0",
+  "releaseDate": "2026-12-11T11:16:20Z",
+  "dateAdded": "2026-12-11T11:18:05Z",
+  "notes": {
+    "zh": "系统主题自动换 1.0.1：按自定义时间、日出日落（网络定位或指定坐标）或 Windows 夜间模式，自动在浅色和深色之间切换。设置只有一套，就在插件卡片上，没有单独的设置窗口。只申请两项权限：ui（声明托盘菜单时协议要求）和 network（按网络出口 IP 估经纬度，只在日出日落定位模式用，https、每个源最多等 6 秒）；改主题只写 HKCU，普通权限即可，不需要管理员。源码在本仓库标签 v1.0.1，由 .github/workflows/release.yml 调用 WinShun-plugins 的官方打包工作流构建，包内只有 Python 源码和图片，没有二进制、没有虚拟环境。",
+    "en": "Theme Auto 1.0.1: switches Windows 11 between light and dark at set times, at sunrise/sunset (network location or explicit coordinates), or together with Windows Night light. Settings live on the plugin card only, there is no separate settings window. Two permissions: ui (required by the protocol when a tray menu is declared) and network (IP-based geolocation for the sunrise/sunset mode only; https, 6-second timeout per source). Theme changes write HKCU, no administrator needed. Source is the v1.0.1 tag of this repository; .github/workflows/release.yml calls the official WinShun-plugins packaging workflow, and the package contains Python sources and images only, no binaries."
+  }
+}
