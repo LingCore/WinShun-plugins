@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.74",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.74/winshun.capture-1.1.74.wsplugin",
-  "sha256": "f19ceadf87e5fd8ac9e7c641b29f65ed5a9e4edb1ead10021c6abf8403469103",
-  "size": 11883324,
+  "version": "1.1.75",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.75/winshun.capture-1.1.75.wsplugin",
+  "sha256": "53d49331d3e3fad915b798ab00af12e3262efcdabd543f17bf7fbb58e2bce5cf",
+  "size": 11909538,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-11T05:14:38Z",
+  "releaseDate": "2026-12-11T08:07:03Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "框好选区后点第一下右键只是取消选区、还没退出截图，现在屏幕上方会提示再点一次右键退出（接着两块屏时，容易以为另一块没恢复）。设置里的输入框能按 Tab 切换。沿用现有权限。源码：LingCore/WinShun 11abe4af。",
-    "en": "The first right-click on a selection only clears it; the screen now says to click once more to leave (with two monitors it looked as if one had stayed dark). Tab moves between the settings' fields. Same permissions. Source: LingCore/WinShun 11abe4af."
+    "zh": "浏览器、VS Code、微信、QQ 里截图时，按钮、输入框、图片、聊天气泡、表格单元格也能指到就框住（以前只能框整个窗口）。工具条上“识别文字”旁边多了“识别表格”按钮，托盘的截图菜单精简到七项。插件卡片上“截图”旁边录的快捷键现在直接开始截图（要 Win顺 0.85.0）。沿用现有权限。源码：LingCore/WinShun 881dc021。",
+    "en": "Screenshots now pick elements inside browsers, VS Code and chat apps: buttons, fields, pictures, message bubbles, table cells. A Table button joined the toolbar and the tray's screenshot menu is much shorter. The shortcut recorded beside Screenshot on the plugin card takes a screenshot at once (WinShun 0.85.0). Same permissions. Source: LingCore/WinShun 881dc021."
   }
 }

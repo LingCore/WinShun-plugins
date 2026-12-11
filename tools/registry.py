@@ -77,6 +77,7 @@ OFFICIAL_NATIVE = {
         "llama/vcruntime140.dll",
     ), "localmodel-plugin"),
     "winshun.localsend": ("WinShunLocalSend.exe", (), "localsend-plugin"),
+    "winshun.models": ("WinShunModels.exe", ("WinShunModelsApp.dll",), "modelview-plugin"),
     "winshun.ocr-search": ("WinShunOcrSearch.exe", ("WinShunOcrSearchApp.dll",), "ocr-search-plugin"),
     "winshun.semantic": ("WinShunSemantic.exe", (), "semantic-plugin"),
     "winshun.sync": ("WinShunSync.exe", (), "sync-plugin"),

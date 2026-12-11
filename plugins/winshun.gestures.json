@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.7.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.7.1/winshun.gestures-2.7.1.wsplugin",
-  "sha256": "a5877363e009d067f668635ff3a1b672eb31ab95fc640f1d7ff1b2e344d78931",
-  "size": 1596340,
+  "version": "2.8.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.8.0/winshun.gestures-2.8.0.wsplugin",
+  "sha256": "7cb0f6a4618fd8a5e1dd0141e1783a40aa3e985184a30043036f70ff70b3cd4b",
+  "size": 1637417,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -38,10 +38,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-11T05:14:43Z",
+  "releaseDate": "2026-12-11T08:07:08Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "编辑手势时挑动作、挑程序的输入框能按 Tab 切换。沿用现有权限。源码：LingCore/WinShun 11abe4af。",
-    "en": "Tab moves between fields when picking a gesture's action or program. Same permissions. Source: LingCore/WinShun 11abe4af."
+    "zh": "手势能做更多事：运行命令、打开下载等文件夹、截图、贴图、识别文字（运行命令和截图这几项要 Win顺 0.85.0）；选中文字画一下生成二维码，手机一扫就拿到。浏览器里选中的文字也能用手势复制、搜索、翻译了。沿用现有权限。源码：LingCore/WinShun 881dc021。",
+    "en": "Gestures do more: run a command, open the Downloads and other folders, take a screenshot, pin an image or read text (the command and screenshot actions need WinShun 0.85.0), and show the selected words as a QR code. Text gestures now work in browsers. Same permissions. Source: LingCore/WinShun 881dc021."
   }
 }
