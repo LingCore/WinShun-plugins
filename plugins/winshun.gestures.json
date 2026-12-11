@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.7.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.7.0/winshun.gestures-2.7.0.wsplugin",
-  "sha256": "dc86d838c3bfdd1fed91e34276235c0b976c052ea0ef99e3d6dad2ddbcbcf120",
-  "size": 1596139,
+  "version": "2.7.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.7.1/winshun.gestures-2.7.1.wsplugin",
+  "sha256": "a5877363e009d067f668635ff3a1b672eb31ab95fc640f1d7ff1b2e344d78931",
+  "size": 1596340,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -38,10 +38,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-10T09:10:01Z",
+  "releaseDate": "2026-12-11T05:14:43Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "任务栏设了自动隐藏、或副屏上没有任务栏时，最大化的程序里手势不再没反应（#635）。Win顺 以管理员身份运行时手势插件也以管理员身份运行，管理员窗口里能用手势了（#635）；为此新增一项权限：跟随 Win顺 的管理员权限。一关屏幕就睡眠的笔记本上，“关闭屏幕”改为全屏变黑，播放不停，动一下鼠标恢复（#636）。源码：LingCore/WinShun 1f2ec267。",
-    "en": "Gestures work again in maximized windows where the taskbar hides itself or a second screen has none (#635). When WinShun runs as administrator, so do the gestures, so they work in administrator windows (#635); this adds the `elevated` permission. On laptops that sleep whenever the display is turned off, “screen off” blacks the screens out instead and playback goes on (#636). Source: LingCore/WinShun 1f2ec267."
+    "zh": "编辑手势时挑动作、挑程序的输入框能按 Tab 切换。沿用现有权限。源码：LingCore/WinShun 11abe4af。",
+    "en": "Tab moves between fields when picking a gesture's action or program. Same permissions. Source: LingCore/WinShun 11abe4af."
   }
 }

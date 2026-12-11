@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.73",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.73/winshun.capture-1.1.73.wsplugin",
-  "sha256": "9c0339af7fccd2e70031c40d42e74262e7b7ec6042d5ff009ccdcf45593ecde2",
-  "size": 11882490,
+  "version": "1.1.74",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.74/winshun.capture-1.1.74.wsplugin",
+  "sha256": "f19ceadf87e5fd8ac9e7c641b29f65ed5a9e4edb1ead10021c6abf8403469103",
+  "size": 11883324,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-11T04:21:10Z",
+  "releaseDate": "2026-12-11T05:14:38Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "“复制为表格”粘进 WPS 表格时，第一行不再多出一串“Version:1.0 StartHTML:…”要手动删。磁盘很忙时，写诊断记录不再让界面停住。沿用现有权限。源码：LingCore/WinShun 8bbc6d60。",
-    "en": "A table copied from a screenshot no longer pastes into WPS with the clipboard's header as its first row, and writing the diagnostic journal no longer stalls the interface while the disk is busy. Existing permissions apply. Source: LingCore/WinShun 8bbc6d60."
+    "zh": "框好选区后点第一下右键只是取消选区、还没退出截图，现在屏幕上方会提示再点一次右键退出（接着两块屏时，容易以为另一块没恢复）。设置里的输入框能按 Tab 切换。沿用现有权限。源码：LingCore/WinShun 11abe4af。",
+    "en": "The first right-click on a selection only clears it; the screen now says to click once more to leave (with two monitors it looked as if one had stayed dark). Tab moves between the settings' fields. Same permissions. Source: LingCore/WinShun 11abe4af."
   }
 }
