@@ -1,0 +1,42 @@
+{
+  "id": "wei.stepmgt",
+  "repo": "Weiking2019/winshun-stepmgt",
+  "autoUpdate": true,
+  "categories": [
+    "images",
+    "productivity"
+  ],
+  "version": "0.4.4",
+  "url": "https://github.com/Weiking2019/winshun-stepmgt/releases/download/v0.4.4/wei.stepmgt-0.4.4.wsplugin",
+  "sha256": "df4daa2146bf7622376ac33bb9882205af87a6920770d6cd97cb1d7e9c2b84e6",
+  "size": 379651,
+  "name": {
+    "zh": "截图步骤管理",
+    "en": "Shot Manager"
+  },
+  "description": {
+    "zh": "管理一组截图，编排教程步骤，导出 Word/PDF",
+    "en": "Organize screenshots into step-by-step tutorials and export to Word/PDF"
+  },
+  "author": "weiking2019",
+  "license": "MIT",
+  "homepage": "",
+  "keywords": [
+    "step"
+  ],
+  "permissions": [
+    "files:write",
+    "clipboard:read",
+    "ui",
+    "winshun:open",
+    "files:read",
+    "notifications"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "python"
+  },
+  "minWinShun": "0.76.0",
+  "releaseDate": "2026-12-11T12:04:41Z",
+  "dateAdded": "2026-12-10T13:28:52Z"
+}
