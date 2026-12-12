@@ -6,10 +6,10 @@
     "files",
     "developer"
   ],
-  "version": "1.0.3",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.0.3/winshun.models-1.0.3.wsplugin",
-  "sha256": "e868faccc05334e365173571198407df2a20c6e50189d150bacfade391a1451d",
-  "size": 1273193,
+  "version": "1.0.4",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.0.4/winshun.models-1.0.4.wsplugin",
+  "sha256": "f59f366c8246da832dd0adf2da96966d87da2932c144a91a2c3f817cd8d3f5c5",
+  "size": 1273192,
   "name": {
     "en": "Model preview",
     "zh": "模型预览"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunModels.exe"
   },
-  "minWinShun": "0.88.0",
-  "releaseDate": "2026-12-12T04:20:13Z",
+  "minWinShun": "0.89.0",
+  "releaseDate": "2026-12-12T14:34:13Z",
   "dateAdded": "2026-12-11T08:07:37Z",
   "notes": {
-    "zh": "模型预览新增俄语界面，使用 Win顺 的语言设置。沿用现有权限。",
-    "en": "Model preview now supports Russian and uses the language set in WinShun. No new permissions."
+    "zh": "用 Win顺 0.89.0 的共用代码重新编译，需要先把 Win顺 更新到 0.89.0。无需新增权限。",
+    "en": "Rebuilt with WinShun 0.89.0’s shared code; update WinShun to 0.89.0 first. No new permissions."
   }
 }

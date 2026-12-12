@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.0.12",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localsend-v1.0.12/winshun.localsend-1.0.12.wsplugin",
-  "sha256": "b4b4bc48a634e6dc7b9ef79d52359aacb4cd1a361bdc25d4d2047c014b5b7bb8",
-  "size": 473810,
+  "version": "1.0.13",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localsend-v1.0.13/winshun.localsend-1.0.13.wsplugin",
+  "sha256": "8be54df0c952f9268aac3b4cb3bba4eae5642c41292965f565669af7af93eac9",
+  "size": 480116,
   "name": {
     "zh": "局域网传输",
     "en": "LAN transfer"
@@ -36,10 +36,10 @@
     "program": "WinShunLocalSend.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-12T04:20:09Z",
+  "releaseDate": "2026-12-12T14:33:54Z",
   "dateAdded": "2026-11-01T08:10:31Z",
   "notes": {
-    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
-    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
+    "zh": "电脑的网络被 Windows 设成“公用网络”而收不到文件时，弹一次通知说明原因和办法。无需新增权限。",
+    "en": "When Windows marks the network as public and nothing can be received, one notification explains why and what to do. No new permissions."
   }
 }

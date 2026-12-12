@@ -5,9 +5,9 @@
   "categories": [
     "developer"
   ],
-  "version": "1.0.25",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.25/winshun.devtools-1.0.25.wsplugin",
-  "sha256": "f6ed5a00484befdc747bc4b39be41831af7c5e5f9916a315c22825d8af1d676d",
+  "version": "1.0.26",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.26/winshun.devtools-1.0.26.wsplugin",
+  "sha256": "ea5aea7e3fbfe5a28351f5eb452053d2834a51e625601ce1d95b26c159b5e327",
   "size": 1112704,
   "name": {
     "en": "Developer tools",
@@ -33,11 +33,11 @@
     "mode": "resident",
     "program": "WinShunDevTools.exe"
   },
-  "minWinShun": "0.88.0",
-  "releaseDate": "2026-12-12T04:19:53Z",
+  "minWinShun": "0.89.0",
+  "releaseDate": "2026-12-12T14:34:07Z",
   "dateAdded": "2026-11-18T10:12:26Z",
   "notes": {
-    "zh": "开发工具新增俄语界面，使用 Win顺 的语言设置。沿用现有权限。",
-    "en": "Developer tools now supports Russian and uses the language set in WinShun. No new permissions."
+    "zh": "用 Win顺 0.89.0 的共用代码重新编译，需要先把 Win顺 更新到 0.89.0。无需新增权限。",
+    "en": "Rebuilt with WinShun 0.89.0’s shared code; update WinShun to 0.89.0 first. No new permissions."
   }
 }

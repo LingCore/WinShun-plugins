@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.9.2",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.9.2/winshun.gestures-2.9.2.wsplugin",
-  "sha256": "b3f0c6d8d1e3eb7381b9cd44747ce2ec414f96646bb296105a18e9e34d62e2e7",
-  "size": 1676767,
+  "version": "2.9.3",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.9.3/winshun.gestures-2.9.3.wsplugin",
+  "sha256": "43d4aa73915a473121740a54cf7527ab11da7897c89c691cf349cee23db83fcb",
+  "size": 1677113,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-12T04:20:06Z",
+  "releaseDate": "2026-12-12T14:33:47Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "鼠标手势编辑器新增俄语界面，使用 Win顺 的语言设置。沿用现有权限。",
-    "en": "Mouse gestures editor now supports Russian and uses the language set in WinShun. No new permissions."
+    "zh": "设置窗口里“排除的程序里，角落和屏幕边照常用”和角落停留时间，重开后不再弹回原值。无需新增权限。",
+    "en": "The settings for corners in excluded programs and the corner delay are now saved. No new permissions."
   }
 }

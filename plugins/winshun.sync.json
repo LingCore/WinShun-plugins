@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.0.3",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.sync-v1.0.3/winshun.sync-1.0.3.wsplugin",
-  "sha256": "693baf603aff24043f24ee53100fe5b0325b5665a23f66a1e876ea6781cdfaad",
-  "size": 415941,
+  "version": "1.0.4",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.sync-v1.0.4/winshun.sync-1.0.4.wsplugin",
+  "sha256": "a3c15dbbb44b1d1d0a3a04f33992b7f7e5455f584d4c52639f3043fc20a924d3",
+  "size": 416061,
   "name": {
     "zh": "剪贴板同步",
     "en": "Clipboard sync"
@@ -37,10 +37,10 @@
     "program": "WinShunSync.exe"
   },
   "minWinShun": "0.42.0",
-  "releaseDate": "2026-12-12T04:20:20Z",
+  "releaseDate": "2026-12-12T14:34:20Z",
   "dateAdded": "2026-11-20T07:25:21Z",
   "notes": {
-    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
-    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
+    "zh": "随 Win顺 0.89.0 的共用代码重新编译，功能不变。无需新增权限。",
+    "en": "Rebuilt with WinShun 0.89.0’s shared code; nothing changes in use. No new permissions."
   }
 }

@@ -5,17 +5,17 @@
   "categories": [
     "ai"
   ],
-  "version": "2.8.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.8.1/winshun.translate-2.8.1.wsplugin",
-  "sha256": "c712c729f5c90c7866f5255282a5da6cd3eded4e2a9a1626b56135df1dee5c23",
-  "size": 269520,
+  "version": "2.10.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.10.0/winshun.translate-2.10.0.wsplugin",
+  "sha256": "b3bb76d8c74e23a9276820490a6b62470480fc50d7cc7a113d7548e6dd605c51",
+  "size": 393130,
   "name": {
     "zh": "翻译",
     "en": "Translate"
   },
   "description": {
-    "zh": "tr 翻译、dict AI 词典：默认用智谱 GLM 的免费模型（注册拿个密钥就能用），也可用硅基流动的免费翻译模型、本机的本地模型离线翻译，或自己密钥的 DeepL、微软翻译及 OpenAI 兼容模型服务。装了“本地模型”并下好模型的，不填密钥也能直接离线翻译",
-    "en": "tr translation and dict AI dictionary: Zhipu GLM's free model by default (sign up for a free key), or SiliconFlow's free translation model, a local model on this computer, or your own DeepL, Microsoft Translator or OpenAI-compatible service key. With the Local models plugin and a model downloaded, it translates offline before any key is in"
+    "zh": "tr 翻译、dict 离线英语和日语词典及在线英语查词、aidict AI 释义。支持智谱 GLM、硅基流动、本地模型，以及 DeepL、微软翻译和 OpenAI 兼容服务",
+    "en": "tr translates text, dict looks up offline English and Japanese dictionaries and can query an online English dictionary, and aidict explains words with AI"
   },
   "author": "LingCore",
   "license": "MIT",
@@ -24,7 +24,12 @@
     "tr",
     "fy",
     "dict",
-    "词典"
+    "词典",
+    "aidict",
+    "dictai",
+    "AI释义",
+    "dictol",
+    "在线词典"
   ],
   "permissions": [
     "network"
@@ -34,10 +39,10 @@
     "program": "WinShunTranslate.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-12T04:20:26Z",
+  "releaseDate": "2026-12-12T14:33:41Z",
   "dateAdded": "2026-10-23T09:12:43Z",
   "notes": {
-    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
-    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
+    "zh": "新增离线英语和日语词典（dict 加单词，首次使用时下载词库），可以临时指定目标语言；智谱、OpenAI 兼容、DeepSeek、豆包、混元可以写“翻译风格”。词典的分组排版需要 Win顺 0.89.0。感谢 @ra9fael。无需新增权限。",
+    "en": "Adds offline English and Japanese dictionaries (dict plus a word; the data is downloaded on first use) and a target language per query. Chat-model services take a translation style. The grouped dictionary layout needs WinShun 0.89.0. Thanks to @ra9fael. No new permissions."
   }
 }

@@ -5,10 +5,10 @@
   "categories": [
     "ai"
   ],
-  "version": "1.2.3",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localmodel-v1.2.3/winshun.localmodel-1.2.3.wsplugin",
-  "sha256": "cb16fb8a0543a0168b8918047f6f3d499939b013bab18585dde82227615df10a",
-  "size": 33538862,
+  "version": "1.2.4",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localmodel-v1.2.4/winshun.localmodel-1.2.4.wsplugin",
+  "sha256": "4603587e0303f7eafe094d69a9b3384e5cb4e3a18e08435ec5eb5579d98d59b5",
+  "size": 33539246,
   "name": {
     "zh": "本地模型",
     "en": "Local models"
@@ -35,10 +35,10 @@
     "program": "WinShunLocalModel.exe"
   },
   "minWinShun": "0.49.0",
-  "releaseDate": "2026-12-12T04:20:12Z",
+  "releaseDate": "2026-12-12T14:34:31Z",
   "dateAdded": "2026-11-26T06:50:21Z",
   "notes": {
-    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
-    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
+    "zh": "说明更新：离线词典 dict 用本地词库、不调用模型，AI 释义是 aidict。功能不变，无需新增权限。",
+    "en": "Readme update: the offline dictionary (dict) uses local data and no model; AI explanations are aidict. No change in use, no new permissions."
   }
 }
