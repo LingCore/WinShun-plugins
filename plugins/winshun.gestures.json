@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.9.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.9.0/winshun.gestures-2.9.0.wsplugin",
-  "sha256": "518cfb641176054ed2fb56d252ad7634bca8498c39721152f504c491f9722ec2",
-  "size": 1658588,
+  "version": "2.9.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.9.1/winshun.gestures-2.9.1.wsplugin",
+  "sha256": "16a20bfea9477150208f523ba99072a49302302a58ecf9232786e90a33ff4f1f",
+  "size": 1668107,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-11T11:23:21Z",
+  "releaseDate": "2026-12-12T02:49:01Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "新增划词工具条：选中文字，旁边弹出复制、搜索、翻译、二维码按钮（默认关，在设置的“选中文字时”一页打开）。修复任务管理器这类管理员窗口在最前面时右键偶尔没反应。沿用现有权限。源码：LingCore/WinShun d9986d50。",
-    "en": "New selection toolbar: select words and Copy, Search, Translate and QR code appear beside them (off by default, on the Words selected page). Fixes right clicks lost while a window run as administrator, such as Task Manager, is in front. Same permissions. Source: LingCore/WinShun d9986d50."
+    "zh": "可以调整触发角停留时间，在排除的程序中保留角落和屏幕边操作，也能用手势直接排除当前程序。沿用现有权限。",
+    "en": "Adjust the hot corner delay, keep screen edges active in excluded programs and exclude the current program with a gesture. No new permissions."
   }
 }

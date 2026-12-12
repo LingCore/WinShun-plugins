@@ -6,10 +6,10 @@
     "files",
     "developer"
   ],
-  "version": "1.0.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.0.1/winshun.models-1.0.1.wsplugin",
-  "sha256": "062e904b01c2bca94c61f542a6f7d705650f587389c882f95661f8b64d2557ac",
-  "size": 1270620,
+  "version": "1.0.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.0.2/winshun.models-1.0.2.wsplugin",
+  "sha256": "c350560ae58d0622348eb8adc4a26664032cb7aa495bfc2f2783b3d813b600bf",
+  "size": 1270614,
   "name": {
     "en": "Model preview",
     "zh": "模型预览"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunModels.exe"
   },
-  "minWinShun": "0.86.0",
-  "releaseDate": "2026-12-11T11:23:37Z",
+  "minWinShun": "0.87.0",
+  "releaseDate": "2026-12-12T02:49:09Z",
   "dateAdded": "2026-12-11T08:07:37Z",
   "notes": {
-    "zh": "用 Win顺 0.86.0 的共用代码重新编译，需要先把 Win顺 更新到 0.86.0。沿用现有权限。源码：LingCore/WinShun d9986d50。",
-    "en": "Rebuilt with WinShun 0.86.0's shared code; needs WinShun 0.86.0. Same permissions. Source: LingCore/WinShun d9986d50."
+    "zh": "使用 Win顺 0.87.0 的共享代码重新编译，需要先把 Win顺 更新到 0.87.0。沿用现有权限。",
+    "en": "Rebuilt with the shared components of WinShun 0.87.0. Update WinShun to 0.87.0 before installing. No new permissions."
   }
 }

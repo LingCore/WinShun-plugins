@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.76",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.76/winshun.capture-1.1.76.wsplugin",
-  "sha256": "23970cd4532e2b44bf2cc0f9fa71c90e81b3d247e6ee1c0490d351db8a461a6a",
-  "size": 11910653,
+  "version": "1.1.77",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.77/winshun.capture-1.1.77.wsplugin",
+  "sha256": "bb255fb9a64187ede82a7827637e63f55b3044f8b9ed5fdf22c49d48424f1ce8",
+  "size": 11917907,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-11T11:23:15Z",
+  "releaseDate": "2026-12-12T02:49:01Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "修复显示器拔插过、休眠唤醒或远程连接之后，截图时整个屏幕变黑。装了酷呆桌面这类软件时，桌面不再被当成全屏程序。沿用现有权限。源码：LingCore/WinShun d9986d50。",
-    "en": "Fixes the screen going black on a screenshot after a monitor was unplugged, asleep or reached over a remote session. A desktop organiser's desktop no longer counts as a full-screen program. Same permissions. Source: LingCore/WinShun d9986d50."
+    "zh": "截图工具条新增圆角。修复点识别表格没有反应、打码出现长色条和滚轮调节线宽时工具条跳动。沿用现有权限。",
+    "en": "Round the corners of screenshots. Table recognition responds again, mosaic and blur avoid color streaks, and the toolbar stays steady when scrolling to change stroke width. No new permissions."
   }
 }
