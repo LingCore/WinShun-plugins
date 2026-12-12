@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.9.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.9.1/winshun.gestures-2.9.1.wsplugin",
-  "sha256": "16a20bfea9477150208f523ba99072a49302302a58ecf9232786e90a33ff4f1f",
-  "size": 1668107,
+  "version": "2.9.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.9.2/winshun.gestures-2.9.2.wsplugin",
+  "sha256": "b3f0c6d8d1e3eb7381b9cd44747ce2ec414f96646bb296105a18e9e34d62e2e7",
+  "size": 1676767,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-12T02:49:01Z",
+  "releaseDate": "2026-12-12T04:20:06Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "可以调整触发角停留时间，在排除的程序中保留角落和屏幕边操作，也能用手势直接排除当前程序。沿用现有权限。",
-    "en": "Adjust the hot corner delay, keep screen edges active in excluded programs and exclude the current program with a gesture. No new permissions."
+    "zh": "鼠标手势编辑器新增俄语界面，使用 Win顺 的语言设置。沿用现有权限。",
+    "en": "Mouse gestures editor now supports Russian and uses the language set in WinShun. No new permissions."
   }
 }

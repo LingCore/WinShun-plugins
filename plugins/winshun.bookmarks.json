@@ -5,10 +5,10 @@
   "categories": [
     "search"
   ],
-  "version": "2.2.3",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.bookmarks-v2.2.3/winshun.bookmarks-2.2.3.wsplugin",
-  "sha256": "7999fbd95253524f468754d851b606ac821cba4335480cc42c39d58c10b8cd4f",
-  "size": 259496,
+  "version": "2.2.4",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.bookmarks-v2.2.4/winshun.bookmarks-2.2.4.wsplugin",
+  "sha256": "5496fce0d50c72cabe75e26a4cb64b8276cb6a24f7b66f8b6ce08485cdbd74b2",
+  "size": 259505,
   "name": {
     "zh": "浏览器书签",
     "en": "Browser bookmarks"
@@ -33,10 +33,10 @@
     "program": "WinShunBookmarks.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-08T12:24:22Z",
+  "releaseDate": "2026-12-12T04:19:43Z",
   "dateAdded": "2026-10-23T09:12:34Z",
   "notes": {
-    "zh": "拼音匹配跟随 Win顺 0.76.0（#615）：用 ' 分开的拼音一个音节对一个字，例如 xi'an 找“西安”，不找“先”。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.17.0",
-    "en": "Pinyin matching as in WinShun 0.76.0 (#615): pinyin parted with ' takes one syllable for each character, so xi'an finds 西安 and not 先. Existing permissions apply."
+    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
+    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
   }
 }

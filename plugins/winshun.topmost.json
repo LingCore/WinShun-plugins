@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "1.2.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.topmost-v1.2.1/winshun.topmost-1.2.1.wsplugin",
-  "sha256": "f3352c61a01db51ecc2281c0ac87e7a5097939e038340305600e1edbf6aad50f",
-  "size": 250715,
+  "version": "1.2.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.topmost-v1.2.2/winshun.topmost-1.2.2.wsplugin",
+  "sha256": "7f39d764a9541c188655fcb7db8cb9961482e31326f5fe9a5bbac6b8769a7520",
+  "size": 250723,
   "name": {
     "zh": "窗口置顶",
     "en": "Always on top"
@@ -33,10 +33,10 @@
     "program": "WinShunTopmost.exe"
   },
   "minWinShun": "0.45.0",
-  "releaseDate": "2026-12-01T11:31:23Z",
+  "releaseDate": "2026-12-12T04:20:24Z",
   "dateAdded": "2026-11-25T06:06:10Z",
   "notes": {
-    "zh": "将置顶描边画在窗口边缘外侧（不挡住窗口内容），窗口叠放顺序变化时即时重排描边，并改进微信、QQ、Electron 等隐藏宿主窗口与模态框识别、解析 UWP 应用真实名称与图标。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.45.0",
-    "en": "Keeps the always-on-top border outside the window edge without obscuring content, restacks borders immediately on Z-order changes, improves foreground detection for hidden-owner apps (WeChat, QQ, Electron) and modal dialogs, and resolves real UWP app names and icons. Existing permissions apply."
+    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
+    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
   }
 }

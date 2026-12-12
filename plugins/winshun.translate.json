@@ -5,10 +5,10 @@
   "categories": [
     "ai"
   ],
-  "version": "2.8.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.8.0/winshun.translate-2.8.0.wsplugin",
-  "sha256": "5df38b83f98b35311e33f44d743dd96dfd65b7db6d63520a1c166a37191f95cf",
-  "size": 269556,
+  "version": "2.8.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.8.1/winshun.translate-2.8.1.wsplugin",
+  "sha256": "c712c729f5c90c7866f5255282a5da6cd3eded4e2a9a1626b56135df1dee5c23",
+  "size": 269520,
   "name": {
     "zh": "翻译",
     "en": "Translate"
@@ -34,10 +34,10 @@
     "program": "WinShunTranslate.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-09T01:45:40Z",
+  "releaseDate": "2026-12-12T04:20:26Z",
   "dateAdded": "2026-10-23T09:12:43Z",
   "notes": {
-    "zh": "输入 tr 或 fy 后什么都不打，第二行是“截图翻译”，回车开始框选屏幕上的一块直接出译文（由“截图与录屏”插件完成，没装时打开它的安装卡片；需要 Win顺 0.77.0）。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.17.0",
-    "en": "With nothing typed after tr or fy, the second row is Screen translation: Enter starts picking an area of the screen, translated in place (done by Screenshot and recording; without it, its card to install it; needs WinShun 0.77.0). Existing permissions apply."
+    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
+    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
   }
 }

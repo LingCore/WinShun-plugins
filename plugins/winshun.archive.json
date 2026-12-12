@@ -6,10 +6,10 @@
     "search",
     "files"
   ],
-  "version": "1.0.3",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.archive-v1.0.3/winshun.archive-1.0.3.wsplugin",
-  "sha256": "ba7141ef5c2f9b7af4b8cf592f891d07fb7a9e442a72c236255795b0d08d4f14",
-  "size": 573634,
+  "version": "1.0.4",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.archive-v1.0.4/winshun.archive-1.0.4.wsplugin",
+  "sha256": "fc4b2a6bd7b708ad1175521b39f1a780b8394bc1b4928702e39422324c4e0136",
+  "size": 573657,
   "name": {
     "en": "Archive search",
     "zh": "压缩包搜索"
@@ -33,11 +33,11 @@
     "mode": "resident",
     "program": "WinShunArchive.exe"
   },
-  "minWinShun": "0.69.0",
-  "releaseDate": "2026-12-05T10:33:04Z",
+  "minWinShun": "0.88.0",
+  "releaseDate": "2026-12-12T04:19:44Z",
   "dateAdded": "2026-11-25T09:00:45Z",
   "notes": {
-    "zh": "闲着时把内存还回去（#577）：电脑内存用到七成以上时，插件会一直留着十几到二十几 MB 不放，看起来像更新后内存不释放。现在闲下来半分钟内归还，下一次搜索照样快。需要先把 Win顺 更新到 0.69.0。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.69.0",
-    "en": "Idle memory goes back (#577): with 70% or more of the PC's memory in use the plugin kept 15 to 27 MB for good. It now gives it back within half a minute of rest, and the next search is as quick. It needs WinShun 0.69.0 first. Existing permissions apply."
+    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
+    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
   }
 }

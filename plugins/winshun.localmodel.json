@@ -5,10 +5,10 @@
   "categories": [
     "ai"
   ],
-  "version": "1.2.2",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localmodel-v1.2.2/winshun.localmodel-1.2.2.wsplugin",
-  "sha256": "f7191f53724b35167f74738c433817fcfbc8ac86d0cc69cc27d4cb0274d5998e",
-  "size": 33538876,
+  "version": "1.2.3",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localmodel-v1.2.3/winshun.localmodel-1.2.3.wsplugin",
+  "sha256": "cb16fb8a0543a0168b8918047f6f3d499939b013bab18585dde82227615df10a",
+  "size": 33538862,
   "name": {
     "zh": "本地模型",
     "en": "Local models"
@@ -35,10 +35,10 @@
     "program": "WinShunLocalModel.exe"
   },
   "minWinShun": "0.49.0",
-  "releaseDate": "2026-12-09T01:45:53Z",
+  "releaseDate": "2026-12-12T04:20:12Z",
   "dateAdded": "2026-11-26T06:50:21Z",
   "notes": {
-    "zh": "用 Win顺 0.77.0 的共用下载代码重新编译，功能不变。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.49.0",
-    "en": "Rebuilt with WinShun 0.77.0's shared download code; no change in what it does. Existing permissions apply."
+    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
+    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
   }
 }

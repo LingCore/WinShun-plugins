@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "1.3.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.explorer-tabs-v1.3.0/winshun.explorer-tabs-1.3.0.wsplugin",
-  "sha256": "03149fd048b6266d02efda3947a014fe91d4a60b54fe9d528c94ac3225534edd",
-  "size": 311593,
+  "version": "1.3.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.explorer-tabs-v1.3.1/winshun.explorer-tabs-1.3.1.wsplugin",
+  "sha256": "b945e5c5e3967d361a24a45722d2313eec41eea25e27815e0ec24532bd66c66d",
+  "size": 311586,
   "name": {
     "en": "Explorer tabs",
     "zh": "资源管理器标签页"
@@ -32,11 +32,11 @@
     "mode": "resident",
     "program": "WinShunExplorerTabs.exe"
   },
-  "minWinShun": "0.68.0",
-  "releaseDate": "2026-12-05T05:13:56Z",
+  "minWinShun": "0.88.0",
+  "releaseDate": "2026-12-12T04:20:00Z",
   "dateAdded": "2026-11-04T03:02:24Z",
   "notes": {
-    "zh": "只关掉一个标签页也记着（#572）：在资源管理器窗口里按 Ctrl+Shift+T，刚关掉的标签页回到原来的窗口；再按一次是更早关掉的那个，关掉的整个窗口也算，最多 10 个。这个快捷键只在资源管理器窗口在前面时归插件，可在插件设置里关掉。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.19.0",
-    "en": "A single closed tab is remembered too (#572): Ctrl+Shift+T in a File Explorer window brings the tab just closed back to its window; again, the one closed before, whole windows included, up to 10. The key is the plugin's only while File Explorer is in front, and can be turned off in its settings. Existing permissions apply."
+    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
+    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
   }
 }

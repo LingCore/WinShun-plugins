@@ -5,10 +5,10 @@
   "categories": [
     "productivity"
   ],
-  "version": "1.1.6",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.break-v1.1.6/winshun.break-1.1.6.wsplugin",
-  "sha256": "c5dbc1c81206d8b30aba74784ff5013331ac41d6d7d88992e68443b96747f954",
-  "size": 251594,
+  "version": "1.1.7",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.break-v1.1.7/winshun.break-1.1.7.wsplugin",
+  "sha256": "ae9ad27bbabaf11c2a24667f5d983de1f4ab3504d43ba07d00f86e1b8123798e",
+  "size": 251612,
   "name": {
     "zh": "休息提醒",
     "en": "Break reminder"
@@ -32,10 +32,10 @@
     "program": "WinShunBreak.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-01T11:31:31Z",
+  "releaseDate": "2026-12-12T04:19:44Z",
   "dateAdded": "2026-11-01T08:10:28Z",
   "notes": {
-    "zh": "修复多显示器（包括左右横排及不同缩放比例）下提前提示条与休息画面跨屏被切开的问题，让提示条和休息卡片完整停留在单块屏幕内（#63）。沿用现有权限。\n\n最低宿主版本 · Minimum WinShun: 0.17.0",
-    "en": "Fixes notice bars and break screens splitting across monitors on multi-monitor and mixed-DPI setups so both stay cleanly inside a single monitor (#63). Existing permissions apply."
+    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
+    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
   }
 }

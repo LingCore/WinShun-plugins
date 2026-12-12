@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.3.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.cloudbackup-v1.3.0/winshun.cloudbackup-1.3.0.wsplugin",
-  "sha256": "5558ecc35ed78dff792d6323da8bc7c07827a3d2ad2bf29f5a0baa1b6ffe39d5",
-  "size": 286238,
+  "version": "1.3.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.cloudbackup-v1.3.1/winshun.cloudbackup-1.3.1.wsplugin",
+  "sha256": "49bb527ebf0e0080e69ce219b699239f530216f58f799e282bc4dcc819667da4",
+  "size": 286227,
   "name": {
     "zh": "云备份",
     "en": "Cloud Backup"
@@ -35,10 +35,10 @@
     "program": "WinShunCloudBackup.exe"
   },
   "minWinShun": "0.54.0",
-  "releaseDate": "2026-12-10T14:18:44Z",
+  "releaseDate": "2026-12-12T04:19:51Z",
   "dateAdded": "2026-11-13T01:34:30Z",
   "notes": {
-    "zh": "配合 Win顺 0.82.0 的“多台电脑同步”：几台电脑装上本插件、填同一个 WebDAV 或 GitHub 仓库，再打开 设置 › 常规 › 备份 › 多台电脑同步，收藏和设置就保持一致。几台电脑备份到同一个云端时，每台各自保留最近 10 份，不再互相顶掉。沿用现有权限。源码：LingCore/WinShun ff1af3f9。",
-    "en": "Carries WinShun 0.82.0's settings sync: install it on each computer with the same WebDAV server or GitHub repository, then turn on Settings › General › Backup › Sync between computers, and favorites and settings stay the same. Computers sharing one cloud each keep their own last ten backups. Existing permissions apply. Source: LingCore/WinShun ff1af3f9."
+    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
+    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
   }
 }

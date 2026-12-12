@@ -6,10 +6,10 @@
     "search",
     "images"
   ],
-  "version": "1.0.49",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.49/winshun.ocr-search-1.0.49.wsplugin",
-  "sha256": "c5522ca1a2a903a90b0dbb7b96881c56848fc9e6e658230f172a35a0c74184df",
-  "size": 1436759,
+  "version": "1.0.50",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.50/winshun.ocr-search-1.0.50.wsplugin",
+  "sha256": "0e75f198d4a6e9d861544061166f6a7f8421d52aedf40601e86c2da0db0a2aca",
+  "size": 1444785,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.87.0",
-  "releaseDate": "2026-12-12T02:49:01Z",
+  "minWinShun": "0.88.0",
+  "releaseDate": "2026-12-12T04:20:17Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "使用 Win顺 0.87.0 的共享代码重新编译，需要先把 Win顺 更新到 0.87.0。沿用现有权限。",
-    "en": "Rebuilt with the shared components of WinShun 0.87.0. Update WinShun to 0.87.0 before installing. No new permissions."
+    "zh": "图片文字搜索新增俄语界面，使用 Win顺 的语言设置。沿用现有权限。",
+    "en": "Image text search now supports Russian and uses the language set in WinShun. No new permissions."
   }
 }
