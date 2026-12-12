@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.78",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.78/winshun.capture-1.1.78.wsplugin",
-  "sha256": "af204d2083782cf0eaeac8f3db5082b4274ded19219cfe96e34f4055c5a57ffc",
-  "size": 11974686,
+  "version": "1.1.79",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.79/winshun.capture-1.1.79.wsplugin",
+  "sha256": "62b64b12fa9b5c2d57105c39868ab9cada9701e0f5e6f326c01b4a1db452a325",
+  "size": 11981623,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-12T04:20:02Z",
+  "releaseDate": "2026-12-12T05:28:13Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图与录屏新增俄语界面，使用 Win顺 的语言设置。沿用现有权限。",
-    "en": "Screenshot and recording now supports Russian and uses the language set in WinShun. No new permissions."
+    "zh": "马赛克和模糊不再把旁边的按钮、文字拉成横竖色条。拖动滑块可调格子大小或模糊强度（3–64），两种数值分别记住。智能打码按笔迹实际覆盖的范围判断，敏感信息只盖住一部分时仍会提示。无需新增权限。",
+    "en": "Mosaic and Blur no longer stretch nearby buttons or text into streaks. Use the slider to adjust cell size or blur strength (3–64). Each setting is remembered separately. Smart redaction now checks actual brush strokes and still flags partially covered matches. No new permissions."
   }
 }
