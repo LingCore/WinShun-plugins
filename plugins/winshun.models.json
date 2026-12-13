@@ -6,17 +6,17 @@
     "files",
     "developer"
   ],
-  "version": "1.0.4",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.0.4/winshun.models-1.0.4.wsplugin",
-  "sha256": "f59f366c8246da832dd0adf2da96966d87da2932c144a91a2c3f817cd8d3f5c5",
-  "size": 1273192,
+  "version": "1.1.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.1.0/winshun.models-1.1.0.wsplugin",
+  "sha256": "9ecf0ad1c93a8e8279617c313700bb1854181fb690a7b2b804b30fb9fb152af1",
+  "size": 1298415,
   "name": {
     "en": "Model preview",
     "zh": "模型预览"
   },
   "description": {
-    "en": "Look at an FBX model: drag to turn it, right-drag to move it, the wheel to zoom; each model in its own tab. Right-click a .fbx for Preview model, or turn on the switch in the window to have a double-click open it.",
-    "zh": "打开 FBX 模型看看：左键旋转、右键平移、滚轮缩放，多个模型各开一个标签页。右键 .fbx 选「预览模型」；想双击 .fbx 直接打开，在窗口右上角打开开关就行。"
+    "en": "Look at an FBX or OBJ model: drag to turn it, right-drag to move it, the wheel to zoom; each model in its own tab. Right-click a model file for Preview model, or turn on the switch in the window to have a double-click open it.",
+    "zh": "打开 FBX、OBJ 模型看看：左键旋转、右键平移、滚轮缩放，多个模型各开一个标签页。右键模型文件选「预览模型」；想双击直接打开，在窗口右上角打开开关就行。"
   },
   "author": "LingCore",
   "license": "MIT",
@@ -24,6 +24,7 @@
   "keywords": [
     "模型",
     "fbx",
+    "obj",
     "model"
   ],
   "permissions": [
@@ -34,11 +35,11 @@
     "mode": "resident",
     "program": "WinShunModels.exe"
   },
-  "minWinShun": "0.89.0",
-  "releaseDate": "2026-12-12T14:34:13Z",
+  "minWinShun": "0.90.0",
+  "releaseDate": "2026-12-13T02:41:07Z",
   "dateAdded": "2026-12-11T08:07:37Z",
   "notes": {
-    "zh": "用 Win顺 0.89.0 的共用代码重新编译，需要先把 Win顺 更新到 0.89.0。无需新增权限。",
-    "en": "Rebuilt with WinShun 0.89.0’s shared code; update WinShun to 0.89.0 first. No new permissions."
+    "zh": "能打开 OBJ 模型，支持 .mtl 材质和贴图（感谢 @csdjk）。想双击直接打开，仍在窗口右上角打开开关，现在 .fbx 和 .obj 一起。需要先把 Win顺 更新到 0.90.0。无需新增权限。",
+    "en": "Opens OBJ models too, with .mtl materials and textures (thanks @csdjk). Double-click to open is still a switch at the top right of the window, now for .fbx and .obj. Update WinShun to 0.90.0 first. No new permissions."
   }
 }

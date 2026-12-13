@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.80",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.80/winshun.capture-1.1.80.wsplugin",
-  "sha256": "64fefe950de2183bc5d89b56effe9a14812e2659c199649c9ab73f0f87d6ce84",
-  "size": 11984798,
+  "version": "1.1.81",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.81/winshun.capture-1.1.81.wsplugin",
+  "sha256": "d2cb2dd482d95a3cf11b8a3ab975f09244c965e14b4f3f808b2d47e462657b32",
+  "size": 11984628,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-12T14:33:34Z",
+  "releaseDate": "2026-12-13T02:41:00Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "“游戏和全屏程序里按截图快捷键”选“再按一次”时，第一下按键现在照常交给游戏；选“不响应”时，贴图和演示的单键快捷键（F3 这类）也让给游戏。无需新增权限。",
-    "en": "With Press again, a game now receives the first press of a capture shortcut. With Ignore, single-key Pin and Presenter shortcuts go to the game too. No new permissions."
+    "zh": "贴图的“编辑”键设成空格时，在编辑工具条里轻按一下空格就完成收起。录快捷键的框放得下提示文字。无需新增权限。",
+    "en": "With a pin's Edit key set to Space, a tap of Space now finishes editing and closes the toolbar. The shortcut recorder fits its prompt. No new permissions."
   }
 }
