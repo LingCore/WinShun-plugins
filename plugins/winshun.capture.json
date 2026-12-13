@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.81",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.81/winshun.capture-1.1.81.wsplugin",
-  "sha256": "d2cb2dd482d95a3cf11b8a3ab975f09244c965e14b4f3f808b2d47e462657b32",
-  "size": 11984628,
+  "version": "1.1.82",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.82/winshun.capture-1.1.82.wsplugin",
+  "sha256": "918e4ce520ed7bcfa65e1e15fdf6ce349b9c53dd4c339a719c2395d52b49e14d",
+  "size": 11990004,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-13T02:41:00Z",
+  "releaseDate": "2026-12-13T05:32:39Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "贴图的“编辑”键设成空格时，在编辑工具条里轻按一下空格就完成收起。录快捷键的框放得下提示文字。无需新增权限。",
-    "en": "With a pin's Edit key set to Space, a tap of Space now finishes editing and closes the toolbar. The shortcut recorder fits its prompt. No new permissions."
+    "zh": "标注加橡皮擦（X）：点一下或划过画好的标注就删掉，也可以清除全部。无需新增权限。",
+    "en": "An eraser for markup (X): click or sweep over annotations to remove them, or clear them all. No new permissions."
   }
 }
