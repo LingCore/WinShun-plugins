@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.82",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.82/winshun.capture-1.1.82.wsplugin",
-  "sha256": "918e4ce520ed7bcfa65e1e15fdf6ce349b9c53dd4c339a719c2395d52b49e14d",
-  "size": 11990004,
+  "version": "1.1.83",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.83/winshun.capture-1.1.83.wsplugin",
+  "sha256": "fb7486a08318114647c326fcf5803c3db7d3f48430b36255d673d08a91e82eab",
+  "size": 11990687,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-13T05:32:39Z",
+  "releaseDate": "2026-12-13T11:15:51Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "标注加橡皮擦（X）：点一下或划过画好的标注就删掉，也可以清除全部。无需新增权限。",
-    "en": "An eraser for markup (X): click or sweep over annotations to remove them, or clear them all. No new permissions."
+    "zh": "工具条的提示框回到窗口里画时收起单独的小窗口，不会再留下一个黑色方块（#688）。权限不变。",
+    "en": "Tooltips of the toolbar no longer leave an empty black box behind. Same permissions."
   }
 }
