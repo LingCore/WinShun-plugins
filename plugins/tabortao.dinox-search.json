@@ -7,23 +7,23 @@
     "search",
     "productivity"
   ],
-  "version": "0.1.0",
-  "url": "https://github.com/tabortao/winshun-dinox-search/releases/download/v0.1.0/tabortao.dinox-search-0.1.0.wsplugin",
-  "sha256": "8a17f9e9b70434399bb75b51a8cae32f7e70f7ca960d590b107324387ad15187",
-  "size": 218866,
+  "version": "0.2.0",
+  "url": "https://github.com/tabortao/winshun-dinox-search/releases/download/v0.2.0/tabortao.dinox-search-0.2.0.wsplugin",
+  "sha256": "839c1484c75bf8cbda7e5004cb5d2288f9ab6bf0eda4f33cde7888bc4b4b5406",
+  "size": 246031,
   "name": {
     "zh": "Dinox 笔记搜索",
     "en": "Dinox search"
   },
   "description": {
-    "zh": "输入 dinox + 关键词搜 Dinox 笔记，Enter 在 Dinox 里打开那一条",
-    "en": "Search Dinox notes with dinox + words; Enter opens the note in Dinox"
+    "zh": "输入 dino + 关键词搜 Dinox 笔记（走本机 dino 命令行），Enter 在 Dinox 里打开那一条",
+    "en": "Search Dinox notes with dino + words through the local dino CLI; Enter opens the note in Dinox"
   },
   "author": "tabortao",
   "license": "MIT",
   "homepage": "https://github.com/tabortao/winshun-dinox-search",
   "keywords": [
-    "dinox"
+    "dino"
   ],
   "permissions": [
     "processes",
@@ -35,10 +35,10 @@
     "program": "dinox-search.exe"
   },
   "minWinShun": "0.25.0",
-  "releaseDate": "2026-12-13T04:27:42Z",
+  "releaseDate": "2026-12-13T07:16:39Z",
   "dateAdded": "2026-12-13T04:31:19Z",
   "notes": {
-    "zh": "# 0.1.0 — 第一个版本\n\n在 Win顺 里打 `dinox 项目管理`，直接搜出 Dinox 笔记，Enter 打开。\n\n## 能做什么\n\n- 触发词 `dinox`：`dinox 项目管理`、`dinox项目管理`、`dinox:项目管理` 都行；`dinoxxx`、`dinoxapi` 不会误触发。\n- 结果第一行是笔记标题，第二行是文件夹 · 标签 · 本机时间；预览/details 给正文。\n- **Enter** 打开：装了 Dinox 桌面版走 `dinoxapp://note/details/<ID>`；没装就导出 Markdown 用默认程序打开并说明。\n- **Ctrl+Enter** 复制正文，**Shift+Enter** 复制 `[标题](dinoxapp://note/details/<ID>)` 笔记链接。\n- 设置窗口：dino / node 路径、超时（默认 3000 ms）、结果条数（默认 20）、只用本地缓存、测试连接、重置。\n- 空关键词、找不到 dino、超时、dino 报错、未登录、输出无法解析、没有结果，各有明确提示与下一步。\n\n## 安装\n\n1. `npm i -g @dinoxx/dinox-cli`，再 `dino auth login` 扫码登录。\n2. Win顺 › 设置 › 插件 › 从压缩包安装，选 `tabortao.dinox-search-0.1.0.wsplugin`。\n3. 搜索框里打 `dinox 项目管理`。\n\n## 权限\n\n起子进程（`processes`，跑 dino 与打开 `dinoxapp://`）、界面（`ui`，设置窗口）、读 `%APPDATA%\\npm` 与 `Program Files\\nodejs`（`files:read`，找 dino 和 node）。插件自己不联网、不写配置。\n\n## 已知限制\n\n本机没装 Dinox 桌面版，`dinoxapp://` 跳转只在 Dinox 前端代码里核对过；没装时 Enter 打开的是导出的 Markdown。\n## 源码与构建\n\n- 源码标签：`v0.1.0`，提交 `8f666ffb3058e8996d3bee1b54e53fc196dd5d90`\n- 构建：GitHub Actions（本仓库 `.github/workflows/release.yml`，windows-latest + MSVC + CMake + Ninja）\n- 构建记录：https://github.com/tabortao/winshun-dinox-search/actions/runs/49066630257\n- 本地等价构建：`build.bat`（CMake + MSVC）；测试 `build/bin/protocol-test.exe tabortao.dinox-search`\n- 包：`tabortao.dinox-search-0.1.0.wsplugin`，sha256 `8a17f9e9b70434399bb75b51a8cae32f7e70f7ca960d590b107324387ad15187`",
-    "en": "# 0.1.0 — 第一个版本\n\n在 Win顺 里打 `dinox 项目管理`，直接搜出 Dinox 笔记，Enter 打开。\n\n## 能做什么\n\n- 触发词 `dinox`：`dinox 项目管理`、`dinox项目管理`、`dinox:项目管理` 都行；`dinoxxx`、`dinoxapi` 不会误触发。\n- 结果第一行是笔记标题，第二行是文件夹 · 标签 · 本机时间；预览/details 给正文。\n- **Enter** 打开：装了 Dinox 桌面版走 `dinoxapp://note/details/<ID>`；没装就导出 Markdown 用默认程序打开并说明。\n- **Ctrl+Enter** 复制正文，**Shift+Enter** 复制 `[标题](dinoxapp://note/details/<ID>)` 笔记链接。\n- 设置窗口：dino / node 路径、超时（默认 3000 ms）、结果条数（默认 20）、只用本地缓存、测试连接、重置。\n- 空关键词、找不到 dino、超时、dino 报错、未登录、输出无法解析、没有结果，各有明确提示与下一步。\n\n## 安装\n\n1. `npm i -g @dinoxx/dinox-cli`，再 `dino auth login` 扫码登录。\n2. Win顺 › 设置 › 插件 › 从压缩包安装，选 `tabortao.dinox-search-0.1.0.wsplugin`。\n3. 搜索框里打 `dinox 项目管理`。\n\n## 权限\n\n起子进程（`processes`，跑 dino 与打开 `dinoxapp://`）、界面（`ui`，设置窗口）、读 `%APPDATA%\\npm` 与 `Program Files\\nodejs`（`files:read`，找 dino 和 node）。插件自己不联网、不写配置。\n\n## 已知限制\n\n本机没装 Dinox 桌面版，`dinoxapp://` 跳转只在 Dinox 前端代码里核对过；没装时 Enter 打开的是导出的 Markdown。\n## 源码与构建\n\n- 源码标签：`v0.1.0`，提交 `8f666ffb3058e8996d3bee1b54e53fc196dd5d90`\n- 构建：GitHub Actions（本仓库 `.github/workflows/release.yml`，windows-latest + MSVC + CMake + Ninja）\n- 构建记录：https://github.com/tabortao/winshun-dinox-search/actions/runs/49066630257\n- 本地等价构建：`build.bat`（CMake + MSVC）；测试 `build/bin/protocol-test.exe tabortao.dinox-search`\n- 包：`tabortao.dinox-search-0.1.0.wsplugin`，sha256 `8a17f9e9b70434399bb75b51a8cae32f7e70f7ca960d590b107324387ad15187`"
+    "zh": "# 0.2.0 — 把 dino 命令行的搜索用满\n\n搜索一直走本机 dino 命令行（不读数据库、不调 Dinox API）。这个版本把它能做的都接上来了。\n\n## 变化\n\n- **触发词改成 `dino`**（和命令行同名）：`dino 项目管理`、`dino项目管理` 都行。\n  旧写法 `dinox 项目管理` 仍然认，不用改习惯；`dinoxxx`、`dinoxapi` 不会误触发。\n\n## 新增\n\n- **搜索方式**：关键词（默认，`dino note search`，查本地索引，快、断网也能用）或按意思\n  （`dino note semantic`，记不清关键词时按意思找，要联网）。\n- **搜索范围**：「只搜这些文件夹」「只搜这些标签」（dino 的 `--boxes` / `--tags`）。\n- **details 看真正文**：`dino note preview` 取前 14 行，末尾提示共多少行。\n- **Ctrl+Enter 复制全文**：`dino note detail --content text`，最多 2 万字；拿不到才退回摘要。\n- **测试连接**增加 `dino doctor`：登录 / 同步 / 索引 / 后台服务 / 数据库逐项显示。\n\n## 说明\n\n- 语义搜索要联网，插件给它至少 8 秒；「只用本地缓存」对它不生效（dino 的设计）。\n- `--type`（只看笔记 / 待办）没有做：3.5.2 的 `note search` 不认这个参数。\n\n## 源码与构建\n\n- 源码标签：`v0.2.0`，提交 `7614ec15c81ff9817d222697ca272ea023094c16`\n- 构建：GitHub Actions（本仓库 `.github/workflows/release.yml`，windows-latest + MSVC + CMake + Ninja）\n- 构建记录：https://github.com/tabortao/winshun-dinox-search/actions/runs/49080854530\n- 本地等价构建：`build.bat`（CMake + MSVC）；测试 `build/bin/protocol-test.exe tabortao.dinox-search`\n- 包：`tabortao.dinox-search-0.2.0.wsplugin`，sha256 `839c1484c75bf8cbda7e5004cb5d2288f9ab6bf0eda4f33cde7888bc4b4b5406`",
+    "en": "# 0.2.0 — 把 dino 命令行的搜索用满\n\n搜索一直走本机 dino 命令行（不读数据库、不调 Dinox API）。这个版本把它能做的都接上来了。\n\n## 变化\n\n- **触发词改成 `dino`**（和命令行同名）：`dino 项目管理`、`dino项目管理` 都行。\n  旧写法 `dinox 项目管理` 仍然认，不用改习惯；`dinoxxx`、`dinoxapi` 不会误触发。\n\n## 新增\n\n- **搜索方式**：关键词（默认，`dino note search`，查本地索引，快、断网也能用）或按意思\n  （`dino note semantic`，记不清关键词时按意思找，要联网）。\n- **搜索范围**：「只搜这些文件夹」「只搜这些标签」（dino 的 `--boxes` / `--tags`）。\n- **details 看真正文**：`dino note preview` 取前 14 行，末尾提示共多少行。\n- **Ctrl+Enter 复制全文**：`dino note detail --content text`，最多 2 万字；拿不到才退回摘要。\n- **测试连接**增加 `dino doctor`：登录 / 同步 / 索引 / 后台服务 / 数据库逐项显示。\n\n## 说明\n\n- 语义搜索要联网，插件给它至少 8 秒；「只用本地缓存」对它不生效（dino 的设计）。\n- `--type`（只看笔记 / 待办）没有做：3.5.2 的 `note search` 不认这个参数。\n\n## 源码与构建\n\n- 源码标签：`v0.2.0`，提交 `7614ec15c81ff9817d222697ca272ea023094c16`\n- 构建：GitHub Actions（本仓库 `.github/workflows/release.yml`，windows-latest + MSVC + CMake + Ninja）\n- 构建记录：https://github.com/tabortao/winshun-dinox-search/actions/runs/49080854530\n- 本地等价构建：`build.bat`（CMake + MSVC）；测试 `build/bin/protocol-test.exe tabortao.dinox-search`\n- 包：`tabortao.dinox-search-0.2.0.wsplugin`，sha256 `839c1484c75bf8cbda7e5004cb5d2288f9ab6bf0eda4f33cde7888bc4b4b5406`"
   }
 }
