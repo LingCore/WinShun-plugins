@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.10.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.10.0/winshun.gestures-2.10.0.wsplugin",
-  "sha256": "02749a6355de4a8e63234a483f22cf915a0b7fa2c0c3a189f69833cdae4305ef",
-  "size": 1684472,
+  "version": "2.11.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.11.0/winshun.gestures-2.11.0.wsplugin",
+  "sha256": "3ef565b9c89a5ebfa1088575ce734988b323b56c9ed88142dabbada0bcf50300",
+  "size": 1698855,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-14T06:25:38Z",
+  "releaseDate": "2026-12-14T13:49:21Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "“选中文字时”加“仅使用划词工具条”：只用划词工具条，不用鼠标手势，原来的设置保留。设置窗口变窄时分页换行。权限不变。",
-    "en": "New: Use only the selection toolbar, under Words selected, for the toolbar without mouse gestures; your rules are kept. Settings tabs wrap in a narrow window. Same permissions."
+    "zh": "动作里多了鼠标左键、右键、中键单击，后退、前进键和滚轮上下（#721）；手势列表可以拖动排序；Alt + 中键拖动移动窗口（#717，默认关着，在“常规”页打开）。权限不变。",
+    "en": "New actions: left, right and middle click, the back and forward buttons and the wheel (#721); the list can be reordered by dragging; Alt + middle-drag moves a window (#717, off by default, under General). Same permissions."
   }
 }

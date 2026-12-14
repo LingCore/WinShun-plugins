@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.85",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.85/winshun.capture-1.1.85.wsplugin",
-  "sha256": "79623e9d4d44083e26224cfad42e115c8d0f2bed411b4ee2c1a336e6a70886d6",
-  "size": 11995499,
+  "version": "1.1.86",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.86/winshun.capture-1.1.86.wsplugin",
+  "sha256": "ff46f4c9f68be96daf446093f5b5b4e54927d93a1f62531d6a28c81d74dead2a",
+  "size": 11996269,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-14T09:38:32Z",
+  "releaseDate": "2026-12-14T13:49:17Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图快捷键只在截图设置里设一处：Win顺 0.94.1 的插件页卡片显示这里的键，点它打开截图设置。权限不变。",
-    "en": "The screenshot shortcut is set in one place: WinShun 0.94.1's plugin card shows it and opens the screenshot settings. Same permissions."
+    "zh": "拿着画图工具时，点一下以前画的图形就选中它（#719）；标注提示里写明滚轮能改粗细和字号。权限不变。",
+    "en": "A click on an earlier shape selects it while a drawing tool is held (#719), and the hints say the wheel changes thickness and text size. Same permissions."
   }
 }
