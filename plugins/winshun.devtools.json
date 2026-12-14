@@ -5,10 +5,10 @@
   "categories": [
     "developer"
   ],
-  "version": "1.0.26",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.26/winshun.devtools-1.0.26.wsplugin",
-  "sha256": "ea5aea7e3fbfe5a28351f5eb452053d2834a51e625601ce1d95b26c159b5e327",
-  "size": 1112704,
+  "version": "1.0.27",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.27/winshun.devtools-1.0.27.wsplugin",
+  "sha256": "a3996299b22671c6baf7afcb9e99e66fcd3eb36693c749661a20222796ff78d1",
+  "size": 1114117,
   "name": {
     "en": "Developer tools",
     "zh": "开发工具"
@@ -33,11 +33,11 @@
     "mode": "resident",
     "program": "WinShunDevTools.exe"
   },
-  "minWinShun": "0.89.0",
-  "releaseDate": "2026-12-12T14:34:07Z",
+  "minWinShun": "0.94.0",
+  "releaseDate": "2026-12-14T06:25:42Z",
   "dateAdded": "2026-11-18T10:12:26Z",
   "notes": {
-    "zh": "用 Win顺 0.89.0 的共用代码重新编译，需要先把 Win顺 更新到 0.89.0。无需新增权限。",
-    "en": "Rebuilt with WinShun 0.89.0’s shared code; update WinShun to 0.89.0 first. No new permissions."
+    "zh": "关掉 JSON 窗口约 10 分钟后插件退出，少占内存，下次用时自动启动（上次的文字不再保留）。需要先把 Win顺 更新到 0.94.0。权限不变。",
+    "en": "The plugin exits about 10 minutes after its window is closed to save memory and starts again when used (the last text is not kept). Needs WinShun 0.94.0. Same permissions."
   }
 }

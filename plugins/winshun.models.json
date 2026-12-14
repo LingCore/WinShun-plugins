@@ -6,10 +6,10 @@
     "files",
     "developer"
   ],
-  "version": "1.1.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.1.0/winshun.models-1.1.0.wsplugin",
-  "sha256": "9ecf0ad1c93a8e8279617c313700bb1854181fb690a7b2b804b30fb9fb152af1",
-  "size": 1298415,
+  "version": "1.1.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.1.1/winshun.models-1.1.1.wsplugin",
+  "sha256": "3e48bb3f63037f89e34e51cab33d77efdf65e0b44ca3977d30ebe4605a02721a",
+  "size": 1299496,
   "name": {
     "en": "Model preview",
     "zh": "模型预览"
@@ -35,11 +35,11 @@
     "mode": "resident",
     "program": "WinShunModels.exe"
   },
-  "minWinShun": "0.90.0",
-  "releaseDate": "2026-12-13T02:41:07Z",
+  "minWinShun": "0.94.0",
+  "releaseDate": "2026-12-14T06:25:46Z",
   "dateAdded": "2026-12-11T08:07:37Z",
   "notes": {
-    "zh": "能打开 OBJ 模型，支持 .mtl 材质和贴图（感谢 @csdjk）。想双击直接打开，仍在窗口右上角打开开关，现在 .fbx 和 .obj 一起。需要先把 Win顺 更新到 0.90.0。无需新增权限。",
-    "en": "Opens OBJ models too, with .mtl materials and textures (thanks @csdjk). Double-click to open is still a switch at the top right of the window, now for .fbx and .obj. Update WinShun to 0.90.0 first. No new permissions."
+    "zh": "关掉模型窗口约 10 分钟后插件退出，少占内存，下次用时自动启动。需要先把 Win顺 更新到 0.94.0。权限不变。",
+    "en": "The plugin exits about 10 minutes after its window is closed to save memory and starts again when used. Needs WinShun 0.94.0. Same permissions."
   }
 }

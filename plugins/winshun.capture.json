@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.83",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.83/winshun.capture-1.1.83.wsplugin",
-  "sha256": "fb7486a08318114647c326fcf5803c3db7d3f48430b36255d673d08a91e82eab",
-  "size": 11990687,
+  "version": "1.1.84",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.84/winshun.capture-1.1.84.wsplugin",
+  "sha256": "dd99eb0b9d8b88ebf978409ecab75dc3f37d6019b50a7c5c921e9e28e3912342",
+  "size": 11993407,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-13T11:15:51Z",
+  "releaseDate": "2026-12-14T06:25:34Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "工具条的提示框回到窗口里画时收起单独的小窗口，不会再留下一个黑色方块（#688）。权限不变。",
-    "en": "Tooltips of the toolbar no longer leave an empty black box behind. Same permissions."
+    "zh": "设置窗口变窄时，顶上的分页换行显示，不再被裁掉。权限不变。",
+    "en": "Settings tabs wrap in a narrow window instead of being cut off. Same permissions."
   }
 }
