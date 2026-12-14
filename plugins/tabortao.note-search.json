@@ -7,10 +7,10 @@
     "search",
     "productivity"
   ],
-  "version": "0.1.0",
-  "url": "https://github.com/tabortao/winshun-note-search/releases/download/v0.1.0/tabortao.note-search-0.1.0.wsplugin",
-  "sha256": "569decb5bb7aa665ddfe52282228e2842a8d77f2cb4cd9eb859649862fec70c9",
-  "size": 306699,
+  "version": "0.1.1",
+  "url": "https://github.com/tabortao/winshun-note-search/releases/download/v0.1.1/tabortao.note-search-0.1.1.wsplugin",
+  "sha256": "6d750ea9e0b72608c7293320731bfc767b9a4220452ee76904e1620205f56c83",
+  "size": 310455,
   "name": {
     "zh": "笔记搜索",
     "en": "Note search"
@@ -38,10 +38,10 @@
     "program": "note-search.exe"
   },
   "minWinShun": "0.25.0",
-  "releaseDate": "2026-12-13T11:21:32Z",
+  "releaseDate": "2026-12-14T00:53:59Z",
   "dateAdded": "2026-12-13T11:54:20Z",
   "notes": {
-    "zh": "# 笔记搜索 0.1.0\n\nWin顺 的一个命令同时搜 **思源笔记 + Obsidian + Dinox**，三条路径并行，结果合并成一个列表。\n\n## 用法\n\n- `bjss 项目管理`、`biji 周报`、`notes 旅行`，也可以 `bjss:项目管理`、`bjss项目管理`。\n- `Enter` 在对应软件里打开；`Ctrl+Enter` 复制正文；`Shift+Enter` 复制引用链接。\n- 结果按来源分组（思源 → Obsidian → Dinox），组内按更新时间倒序；标题前的 `[思源]` / `[Obsidian]` / `[Dinox]` 说明来源。\n\n## 需要什么\n\n- 思源笔记在运行（自带 token/端口探测），或装了 `siyuan.exe` 作为后备；\n- Obsidian 1.12.7+ 在运行，并在 设置 › 常规 里打开了「命令行界面」；\n- 装了 `@dinoxx/dinox-cli` 并登录过；`Dinox.exe` 用于打开笔记。\n\n没有哪一项是必须的：任一来源连不上时其余照常显示，末尾写明哪一处没搜成、下一步怎么办，也可以在设置里单独关掉它。\n\n## 这一版做了什么\n\n- 三源并行查询（每源独立线程、独立超时，默认 2500 ms），合并去重、按来源分组。\n- 单一来源失败/超时/被关闭时，其余结果照常，列表末尾给可执行的提示。\n- 设置窗口：三个来源各一组开关与路径、通用条数与超时、一键「测试连接」；全部留空即自动探测。\n- 空关键词、无结果、超时各有独立文案，不返回任何示例行。\n\n## 已知限制\n\n- 只搜正文索引，不搜附件、PDF、图片里的文字。\n- Obsidian 的更新时间来自文件修改时间；仓库路径读不到时没有这一项。\n- Obsidian 首次调用可能会把 Obsidian 拉起来，超过单源超时的那一次记为失败，再搜一次即可。\n- API token 在设置窗口里以 `text` 保存（会明文进 `WinShun.ini`）；留空则由插件从思源的 `conf/conf.json` 读。\n\n权限：`network`（仅本机思源内核）、`processes`（三条命令行与三家链接）、`ui`（设置窗口）、`files:read`（思源/ Obsidian / npm 的配置文件）。\n## 源码与构建\n\n- 源码标签：`v0.1.0`，提交 `11ef3c39580ab1dd3b402aa21588f2eba1c9f7f8`\n- 构建：GitHub Actions（本仓库 `.github/workflows/release.yml`，windows-latest + MSVC + CMake + Ninja）\n- 构建记录：https://github.com/tabortao/winshun-note-search/actions/runs/49103181719\n- 本地等价构建：`build.bat`；离线测试 `--offline`\n- 包：`tabortao.note-search-0.1.0.wsplugin`，sha256 `569decb5bb7aa665ddfe52282228e2842a8d77f2cb4cd9eb859649862fec70c9`",
-    "en": "# 笔记搜索 0.1.0\n\nWin顺 的一个命令同时搜 **思源笔记 + Obsidian + Dinox**，三条路径并行，结果合并成一个列表。\n\n## 用法\n\n- `bjss 项目管理`、`biji 周报`、`notes 旅行`，也可以 `bjss:项目管理`、`bjss项目管理`。\n- `Enter` 在对应软件里打开；`Ctrl+Enter` 复制正文；`Shift+Enter` 复制引用链接。\n- 结果按来源分组（思源 → Obsidian → Dinox），组内按更新时间倒序；标题前的 `[思源]` / `[Obsidian]` / `[Dinox]` 说明来源。\n\n## 需要什么\n\n- 思源笔记在运行（自带 token/端口探测），或装了 `siyuan.exe` 作为后备；\n- Obsidian 1.12.7+ 在运行，并在 设置 › 常规 里打开了「命令行界面」；\n- 装了 `@dinoxx/dinox-cli` 并登录过；`Dinox.exe` 用于打开笔记。\n\n没有哪一项是必须的：任一来源连不上时其余照常显示，末尾写明哪一处没搜成、下一步怎么办，也可以在设置里单独关掉它。\n\n## 这一版做了什么\n\n- 三源并行查询（每源独立线程、独立超时，默认 2500 ms），合并去重、按来源分组。\n- 单一来源失败/超时/被关闭时，其余结果照常，列表末尾给可执行的提示。\n- 设置窗口：三个来源各一组开关与路径、通用条数与超时、一键「测试连接」；全部留空即自动探测。\n- 空关键词、无结果、超时各有独立文案，不返回任何示例行。\n\n## 已知限制\n\n- 只搜正文索引，不搜附件、PDF、图片里的文字。\n- Obsidian 的更新时间来自文件修改时间；仓库路径读不到时没有这一项。\n- Obsidian 首次调用可能会把 Obsidian 拉起来，超过单源超时的那一次记为失败，再搜一次即可。\n- API token 在设置窗口里以 `text` 保存（会明文进 `WinShun.ini`）；留空则由插件从思源的 `conf/conf.json` 读。\n\n权限：`network`（仅本机思源内核）、`processes`（三条命令行与三家链接）、`ui`（设置窗口）、`files:read`（思源/ Obsidian / npm 的配置文件）。\n## 源码与构建\n\n- 源码标签：`v0.1.0`，提交 `11ef3c39580ab1dd3b402aa21588f2eba1c9f7f8`\n- 构建：GitHub Actions（本仓库 `.github/workflows/release.yml`，windows-latest + MSVC + CMake + Ninja）\n- 构建记录：https://github.com/tabortao/winshun-note-search/actions/runs/49103181719\n- 本地等价构建：`build.bat`；离线测试 `--offline`\n- 包：`tabortao.note-search-0.1.0.wsplugin`，sha256 `569decb5bb7aa665ddfe52282228e2842a8d77f2cb4cd9eb859649862fec70c9`"
+    "zh": "# 笔记搜索 0.1.1\n\n修了几个安全问题和一个界面上的小毛病，用法不变。\n\n- 思源 exe 的自动定位不再从 C: 试到 H: 去找安装目录，只查 `%LOCALAPPDATA%`、`%ProgramFiles%`、`PATH` 和系统卸载登记里的路径；插着 U 盘也不会误跑那里的 exe。\n- 从本机 `conf/conf.json` 读到的 token 只发给本机内核；内核地址填的是另一台电脑时，要自己填那台的 token。\n- 思源和 Dinox 的命令行把搜索词放在 `--` 之后，`-卡片` 这种以减号开头的词不会再被当成选项。\n- 设置窗口标题下面的版本号现在跟插件版本是同一份，不会再显示旧版本。\n- 三个来源的连接缓存加了锁，设置窗口和搜索同时用时不再抢同一个缓存。\n\n- 源码标签：`v0.1.1`，提交 `9c72f1d27b0e0730ebec641e55dbf33302793194`\n- 构建：GitHub Actions（本仓库 `.github/workflows/release.yml`，windows-latest + MSVC + CMake + Ninja）\n- 构建记录：https://github.com/tabortao/winshun-note-search/actions/runs/49187915192\n- 本地等价构建：`build.bat`；离线测试 `--offline`\n- 包：`tabortao.note-search-0.1.1.wsplugin`，sha256 `6d750ea9e0b72608c7293320731bfc767b9a4220452ee76904e1620205f56c83`",
+    "en": "# Note search 0.1.1\n\nFixes a few safety issues and one stale label; usage is unchanged.\n\n- Finding the SiYuan executable no longer scans `C:` through `H:` for an install folder. It only looks at `%LOCALAPPDATA%`, `%ProgramFiles%`, `PATH`, and the uninstall entry's path, so a plugged-in drive cannot get its exe run by typing a keyword.\n- A token read from this machine's `conf/conf.json` is sent only to a local kernel. If the kernel address points at another computer, its own token has to be typed in.\n- SiYuan and Dinox now get their query behind `--`, with the options first, so a word like `-cards` is no longer read as an option.\n- The version under the settings window title comes from the same place as the plugin version, so it cannot show an old number again.\n- The three connection caches are now locked: the settings window and a search can run at the same time without racing on them.\n## 源码与构建"
   }
 }
