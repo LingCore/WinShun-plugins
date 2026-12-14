@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.84",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.84/winshun.capture-1.1.84.wsplugin",
-  "sha256": "dd99eb0b9d8b88ebf978409ecab75dc3f37d6019b50a7c5c921e9e28e3912342",
-  "size": 11993407,
+  "version": "1.1.85",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.85/winshun.capture-1.1.85.wsplugin",
+  "sha256": "79623e9d4d44083e26224cfad42e115c8d0f2bed411b4ee2c1a336e6a70886d6",
+  "size": 11995499,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-14T06:25:34Z",
+  "releaseDate": "2026-12-14T09:38:32Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "设置窗口变窄时，顶上的分页换行显示，不再被裁掉。权限不变。",
-    "en": "Settings tabs wrap in a narrow window instead of being cut off. Same permissions."
+    "zh": "截图快捷键只在截图设置里设一处：Win顺 0.94.1 的插件页卡片显示这里的键，点它打开截图设置。权限不变。",
+    "en": "The screenshot shortcut is set in one place: WinShun 0.94.1's plugin card shows it and opens the screenshot settings. Same permissions."
   }
 }
