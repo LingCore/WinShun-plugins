@@ -5,10 +5,10 @@
   "categories": [
     "search"
   ],
-  "version": "2.2.4",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.bookmarks-v2.2.4/winshun.bookmarks-2.2.4.wsplugin",
-  "sha256": "5496fce0d50c72cabe75e26a4cb64b8276cb6a24f7b66f8b6ce08485cdbd74b2",
-  "size": 259505,
+  "version": "2.3.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.bookmarks-v2.3.0/winshun.bookmarks-2.3.0.wsplugin",
+  "sha256": "85ff3319c78443eb5f2488bd2a4b44b162ab12c718baa1bee027c5ce3eda9ae9",
+  "size": 260583,
   "name": {
     "zh": "浏览器书签",
     "en": "Browser bookmarks"
@@ -33,10 +33,10 @@
     "program": "WinShunBookmarks.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-12T04:19:43Z",
+  "releaseDate": "2026-12-15T10:33:31Z",
   "dateAdded": "2026-10-23T09:12:34Z",
   "notes": {
-    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
-    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
+    "zh": "可以按浏览器关掉：Chrome、Edge、Firefox 各有一个开关，关掉的浏览器，书签和浏览历史都不读（#724）。权限不变。",
+    "en": "New: Chrome, Edge and Firefox each have a switch, and a browser switched off is read for neither bookmarks nor history (#724). Same permissions."
   }
 }

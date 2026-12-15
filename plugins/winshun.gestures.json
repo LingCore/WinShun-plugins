@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.11.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.11.0/winshun.gestures-2.11.0.wsplugin",
-  "sha256": "3ef565b9c89a5ebfa1088575ce734988b323b56c9ed88142dabbada0bcf50300",
-  "size": 1698855,
+  "version": "2.11.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.11.1/winshun.gestures-2.11.1.wsplugin",
+  "sha256": "55da3da7cd9d6fe3a2639092d413604c8b0747b224b02b4bfe3324376a6c2aaa",
+  "size": 1699491,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-14T13:49:21Z",
+  "releaseDate": "2026-12-15T10:34:11Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "动作里多了鼠标左键、右键、中键单击，后退、前进键和滚轮上下（#721）；手势列表可以拖动排序；Alt + 中键拖动移动窗口（#717，默认关着，在“常规”页打开）。权限不变。",
-    "en": "New actions: left, right and middle click, the back and forward buttons and the wheel (#721); the list can be reordered by dragging; Alt + middle-drag moves a window (#717, off by default, under General). Same permissions."
+    "zh": "录快捷键时，Ctrl+] 这类标点键也能录了。权限不变。",
+    "en": "New: shortcut keys can be marks such as Ctrl+] when recording. Same permissions."
   }
 }

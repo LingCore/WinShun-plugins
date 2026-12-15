@@ -5,10 +5,10 @@
   "categories": [
     "productivity"
   ],
-  "version": "1.0.2",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.expander-v1.0.2/winshun.expander-1.0.2.wsplugin",
-  "sha256": "76900daf24e442eb01e736a48df0d133740d3919c15151490e53dafa9850bfe9",
-  "size": 202901,
+  "version": "1.1.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.expander-v1.1.0/winshun.expander-1.1.0.wsplugin",
+  "sha256": "033b702bbd857a22a04cc6d2e8919808c51155c960f0133820601763fff64fa3",
+  "size": 203557,
   "name": {
     "zh": "缩写展开",
     "en": "Text expander"
@@ -32,10 +32,10 @@
     "program": "WinShunExpander.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-12T04:19:58Z",
+  "releaseDate": "2026-12-15T10:33:43Z",
   "dateAdded": "2026-11-19T15:08:45Z",
   "notes": {
-    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
-    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
+    "zh": "新开关“用空格触发时，不打出这个空格”（默认关，#726）：缩写加空格只得到内容。权限不变。",
+    "en": "New: Do not type the space that triggers an expansion (#726, off by default): an abbreviation and a space give only the text. Same permissions."
   }
 }
