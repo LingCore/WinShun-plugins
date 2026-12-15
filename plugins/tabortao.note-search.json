@@ -1,0 +1,47 @@
+{
+  "id": "tabortao.note-search",
+  "repo": "tabortao/winshun-note-search",
+  "autoUpdate": true,
+  "review": "unreviewed-native",
+  "categories": [
+    "search",
+    "productivity"
+  ],
+  "version": "0.1.1",
+  "url": "https://github.com/tabortao/winshun-note-search/releases/download/v0.1.1/tabortao.note-search-0.1.1.wsplugin",
+  "sha256": "6d750ea9e0b72608c7293320731bfc767b9a4220452ee76904e1620205f56c83",
+  "size": 310455,
+  "name": {
+    "zh": "笔记搜索",
+    "en": "Note search"
+  },
+  "description": {
+    "zh": "输入 bjss / biji / notes + 关键词，同时搜思源笔记、Obsidian 和 Dinox，结果合并成一个列表，Enter 在对应软件里打开",
+    "en": "Search SiYuan, Obsidian and Dinox at once with bjss / biji / notes + words; the hits are merged into one list, Enter opens it in its own app"
+  },
+  "author": "tabortao",
+  "license": "MIT",
+  "homepage": "https://github.com/tabortao/winshun-note-search",
+  "keywords": [
+    "bjss",
+    "biji",
+    "notes"
+  ],
+  "permissions": [
+    "processes",
+    "ui",
+    "network",
+    "files:read"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "note-search.exe"
+  },
+  "minWinShun": "0.25.0",
+  "releaseDate": "2026-12-14T00:53:59Z",
+  "dateAdded": "2026-12-13T11:54:20Z",
+  "notes": {
+    "zh": "# 笔记搜索 0.1.1\n\n修了几个安全问题和一个界面上的小毛病，用法不变。\n\n- 思源 exe 的自动定位不再从 C: 试到 H: 去找安装目录，只查 `%LOCALAPPDATA%`、`%ProgramFiles%`、`PATH` 和系统卸载登记里的路径；插着 U 盘也不会误跑那里的 exe。\n- 从本机 `conf/conf.json` 读到的 token 只发给本机内核；内核地址填的是另一台电脑时，要自己填那台的 token。\n- 思源和 Dinox 的命令行把搜索词放在 `--` 之后，`-卡片` 这种以减号开头的词不会再被当成选项。\n- 设置窗口标题下面的版本号现在跟插件版本是同一份，不会再显示旧版本。\n- 三个来源的连接缓存加了锁，设置窗口和搜索同时用时不再抢同一个缓存。\n\n- 源码标签：`v0.1.1`，提交 `9c72f1d27b0e0730ebec641e55dbf33302793194`\n- 构建：GitHub Actions（本仓库 `.github/workflows/release.yml`，windows-latest + MSVC + CMake + Ninja）\n- 构建记录：https://github.com/tabortao/winshun-note-search/actions/runs/49187915192\n- 本地等价构建：`build.bat`；离线测试 `--offline`\n- 包：`tabortao.note-search-0.1.1.wsplugin`，sha256 `6d750ea9e0b72608c7293320731bfc767b9a4220452ee76904e1620205f56c83`",
+    "en": "# Note search 0.1.1\n\nFixes a few safety issues and one stale label; usage is unchanged.\n\n- Finding the SiYuan executable no longer scans `C:` through `H:` for an install folder. It only looks at `%LOCALAPPDATA%`, `%ProgramFiles%`, `PATH`, and the uninstall entry's path, so a plugged-in drive cannot get its exe run by typing a keyword.\n- A token read from this machine's `conf/conf.json` is sent only to a local kernel. If the kernel address points at another computer, its own token has to be typed in.\n- SiYuan and Dinox now get their query behind `--`, with the options first, so a word like `-cards` is no longer read as an option.\n- The version under the settings window title comes from the same place as the plugin version, so it cannot show an old number again.\n- The three connection caches are now locked: the settings window and a search can run at the same time without racing on them.\n## 源码与构建"
+  }
+}
