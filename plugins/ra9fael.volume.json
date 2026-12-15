@@ -6,10 +6,10 @@
   "categories": [
     "system"
   ],
-  "version": "0.1.9",
-  "url": "https://github.com/ra9fael/winshun-volume/releases/download/v0.1.9/ra9fael.volume-0.1.9.wsplugin",
-  "sha256": "5a9186f19c588a84ef920d6d710ae3fbb6e063d9bf62953a3adc51bc3b92229e",
-  "size": 826698,
+  "version": "0.1.10",
+  "url": "https://github.com/ra9fael/winshun-volume/releases/download/v0.1.10/ra9fael.volume-0.1.10.wsplugin",
+  "sha256": "611fda0ed5e3e3e5a97afea1d54528705a2c756f89dab54c722a247b83d9181d",
+  "size": 845581,
   "name": {
     "zh": "任务栏音量",
     "en": "Taskbar volume"
@@ -33,10 +33,10 @@
     "program": "volume.exe"
   },
   "minWinShun": "0.22.0",
-  "releaseDate": "2026-12-02T17:48:42Z",
+  "releaseDate": "2026-12-14T18:39:54Z",
   "dateAdded": "2026-11-07T09:20:07Z",
   "notes": {
-    "zh": "- 对 UWP 应用（如「媒体播放器」以及其它打包应用）的任务栏图标按 Ctrl+滚轮或\n  Ctrl+左键没有反应：该按钮的窗口属于 `ApplicationFrameHost`，它的进程没有音频\n  会话，于是手势找不到会话，提示「没有音频会话」。现在会顺着窗口找到它承载的\n  应用进程——用框架窗口报告的 AppUserModelID，在 Windows 10／早期 Windows 11\n  上经由子窗口，在较新的 Windows 11 上经由框架合成的那一个独立顶层窗口——因此\n  手势能调到真正在播放声音的那个应用。",
-    "en": "- 对 UWP 应用（如「媒体播放器」以及其它打包应用）的任务栏图标按 Ctrl+滚轮或\n  Ctrl+左键没有反应：该按钮的窗口属于 `ApplicationFrameHost`，它的进程没有音频\n  会话，于是手势找不到会话，提示「没有音频会话」。现在会顺着窗口找到它承载的\n  应用进程——用框架窗口报告的 AppUserModelID，在 Windows 10／早期 Windows 11\n  上经由子窗口，在较新的 Windows 11 上经由框架合成的那一个独立顶层窗口——因此\n  手势能调到真正在播放声音的那个应用。"
+    "zh": "- 远程桌面连接、断开或主机解锁后，低级鼠标钩子可能被 Windows 静默移除，导致\n  Ctrl+点击和 Ctrl+滚轮不再由插件处理。现在会在会话重新连接或解锁后重新安装钩子，\n  并清除跨会话残留的点击和滚轮状态。\n- 同一输出设备重新连接后，主音量浮层会继续显示设备名称，不会退回到通用的「系统音量」。",
+    "en": "- 远程桌面连接、断开或主机解锁后，低级鼠标钩子可能被 Windows 静默移除，导致\n  Ctrl+点击和 Ctrl+滚轮不再由插件处理。现在会在会话重新连接或解锁后重新安装钩子，\n  并清除跨会话残留的点击和滚轮状态。\n- 同一输出设备重新连接后，主音量浮层会继续显示设备名称，不会退回到通用的「系统音量」。"
   }
 }
