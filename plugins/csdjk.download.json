@@ -1,0 +1,50 @@
+{
+  "id": "csdjk.download",
+  "repo": "csdjk/WinShun-Download",
+  "autoUpdate": true,
+  "review": "unreviewed-native",
+  "categories": [
+    "files",
+    "productivity"
+  ],
+  "version": "1.9.1",
+  "url": "https://github.com/csdjk/WinShun-Download/releases/download/v1.9.1/csdjk.download-1.9.1.wsplugin",
+  "sha256": "1f68f8fa9cc8aa9c9b22787d7939501630d5a3bb72c106e6678e73b532ad812b",
+  "size": 387694,
+  "name": {
+    "zh": "下载管理",
+    "en": "Downloads"
+  },
+  "description": {
+    "zh": "分段下载、排队和断点续传。自动连接 Chrome 或 Edge 扩展，接管下载、发现网页视频。",
+    "en": "Queue, accelerate and resume downloads. Automatically connect the Chrome or Edge extension for downloads and videos."
+  },
+  "author": "csdjk",
+  "license": "MIT",
+  "homepage": "https://github.com/csdjk/WinShun-Download",
+  "keywords": [
+    "dm",
+    "下载"
+  ],
+  "permissions": [
+    "files:write",
+    "ui",
+    "network",
+    "winshun:open",
+    "files:read",
+    "notifications",
+    "network:listen",
+    "system:settings"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "WinShunDownload.exe"
+  },
+  "minWinShun": "0.89.0",
+  "releaseDate": "2026-12-15T10:13:17Z",
+  "dateAdded": "2026-12-15T10:13:45Z",
+  "notes": {
+    "zh": "首个独立社区版支持多任务排队、分段续传、下载进度浮窗和按域名设置代理。可选的浏览器扩展支持接管下载和发现网页视频。\n\n在 Win顺 的「设置 → 插件 → 添加插件」中选择 `csdjk.download-1.9.1.wsplugin`，确认权限后输入 `dm` 打开下载管理。安装包内含扩展 1.3.1，单独的 ZIP 仅供手动加载扩展使用。请先停用试用版及其扩展，原有任务和设置不会自动迁移。",
+    "en": "The first standalone community release includes queued and resumable downloads, a multi-task progress popup and per-domain proxy rules. The optional Chromium extension handles downloads and detects video links. Open the plugin with `dm`.\n\nRequires Windows x64 and WinShun 0.89.0 or later with Qt 6.12.0. This native community plugin has not been reviewed by the WinShun maintainers."
+  }
+}
