@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.89",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.89/winshun.capture-1.1.89.wsplugin",
-  "sha256": "028844d392fd3c9dfae8e25552003c0ebcd273b3ebfd8a65244b43accfd62034",
-  "size": 11915873,
+  "version": "1.1.90",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.90/winshun.capture-1.1.90.wsplugin",
+  "sha256": "b9947973e01837b5f5a54a1927abf0415680ebd9fe888df84181e5f1c3b149a1",
+  "size": 11825989,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-17T10:12:50Z",
+  "releaseDate": "2026-12-17T10:42:21Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "- 悬停框平滑过渡与可调速度，修复窗口缝隙闪烁（#761）\n- 长截图支持 Ctrl+C 复制、保存与贴图快捷键（#752）\n- 优化选区几何与快捷键提示列表",
-    "en": "- 悬停框平滑过渡与可调速度，修复窗口缝隙闪烁（#761）\n- 长截图支持 Ctrl+C 复制、保存与贴图快捷键（#752）\n- 优化选区几何与快捷键提示列表"
+    "zh": "修复 1.1.89 在部分环境下启动预热时崩溃（0xc0000409）的问题；保留 1.1.89 全部新功能（悬停框平滑过渡与防闪烁、长截图快捷键等）。权限不变。",
+    "en": "Fix a startup crash (0xc0000409) in 1.1.89 during overlay prewarm; includes all 1.1.89 features (smooth hover outline transitions, gap anti-flicker, long screenshot shortcuts). Same permissions."
   }
 }
