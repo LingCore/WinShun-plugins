@@ -1,0 +1,42 @@
+{
+  "id": "cola-ace.exchangerate",
+  "repo": "Cola-Ace/WinShun-ExchangeRate",
+  "autoUpdate": true,
+  "categories": [
+    "productivity"
+  ],
+  "version": "1.0.2",
+  "url": "https://github.com/Cola-Ace/WinShun-ExchangeRate/releases/download/v1.0.2/cola-ace.exchangerate-1.0.2.wsplugin",
+  "sha256": "dc125ae19e92fbe9e6eaa6bb3f0073a7ad505199b6555966724daa4e52c1e5be",
+  "size": 14416,
+  "name": {
+    "zh": "汇率换算",
+    "en": "Exchange Rate"
+  },
+  "description": {
+    "zh": "查询每日参考汇率，默认换算为人民币。",
+    "en": "Convert currencies at daily reference rates. Defaults to CNY."
+  },
+  "author": "Cola-Ace",
+  "license": "MIT",
+  "homepage": "https://github.com/Cola-Ace/WinShun-ExchangeRate",
+  "keywords": [
+    "hl",
+    "ex",
+    "er"
+  ],
+  "permissions": [
+    "network"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "node"
+  },
+  "minWinShun": "",
+  "releaseDate": "2026-12-16T05:41:10Z",
+  "dateAdded": "2026-12-16T05:41:26Z",
+  "notes": {
+    "zh": "输入 hl、ex 或 er 查询每日参考汇率，支持中文简称、货币符号和三字母代码。默认换算为人民币，按 Enter 复制金额。需要 Node.js 24 和联网权限。",
+    "en": "Use hl, ex or er to convert currencies at daily reference rates. Enter copies the converted amount. Requires Node.js 24 and network access."
+  }
+}
