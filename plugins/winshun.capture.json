@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.90",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.90/winshun.capture-1.1.90.wsplugin",
-  "sha256": "b9947973e01837b5f5a54a1927abf0415680ebd9fe888df84181e5f1c3b149a1",
-  "size": 11825989,
+  "version": "1.1.91",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.91/winshun.capture-1.1.91.wsplugin",
+  "sha256": "270547633045b5fef7db11e30b9cb16e9bb420038d4326460c86e3e4a3b2a8ea",
+  "size": 11916118,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-17T10:42:21Z",
+  "releaseDate": "2026-12-17T11:08:22Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "修复 1.1.89 在部分环境下启动预热时崩溃（0xc0000409）的问题；保留 1.1.89 全部新功能（悬停框平滑过渡与防闪烁、长截图快捷键等）。权限不变。",
-    "en": "Fix a startup crash (0xc0000409) in 1.1.89 during overlay prewarm; includes all 1.1.89 features (smooth hover outline transitions, gap anti-flicker, long screenshot shortcuts). Same permissions."
+    "zh": "截图识别蓝框升级速度感知与落点预测节奏：光标高速扫屏时暂不跟随路过的杂项元素乱跳，减速停在目标上时一条沉稳顺滑的阻尼曲线直达落点，慢速细看依然即时跟手。权限不变。",
+    "en": "Velocity-aware, predictive hover outline rhythm: stays calm during fast pointer sweeps, glides directly onto your target as the pointer slows down, and stays instant during deliberate browsing. Same permissions."
   }
 }
