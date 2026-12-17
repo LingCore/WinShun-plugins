@@ -6,10 +6,10 @@
     "search",
     "ai"
   ],
-  "version": "1.3.4",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.semantic-v1.3.4/winshun.semantic-1.3.4.wsplugin",
-  "sha256": "3c51a52f255ea864da72c8daf1aa403bb41f631b60b2c72e895220a0981b7b9f",
-  "size": 343333,
+  "version": "1.3.5",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.semantic-v1.3.5/winshun.semantic-1.3.5.wsplugin",
+  "sha256": "e1c60e11ca41805dbac407087a30e3ef456e51a34780ff512a500d85c601cb80",
+  "size": 344260,
   "name": {
     "zh": "按意思找",
     "en": "Search by meaning"
@@ -34,10 +34,10 @@
     "program": "WinShunSemantic.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-15T10:33:49Z",
+  "releaseDate": "2026-12-17T00:29:30Z",
   "dateAdded": "2026-11-01T08:10:33Z",
   "notes": {
-    "zh": "坏了的索引段不再让插件崩溃；整理索引不再整份复制，内存不再随片段数增长；索引装不进内存上限时，卡片和搜索行说清原因和办法；崩溃时记下死在哪里。权限不变。",
-    "en": "A damaged index segment no longer crashes the plugin; compacting no longer copies the whole index and memory no longer grows with the number of passages; when the index does not fit its memory limit, the card and the search row say why and what to do; a crash records where it died. Same permissions."
+    "zh": "本地模型还在加载时写“在等本地模型”，加载好自己接着建索引，不再报“没有及时回答”（#733）。权限不变。",
+    "en": "While the local model loads it says it is waiting for it and goes on by itself, instead of “did not answer in time” (#733). Same permissions."
   }
 }

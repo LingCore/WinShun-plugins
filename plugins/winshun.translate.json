@@ -5,10 +5,10 @@
   "categories": [
     "ai"
   ],
-  "version": "2.11.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.11.0/winshun.translate-2.11.0.wsplugin",
-  "sha256": "ddb4835c71fc1fdde913b7fabf29879715eeeaf9f35b0978188ab544c7bdce7c",
-  "size": 511294,
+  "version": "2.12.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.12.0/winshun.translate-2.12.0.wsplugin",
+  "sha256": "e1aff78c67bc3c86f71dfa5406d694a1d9828464df2e1bcdc840338f5ba67cd7",
+  "size": 511622,
   "name": {
     "zh": "翻译",
     "en": "Translate"
@@ -39,10 +39,10 @@
     "program": "WinShunTranslate.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-15T10:33:55Z",
+  "releaseDate": "2026-12-17T00:29:36Z",
   "dateAdded": "2026-10-23T09:12:43Z",
   "notes": {
-    "zh": "dict 能查中文词典（离线：拼音、英文释义、量词，#731）；tr 翻一个单词时多一行“查词典”；下载词库时搜索框不收起；给翻译设的快捷键会带上选中的文字（#725，后两项需要 Win顺 0.96.0）。权限不变。",
-    "en": "New: dict looks up Chinese words offline (pinyin, English meanings, measure words, #731); a row under a one-word translation opens the dictionary; the box stays open while a dictionary downloads; the Translate hotkey takes the selected text (#725; the last two need WinShun 0.96.0). Same permissions."
+    "zh": "配合鼠标手势 2.12.0：划词翻译一个词或短语时，译文下面带上词典的读音和释义（#731，需要 Win顺 0.97.0，词库要先在 dict 里下载）。权限不变。",
+    "en": "With Mouse gestures 2.12.0: a translated word or short phrase comes with the dictionary's reading and meanings (#731, needs WinShun 0.97.0 and the dictionary downloaded under dict). Same permissions."
   }
 }

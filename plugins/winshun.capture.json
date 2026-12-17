@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.87",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.87/winshun.capture-1.1.87.wsplugin",
-  "sha256": "9480037cc06bc35d99b7f310fb6d11dfeea63d1bc97f9d76dc64d1af44b34c04",
-  "size": 12007931,
+  "version": "1.1.88",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.88/winshun.capture-1.1.88.wsplugin",
+  "sha256": "d76d2f74db3fee93e98443f0a45144c3044a88bd75cfd5287590c26adb8dfffb",
+  "size": 11901542,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-15T10:33:38Z",
+  "releaseDate": "2026-12-17T00:29:06Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图设置里多了“截图时响快门声”（默认关，#727）；快捷键能录 Ctrl+] 这类标点键。权限不变。",
-    "en": "New: a shutter sound when a screenshot is taken (#727, off by default), and shortcut keys can be marks such as Ctrl+]. Same permissions."
+    "zh": "拉框选区域时按住空格，可以整个移动选框；松开空格接着调大小。权限不变。",
+    "en": "New: hold Space while drawing an area to move the whole box; let go of Space to go on sizing it. Same permissions."
   }
 }
