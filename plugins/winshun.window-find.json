@@ -1,0 +1,47 @@
+{
+  "id": "winshun.window-find",
+  "repo": "LingCore/WinShun-plugins",
+  "autoUpdate": false,
+  "categories": [
+    "windows",
+    "search"
+  ],
+  "version": "1.0.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.window-find-v1.0.0/winshun.window-find-1.0.0.wsplugin",
+  "sha256": "7b679787f25af9210626057f219e3367083c86a0e0501b6f752126627cc2dfc5",
+  "size": 347252,
+  "name": {
+    "zh": "窗内定位",
+    "en": "Find in window",
+    "ru": "Поиск в окне"
+  },
+  "description": {
+    "zh": "在经典列表和树形控件里直接打拼音定位条目，或按 Win+Alt+F 用拼音搜索任意活动窗口的按钮、标签页、列表项、开关与输入框，实时高亮框选目标并一键定位或操作",
+    "en": "Type directly in classic list and tree controls to locate items, or press Win+Alt+F in any window to search its tabs, buttons, list items, switches and inputs with a live accent highlight",
+    "ru": "Набирайте текст прямо в классических списках и деревьях для быстрого перехода или нажмите Win+Alt+F в любом окне для поиска вкладок, кнопок, пунктов, переключателей и полей с живой подсветкой"
+  },
+  "author": "LingCore",
+  "license": "MIT",
+  "homepage": "https://github.com/LingCore/WinShun",
+  "keywords": [
+    "窗内",
+    "定位",
+    "wf",
+    "окно"
+  ],
+  "permissions": [
+    "ui",
+    "elevated"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "WinShunWindowFind.exe"
+  },
+  "minWinShun": "0.46.0",
+  "releaseDate": "2026-12-17T10:12:49Z",
+  "dateAdded": "2026-12-17T10:13:08Z",
+  "notes": {
+    "zh": "- 经典列表与树形控件中直接打拼音或关键词定位条目\n- 按 Win+Alt+F 拼音搜索当前活动窗口内的按钮、标签页、列表项与开关，并实时高亮框选",
+    "en": "- 经典列表与树形控件中直接打拼音或关键词定位条目\n- 按 Win+Alt+F 拼音搜索当前活动窗口内的按钮、标签页、列表项与开关，并实时高亮框选"
+  }
+}
