@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.91",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.91/winshun.capture-1.1.91.wsplugin",
-  "sha256": "270547633045b5fef7db11e30b9cb16e9bb420038d4326460c86e3e4a3b2a8ea",
-  "size": 11916118,
+  "version": "1.1.92",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.92/winshun.capture-1.1.92.wsplugin",
+  "sha256": "3375dfa4948effac7e7380535343d6eff5bbe896b3225019565b051dc862cb8e",
+  "size": 11917360,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-17T11:08:22Z",
+  "releaseDate": "2026-12-17T13:07:06Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图识别蓝框升级速度感知与落点预测节奏：光标高速扫屏时暂不跟随路过的杂项元素乱跳，减速停在目标上时一条沉稳顺滑的阻尼曲线直达落点，慢速细看依然即时跟手。权限不变。",
-    "en": "Velocity-aware, predictive hover outline rhythm: stays calm during fast pointer sweeps, glides directly onto your target as the pointer slows down, and stays instant during deliberate browsing. Same permissions."
+    "zh": "修复带框线表格识别合并窄相邻单元格（#765）；剪贴板被远程控制等软件短暂占用时自动等待重试并记录占用进程（#768）；微调截图悬停框落点响应节奏；并在设置与提示中明确贴图快捷键同样支持直接贴复制的图片文件（#766）。权限不变。",
+    "en": "Fixed ruled table OCR merging narrow adjacent cells (#765); wait out transient clipboard locks and log blocking processes (#768); refined hover outline landing rhythm; clarified that the pin shortcut also pins copied image files (#766). Same permissions."
   }
 }

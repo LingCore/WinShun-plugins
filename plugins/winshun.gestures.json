@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.12.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.0/winshun.gestures-2.12.0.wsplugin",
-  "sha256": "c19f6d8e9ae76ffc05ba4b9b1744546110b02f13da970d002882f8270d315a00",
-  "size": 1719841,
+  "version": "2.12.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.1/winshun.gestures-2.12.1.wsplugin",
+  "sha256": "90b2b5d5a2cba9e3d1ccd7a4abac2ef5b54fe78d72b91ba00790a942139496d3",
+  "size": 1720582,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-17T00:29:13Z",
+  "releaseDate": "2026-12-17T13:07:11Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "轨迹和文字提示分成两个开关（#747）；画 V 和倒过来的 V，开口大一点也认得；窗口没铺满时，屏幕边滚轮会滚你正在用的窗口（#745）；开着“仅使用划词工具条”时，不起作用的设置页会写明（#744）；划词翻译单词时带上词典释义（#731，需要 Win顺 0.97.0 和翻译 2.12.0）。权限不变。",
-    "en": "New: the trail and the text hints are two switches (#747); a V, or one upside down, is recognized when drawn wider; the wheel at a screen edge scrolls the window in use when only the desktop is under it (#745); settings pages that do nothing while only the selection toolbar is on say so (#744); dictionary lines under a translated word (#731, needs WinShun 0.97.0 and Translate 2.12.0). Same permissions."
+    "zh": "剪贴板被远程控制等软件短暂占用时自动等待重试并记录占用进程（#768）。权限不变。",
+    "en": "Wait out transient clipboard locks from remote-control tools and log blocking processes (#768). Same permissions."
   }
 }
