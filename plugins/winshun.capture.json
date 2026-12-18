@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.92",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.92/winshun.capture-1.1.92.wsplugin",
-  "sha256": "3375dfa4948effac7e7380535343d6eff5bbe896b3225019565b051dc862cb8e",
-  "size": 11917360,
+  "version": "1.1.93",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.93/winshun.capture-1.1.93.wsplugin",
+  "sha256": "19fab54760bda29894665f319e8fa8c0db196300bb64325e197ce87ebdd7b801",
+  "size": 11936110,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-17T13:07:06Z",
+  "releaseDate": "2026-12-18T05:06:12Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "修复带框线表格识别合并窄相邻单元格（#765）；剪贴板被远程控制等软件短暂占用时自动等待重试并记录占用进程（#768）；微调截图悬停框落点响应节奏；并在设置与提示中明确贴图快捷键同样支持直接贴复制的图片文件（#766）。权限不变。",
-    "en": "Fixed ruled table OCR merging narrow adjacent cells (#765); wait out transient clipboard locks and log blocking processes (#768); refined hover outline landing rhythm; clarified that the pin shortcut also pins copied image files (#766). Same permissions."
+    "zh": "截图设置新增自定义文件命名格式（支持日期、尺寸、当前程序占位符、一键标签插入与实时预览，#778）；选区外按住 Shift 悬停预览并点击连续并入相邻界面元素（#776）；截图工具条与 Ctrl+M 支持单次临时切换光标显隐（含 HDR .jxr 同步，#758）；修复快捷键提示延迟重置警告。权限不变。",
+    "en": "Added custom screenshot filename templates with date/size/app placeholders, insert chips and live preview (#778); Shift+click outside selection previews and merges consecutive sibling UI elements (#776); toolbar button & customizable Ctrl+M toggle captured cursor per shot including HDR .jxr (#758); guarded delayed CaptureKeyHints reset. Same permissions."
   }
 }

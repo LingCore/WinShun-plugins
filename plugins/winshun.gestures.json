@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.12.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.1/winshun.gestures-2.12.1.wsplugin",
-  "sha256": "90b2b5d5a2cba9e3d1ccd7a4abac2ef5b54fe78d72b91ba00790a942139496d3",
-  "size": 1720582,
+  "version": "2.12.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.2/winshun.gestures-2.12.2.wsplugin",
+  "sha256": "14a6bab2128adec463947152e5d368ceed1cdad3a84ee26842bbb897e9431735",
+  "size": 1731173,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-17T13:07:11Z",
+  "releaseDate": "2026-12-18T05:06:16Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "剪贴板被远程控制等软件短暂占用时自动等待重试并记录占用进程（#768）。权限不变。",
-    "en": "Wait out transient clipboard locks from remote-control tools and log blocking processes (#768). Same permissions."
+    "zh": "贴边滚轮与手势键+滚轮触发支持组合 Ctrl / Shift / Alt 修饰键，并屏蔽手势进行中新增的修饰键串触发（#769）。权限不变。",
+    "en": "Added Ctrl / Shift / Alt modifier support for edge-wheel and button+wheel gestures, masking newly pressed modifiers during an active sequence (#769). Same permissions."
   }
 }
