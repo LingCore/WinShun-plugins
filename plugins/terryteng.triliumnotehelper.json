@@ -5,17 +5,17 @@
   "categories": [
     "productivity"
   ],
-  "version": "1.0.1",
-  "url": "https://github.com/TerryTeng-TTG/winshun-triliumnotehelper/releases/download/v1.0.1/terryteng.triliumnotehelper-1.0.1.wsplugin",
-  "sha256": "c0b4ceb3fe22c0c76d032e1a62e2d50a9f80ad3a819de93b7ba5f888aea5b0f9",
-  "size": 72291,
+  "version": "1.1.0",
+  "url": "https://github.com/TerryTeng-TTG/winshun-triliumnotehelper/releases/download/v1.1.0/terryteng.triliumnotehelper-1.1.0.wsplugin",
+  "sha256": "93408f40aaa6e5c16704f1f4d06d96dccb969313b7e91faeb86530117a986994",
+  "size": 75519,
   "name": {
     "zh": "Trilium 笔记助手",
     "en": "Trilium Note Helper"
   },
   "description": {
-    "zh": "在 Win顺 中搜索 TriliumNext 笔记、在 Trilium 里打开、新建笔记、打开日记和往日记里追加记录。",
-    "en": "Search TriliumNext notes, open them in Trilium, create notes, open day notes and append to today's journal."
+    "zh": "在 Win顺 中打开 Trilium 主界面、搜索 TriliumNext 笔记、在 Trilium 里打开、新建笔记、打开日记和往日记里追加记录。",
+    "en": "Open the Trilium main window, search TriliumNext notes, open them in Trilium, create notes, open day notes and append to today's journal."
   },
   "author": "terryteng",
   "license": "MIT",
@@ -37,6 +37,6 @@
     "program": "powershell"
   },
   "minWinShun": "0.55.0",
-  "releaseDate": "2026-12-10T02:09:03Z",
+  "releaseDate": "2026-12-18T07:56:07Z",
   "dateAdded": "2026-12-08T07:46:56Z"
 }

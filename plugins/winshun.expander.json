@@ -5,10 +5,10 @@
   "categories": [
     "productivity"
   ],
-  "version": "1.1.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.expander-v1.1.0/winshun.expander-1.1.0.wsplugin",
-  "sha256": "033b702bbd857a22a04cc6d2e8919808c51155c960f0133820601763fff64fa3",
-  "size": 203557,
+  "version": "1.1.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.expander-v1.1.1/winshun.expander-1.1.1.wsplugin",
+  "sha256": "36b727960611097ad0e771a70435a1bb8e4659b1854a00b65cb407f53aa537e2",
+  "size": 203785,
   "name": {
     "zh": "缩写展开",
     "en": "Text expander"
@@ -32,10 +32,10 @@
     "program": "WinShunExpander.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-15T10:33:43Z",
+  "releaseDate": "2026-12-18T12:58:50Z",
   "dateAdded": "2026-11-19T15:08:45Z",
   "notes": {
-    "zh": "新开关“用空格触发时，不打出这个空格”（默认关，#726）：缩写加空格只得到内容。权限不变。",
-    "en": "New: Do not type the space that triggers an expansion (#726, off by default): an abbreviation and a space give only the text. Same permissions."
+    "zh": "跨线程保存与加载设置传回真实错误码，并将命中缩写时的 IME 状态查询超时收紧至 20 ms 且去除阻塞标志（#786）。权限不变。",
+    "en": "Propagated real cross-thread error codes and tightened IME status query timeout on abbreviation hits to 20 ms without SMTO_BLOCK (#786). Same permissions."
   }
 }
