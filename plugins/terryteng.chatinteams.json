@@ -1,0 +1,42 @@
+{
+  "id": "terryteng.chatinteams",
+  "repo": "TerryTeng-TTG/winshun-chatinteams",
+  "autoUpdate": true,
+  "categories": [
+    "productivity"
+  ],
+  "version": "1.0.0",
+  "url": "https://github.com/TerryTeng-TTG/winshun-chatinteams/releases/download/v1.0.0/terryteng.chatinteams-1.0.0.wsplugin",
+  "sha256": "f7b20c378b8e65abf27b0d44760bab3670c6eda4a28e6b236dd62109939ebb3e",
+  "size": 152728,
+  "name": {
+    "zh": "Teams 聊天",
+    "en": "Teams chats"
+  },
+  "description": {
+    "zh": "tm 名字：搜索新版 Teams 侧栏里的聊天、群聊和会议聊天（支持拼音和首字母），Enter 在 Teams 里打开；tm 名字 > 内容：把回复填进 Teams 的输入框，由你按发送",
+    "en": "tm <name>: find chats, group chats and meeting chats in the new Teams sidebar (pinyin and initials work too) and open one with Enter; tm <name> > <text>: put a reply into Teams' compose box for you to send"
+  },
+  "author": "terryteng",
+  "license": "MIT",
+  "homepage": "",
+  "keywords": [
+    "tm"
+  ],
+  "permissions": [
+    "processes",
+    "ui",
+    "notifications"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "powershell"
+  },
+  "minWinShun": "0.55.0",
+  "releaseDate": "2026-12-18T07:05:51Z",
+  "dateAdded": "2026-12-18T07:19:11Z",
+  "notes": {
+    "zh": "第一版：输入 tm 名字，搜索新版 Teams 侧栏里的聊天、群聊和会议聊天，回车在 Teams 里打开；中文聊天名可以打拼音或首字母（比如 zmjc 找到“周末聚餐群”）。tm 名字 > 内容 会打开这个聊天，把内容填进输入框，由你自己按发送，插件从不代发。见过的聊天按 chat id 记下来（不存消息内容），Teams 没开或聊天已经滚出侧栏也能直接打开。靠 UI 自动化操作 Teams 窗口，不需要账号授权，也不联网。",
+    "en": "First release: type tm <name> to find chats, group chats and meeting chats in the new Teams sidebar and press Enter to open one in Teams; Chinese chat names also match by pinyin or initials. tm <name> > <text> opens the chat and puts the text into the compose box for you to send yourself, as the plugin never sends anything. Chats seen before are remembered by chat id (no message text), so they open even when Teams is closed or they have scrolled out of the sidebar. It works through UI Automation on the Teams window, with no account permission and no network access."
+  }
+}
