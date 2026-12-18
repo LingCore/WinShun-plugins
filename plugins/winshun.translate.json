@@ -5,10 +5,10 @@
   "categories": [
     "ai"
   ],
-  "version": "2.12.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.12.0/winshun.translate-2.12.0.wsplugin",
-  "sha256": "e1aff78c67bc3c86f71dfa5406d694a1d9828464df2e1bcdc840338f5ba67cd7",
-  "size": 511622,
+  "version": "2.12.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.12.1/winshun.translate-2.12.1.wsplugin",
+  "sha256": "266483c796f8ef8b60b78f8d5cec4fad058a7f5906617b4dffe25f2a97eb3db3",
+  "size": 515847,
   "name": {
     "zh": "翻译",
     "en": "Translate"
@@ -39,10 +39,10 @@
     "program": "WinShunTranslate.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-17T00:29:36Z",
+  "releaseDate": "2026-12-18T12:59:11Z",
   "dateAdded": "2026-10-23T09:12:43Z",
   "notes": {
-    "zh": "配合鼠标手势 2.12.0：划词翻译一个词或短语时，译文下面带上词典的读音和释义（#731，需要 Win顺 0.97.0，词库要先在 dict 里下载）。权限不变。",
-    "en": "With Mouse gestures 2.12.0: a translated word or short phrase comes with the dictionary's reading and meanings (#731, needs WinShun 0.97.0 and the dictionary downloaded under dict). Same permissions."
+    "zh": "HTTP 客户端升级为受控手工重定向（限制最多 5 跳、禁止 HTTPS→HTTP 降级、跨源 GET/HEAD 剥离鉴权头以兼容词典与模型下载，非 GET/HEAD 仅允许同源 307/308），并校验 https://、CRLF 与不区分大小写的 localhost（#786）。权限不变。",
+    "en": "Upgraded HTTP client to controlled manual redirects (max 5 hops, block HTTPS-to-HTTP downgrade, strip auth headers on cross-origin GET/HEAD for dictionary/model downloads, allow 307/308 only same-origin for non-GET/HEAD) and validated https://, CRLF and case-insensitive localhost (#786). Same permissions."
   }
 }

@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.3.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.cloudbackup-v1.3.1/winshun.cloudbackup-1.3.1.wsplugin",
-  "sha256": "49bb527ebf0e0080e69ce219b699239f530216f58f799e282bc4dcc819667da4",
-  "size": 286227,
+  "version": "1.3.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.cloudbackup-v1.3.2/winshun.cloudbackup-1.3.2.wsplugin",
+  "sha256": "67edafa188d9f4bac617b65cc044e6e9267190897ec8441c79493ee782089d79",
+  "size": 292195,
   "name": {
     "zh": "云备份",
     "en": "Cloud Backup"
@@ -35,10 +35,10 @@
     "program": "WinShunCloudBackup.exe"
   },
   "minWinShun": "0.54.0",
-  "releaseDate": "2026-12-12T04:19:51Z",
+  "releaseDate": "2026-12-18T12:58:47Z",
   "dateAdded": "2026-11-13T01:34:30Z",
   "notes": {
-    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
-    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
+    "zh": "HTTP 客户端升级为受控手工重定向（限制最多 5 跳、禁止 HTTPS→HTTP 降级、跨源 GET/HEAD 剥离鉴权头以兼容 AList 302 下载，非 GET/HEAD 仅允许同源 307/308），并校验 https://、CRLF 与不区分大小写的 localhost（#786）。权限不变。",
+    "en": "Upgraded HTTP client to controlled manual redirects (max 5 hops, block HTTPS-to-HTTP downgrade, strip auth headers on cross-origin GET/HEAD for AList 302, allow 307/308 only same-origin for non-GET/HEAD) and validated https://, CRLF and case-insensitive localhost (#786). Same permissions."
   }
 }

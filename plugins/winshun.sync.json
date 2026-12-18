@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.0.4",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.sync-v1.0.4/winshun.sync-1.0.4.wsplugin",
-  "sha256": "a3c15dbbb44b1d1d0a3a04f33992b7f7e5455f584d4c52639f3043fc20a924d3",
-  "size": 416061,
+  "version": "1.0.5",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.sync-v1.0.5/winshun.sync-1.0.5.wsplugin",
+  "sha256": "70889dff341e5ec87fc0e840ddb3e09492049fe5ba6e3716d378bef8b130bf76",
+  "size": 416285,
   "name": {
     "zh": "剪贴板同步",
     "en": "Clipboard sync"
@@ -37,10 +37,10 @@
     "program": "WinShunSync.exe"
   },
   "minWinShun": "0.42.0",
-  "releaseDate": "2026-12-12T14:34:20Z",
+  "releaseDate": "2026-12-18T12:59:07Z",
   "dateAdded": "2026-11-20T07:25:21Z",
   "notes": {
-    "zh": "随 Win顺 0.89.0 的共用代码重新编译，功能不变。无需新增权限。",
-    "en": "Rebuilt with WinShun 0.89.0’s shared code; nothing changes in use. No new permissions."
+    "zh": "文件字节数汇总改用防溢出饱和加法，且历史缓存淘汰跳过正在拉取中的任务（#786）。权限不变。",
+    "en": "Used saturating addition for transfer byte totals and skipped active Pulling tasks during eviction (#786). Same permissions."
   }
 }
