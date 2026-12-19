@@ -1,0 +1,44 @@
+{
+  "id": "ll.demostration",
+  "repo": "flyfeia/winshun-demostration",
+  "autoUpdate": true,
+  "review": "unreviewed-native",
+  "categories": [
+    "windows",
+    "productivity"
+  ],
+  "version": "1.0.0",
+  "url": "https://github.com/flyfeia/winshun-demostration/releases/download/v1.0.0/ll.demostration-1.0.0.wsplugin",
+  "sha256": "33f82b8b63d5e6e19017dc7c3062fe555c00c07b848d92127d4f36ac6e650325",
+  "size": 349840,
+  "name": {
+    "zh": "桌面演示",
+    "en": "Desktop presentation"
+  },
+  "description": {
+    "zh": "在真实桌面上直接画框、箭头、文字和激光指示，依赖官方“截图与录屏”插件",
+    "en": "Draw rectangles, arrows and text over the live desktop, with a laser pointer; requires the official Screenshot and recording plugin"
+  },
+  "author": "flyfeia",
+  "license": "MIT",
+  "homepage": "https://github.com/flyfeia/winshun-demostration",
+  "keywords": [
+    "draw",
+    "演示",
+    "demostration"
+  ],
+  "permissions": [
+    "winshun:open"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "ll.demostration.exe"
+  },
+  "minWinShun": "0.85.0",
+  "releaseDate": "2026-12-19T15:33:41Z",
+  "dateAdded": "2026-12-19T15:34:43Z",
+  "notes": {
+    "zh": "在真实桌面上直接画框、箭头、文字和激光指示，依赖官方“截图与录屏”插件。\n\n最低 Win顺 0.85.0。本包是社区未审核原生插件，安装和每次更新均需用户确认。\n\n源码提交：80bcadeefdc5cd91a7b1d1d1fe3955cf114e8684。构建方式见仓库 README。",
+    "en": "Draw rectangles, arrows and text over the live desktop, with a laser pointer. Requires the official Screenshot and recording plugin.\n\nThis is an unreviewed community native plugin. Source commit: 80bcadeefdc5cd91a7b1d1d1fe3955cf114e8684. Build instructions are in the repository README."
+  }
+}
