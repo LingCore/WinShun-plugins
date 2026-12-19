@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.95",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.95/winshun.capture-1.1.95.wsplugin",
-  "sha256": "6f857fd132c1e354d3d88f7a2f6132578005fc364be5926d99ed08f9cbc53201",
-  "size": 12013458,
+  "version": "1.1.96",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.96/winshun.capture-1.1.96.wsplugin",
+  "sha256": "50f8372a2330f32ddf869918098baf01cf36ea26c5f2c4247d8e3e4e1b332f1c",
+  "size": 12029104,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-19T06:36:01Z",
+  "releaseDate": "2026-12-19T10:08:59Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "修复截图闲置两分钟后再开长截图就崩溃、长截图超过两分钟漏掉后面内容（#791）；崩溃后截图热键 1 秒就恢复（需 Win顺 0.99.10）；工具条的同类按钮可以合在一起，默认不合，在截图设置 › 工具条里打开（#790）；识别文字时宽的图片改成原图在上、文字在下（#779）；按住 Shift 加元素时工具条和尺寸框自动让开，拿着画图工具也能加（#776）；选区框线至少 2 像素（#592）；公式嵌套太深时提示，不再崩溃；设置和贴图的文件被别的程序占用时不再丢失。权限不变。",
-    "en": "Fixed a crash in a long screenshot started two minutes or more after the last capture, and the missing end of one longer than that (#791). Similar toolbar buttons can share one place, off by default, under the capture settings › Toolbar (#790). A wide picture stands over the words read from it (#779). The toolbar and the size box get out of the way of an element to add with Shift, which works with a drawing tool in hand too (#776). The line round the selection is at least 2 pixels (#592). A formula nested too deep is refused instead of ending the plugin, and settings and pins are no longer lost when another program holds their file. Same permissions."
+    "zh": "画、挪或拉大矩形、椭圆、聚光灯、文字和序号时，靠近别的标注就自动对齐，同一种还会变得一样大，细线标出对齐到了哪里；按住 Alt 不对齐，马赛克这类遮挡不会自动挪动。编辑图片时四角和四边有看得清的裁剪标记，拖边或角就能裁剪。权限不变。",
+    "en": "A rectangle, ellipse, spotlight, text or number being drawn, moved or resized holds to the edges of the others when it comes near, and takes the size of one of its own kind; thin lines show what it holds to, Alt lets go, and redactions never hold to anything. The picture being edited has crop marks at its corners and sides that can be seen: drag them to crop. Same permissions."
   }
 }
