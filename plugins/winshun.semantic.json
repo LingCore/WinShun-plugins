@@ -6,10 +6,10 @@
     "search",
     "ai"
   ],
-  "version": "1.3.6",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.semantic-v1.3.6/winshun.semantic-1.3.6.wsplugin",
-  "sha256": "4426ad29e570409ab82ee3fcb63ab895830c7ab4a06ab305d758114acb0c57d6",
-  "size": 344267,
+  "version": "1.3.7",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.semantic-v1.3.7/winshun.semantic-1.3.7.wsplugin",
+  "sha256": "aebaba21c80a50a1459e0bbf6e32e94ecbaf1006646b0b8cac272462549a599d",
+  "size": 345231,
   "name": {
     "zh": "按意思找",
     "en": "Search by meaning"
@@ -34,10 +34,10 @@
     "program": "WinShunSemantic.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-18T12:59:03Z",
+  "releaseDate": "2026-12-19T06:36:09Z",
   "dateAdded": "2026-11-01T08:10:33Z",
   "notes": {
-    "zh": "同步主程序支持原生 .rtf 文档按意思索引与检索。权限不变。",
-    "en": "Added native .rtf document support for semantic indexing and search. Same permissions."
+    "zh": "索引文件一时被别的程序占用时不再整个重建；数据文件夹打不开时 10 分钟后再试，不用等一天。权限不变。",
+    "en": "The index is no longer built anew when another program holds its file for a moment, and a data folder that does not open is tried again after 10 minutes instead of a day. Same permissions."
   }
 }

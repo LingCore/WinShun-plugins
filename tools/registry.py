@@ -59,7 +59,7 @@ OFFICIAL_NATIVE = {
         "llama/ggml-cpu-sse42.dll",
         "llama/ggml-cpu-x64.dll",
         "llama/ggml-cpu-zen4.dll",
-        "llama/ggml-vulkan.dll",
+        "llama/gpu/ggml-vulkan.dll",
         "llama/ggml.dll",
         "llama/libomp.dll",
         "llama/llama-common.dll",

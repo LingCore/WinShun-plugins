@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.94",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.94/winshun.capture-1.1.94.wsplugin",
-  "sha256": "8cdc8941d6074af3f1eb636690630fe5c86cb94b24ff8c81dd26bba5f6c65949",
-  "size": 11961322,
+  "version": "1.1.95",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.95/winshun.capture-1.1.95.wsplugin",
+  "sha256": "6f857fd132c1e354d3d88f7a2f6132578005fc364be5926d99ed08f9cbc53201",
+  "size": 12013458,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-18T12:58:43Z",
+  "releaseDate": "2026-12-19T06:36:01Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "箭头样式栏新增渐宽箭头（支持直线、折线、曲线与空心轮廓，#783）；曲线模式支持单击逐点画 S 形/U 形实时平滑曲线（#785）；框选、调选区边角及画矩形/椭圆/箭头/直线/打码/聚光灯/序号或拖控制柄/裁剪时按住空格可保持大小整体移动；修复保存建目录与错误码、HDR 原子写盘、长截图定时面板、贴图版本号、损坏 index.json 备份、重名序号上限、前 6 个快捷键冲突检测、晾衣绳暂存与录屏轮询/GIF 取消等 12 项问题（#786）。权限不变。",
-    "en": "Added tapered arrow style across straight, polyline, curved and hollow arrows (#783); click-to-bend smooth S/U-shaped multi-node spline curves (#785); hold Space while dragging selections, resize handles, annotations, control handles or editor crop edges to move without resizing; fixed 12 reliability issues covering save directory/error reporting, HDR atomic writes, long-capture panel cancel, pin version bump, corrupt index.json backup, filename overflow, hotkey conflict checks, clothesline staging, and recorder/GIF cancellation (#786). Same permissions."
+    "zh": "修复截图闲置两分钟后再开长截图就崩溃、长截图超过两分钟漏掉后面内容（#791）；崩溃后截图热键 1 秒就恢复（需 Win顺 0.99.10）；工具条的同类按钮可以合在一起，默认不合，在截图设置 › 工具条里打开（#790）；识别文字时宽的图片改成原图在上、文字在下（#779）；按住 Shift 加元素时工具条和尺寸框自动让开，拿着画图工具也能加（#776）；选区框线至少 2 像素（#592）；公式嵌套太深时提示，不再崩溃；设置和贴图的文件被别的程序占用时不再丢失。权限不变。",
+    "en": "Fixed a crash in a long screenshot started two minutes or more after the last capture, and the missing end of one longer than that (#791). Similar toolbar buttons can share one place, off by default, under the capture settings › Toolbar (#790). A wide picture stands over the words read from it (#779). The toolbar and the size box get out of the way of an element to add with Shift, which works with a drawing tool in hand too (#776). The line round the selection is at least 2 pixels (#592). A formula nested too deep is refused instead of ending the plugin, and settings and pins are no longer lost when another program holds their file. Same permissions."
   }
 }

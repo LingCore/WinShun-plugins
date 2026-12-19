@@ -5,10 +5,10 @@
   "categories": [
     "developer"
   ],
-  "version": "1.0.27",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.27/winshun.devtools-1.0.27.wsplugin",
-  "sha256": "a3996299b22671c6baf7afcb9e99e66fcd3eb36693c749661a20222796ff78d1",
-  "size": 1114117,
+  "version": "1.0.28",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.28/winshun.devtools-1.0.28.wsplugin",
+  "sha256": "07fe50e5ccd9e4f83bac1495ba5930a5926e11f939ba678769f03af82b5aa5aa",
+  "size": 1119996,
   "name": {
     "en": "Developer tools",
     "zh": "开发工具"
@@ -33,11 +33,11 @@
     "mode": "resident",
     "program": "WinShunDevTools.exe"
   },
-  "minWinShun": "0.94.0",
-  "releaseDate": "2026-12-14T06:25:42Z",
+  "minWinShun": "0.99.10",
+  "releaseDate": "2026-12-19T06:36:12Z",
   "dateAdded": "2026-11-18T10:12:26Z",
   "notes": {
-    "zh": "关掉 JSON 窗口约 10 分钟后插件退出，少占内存，下次用时自动启动（上次的文字不再保留）。需要先把 Win顺 更新到 0.94.0。权限不变。",
-    "en": "The plugin exits about 10 minutes after its window is closed to save memory and starts again when used (the last text is not kept). Needs WinShun 0.94.0. Same permissions."
+    "zh": "窗口最大化时关掉再打开，仍是最大化，也能还原。权限不变。",
+    "en": "A window closed while maximized opens maximized again and can be restored. Same permissions."
   }
 }

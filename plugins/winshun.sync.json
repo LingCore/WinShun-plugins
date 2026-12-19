@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.0.5",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.sync-v1.0.5/winshun.sync-1.0.5.wsplugin",
-  "sha256": "70889dff341e5ec87fc0e840ddb3e09492049fe5ba6e3716d378bef8b130bf76",
-  "size": 416285,
+  "version": "1.0.6",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.sync-v1.0.6/winshun.sync-1.0.6.wsplugin",
+  "sha256": "4c16d0e6fb713a8f7a090c8285994a6fe55b233891cc38104af5445b9da956d0",
+  "size": 419566,
   "name": {
     "zh": "剪贴板同步",
     "en": "Clipboard sync"
@@ -37,10 +37,10 @@
     "program": "WinShunSync.exe"
   },
   "minWinShun": "0.42.0",
-  "releaseDate": "2026-12-18T12:59:07Z",
+  "releaseDate": "2026-12-19T06:36:06Z",
   "dateAdded": "2026-11-20T07:25:21Z",
   "notes": {
-    "zh": "文件字节数汇总改用防溢出饱和加法，且历史缓存淘汰跳过正在拉取中的任务（#786）。权限不变。",
-    "en": "Used saturating addition for transfer byte totals and skipped active Pulling tasks during eviction (#786). Same permissions."
+    "zh": "身份文件一时被别的程序占用时不再退出同步组；清理旧文件时遇到被删掉的文件夹不再崩溃。权限不变。",
+    "en": "This PC no longer leaves its group when another program holds the identity file for a moment, and clearing old received files survives a folder that is gone meanwhile. Same permissions."
   }
 }

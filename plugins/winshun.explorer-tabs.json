@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "1.3.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.explorer-tabs-v1.3.1/winshun.explorer-tabs-1.3.1.wsplugin",
-  "sha256": "b945e5c5e3967d361a24a45722d2313eec41eea25e27815e0ec24532bd66c66d",
-  "size": 311586,
+  "version": "1.3.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.explorer-tabs-v1.3.2/winshun.explorer-tabs-1.3.2.wsplugin",
+  "sha256": "df7a6cf039abee3d0e371c6d732761876f2c8b92e9dfd0f874adb0953750857f",
+  "size": 318208,
   "name": {
     "en": "Explorer tabs",
     "zh": "资源管理器标签页"
@@ -32,11 +32,11 @@
     "mode": "resident",
     "program": "WinShunExplorerTabs.exe"
   },
-  "minWinShun": "0.88.0",
-  "releaseDate": "2026-12-12T04:20:00Z",
+  "minWinShun": "0.99.10",
+  "releaseDate": "2026-12-19T06:36:15Z",
   "dateAdded": "2026-11-04T03:02:24Z",
   "notes": {
-    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
-    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
+    "zh": "万一崩溃，会在日志里记下出错的位置，方便查原因。权限不变。",
+    "en": "Should it crash, the log now says where, so the cause can be found. Same permissions."
   }
 }

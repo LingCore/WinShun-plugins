@@ -6,10 +6,10 @@
     "files",
     "developer"
   ],
-  "version": "1.1.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.1.1/winshun.models-1.1.1.wsplugin",
-  "sha256": "3e48bb3f63037f89e34e51cab33d77efdf65e0b44ca3977d30ebe4605a02721a",
-  "size": 1299496,
+  "version": "1.1.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.1.2/winshun.models-1.1.2.wsplugin",
+  "sha256": "77d570b6d112a8254f9757816d859353d6671828b27a008e03cfaeb8878b9335",
+  "size": 1303660,
   "name": {
     "en": "Model preview",
     "zh": "模型预览"
@@ -35,11 +35,11 @@
     "mode": "resident",
     "program": "WinShunModels.exe"
   },
-  "minWinShun": "0.94.0",
-  "releaseDate": "2026-12-14T06:25:46Z",
+  "minWinShun": "0.99.10",
+  "releaseDate": "2026-12-19T06:36:15Z",
   "dateAdded": "2026-12-11T08:07:37Z",
   "notes": {
-    "zh": "关掉模型窗口约 10 分钟后插件退出，少占内存，下次用时自动启动。需要先把 Win顺 更新到 0.94.0。权限不变。",
-    "en": "The plugin exits about 10 minutes after its window is closed to save memory and starts again when used. Needs WinShun 0.94.0. Same permissions."
+    "zh": "窗口最大化时关掉再打开，仍是最大化，也能还原。权限不变。",
+    "en": "A window closed while maximized opens maximized again and can be restored. Same permissions."
   }
 }

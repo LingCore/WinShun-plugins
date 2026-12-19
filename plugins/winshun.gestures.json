@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.12.3",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.3/winshun.gestures-2.12.3.wsplugin",
-  "sha256": "d8de4634b5ecc1c428a144ef335ff3c6b5ee3707232a0fce3ea92826668ab2ae",
-  "size": 1732751,
+  "version": "2.12.4",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.4/winshun.gestures-2.12.4.wsplugin",
+  "sha256": "1c707b64f654c0b0264910a83a146fe7ebe1178db7182eba07c603cf95fedadc",
+  "size": 1737840,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-18T12:58:55Z",
+  "releaseDate": "2026-12-19T06:35:59Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "插件退出前等待所有后台动作线程结束，避免关闭时发生生命周期竞争（#786）。权限不变。",
-    "en": "Wait for all background worker threads to finish before exiting to prevent shutdown lifecycle races (#786). Same permissions."
+    "zh": "按住手势键停一会儿再滚滚轮也能触发，不用先滑一下（#769）；手势设置窗口最大化时关掉再打开不再跑到左上角。权限不变。",
+    "en": "The wheel still counts when you pause after pressing the gesture button (#769). The settings window closed while maximized opens maximized again instead of in the top-left corner. Same permissions."
   }
 }

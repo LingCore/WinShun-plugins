@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.0.14",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localsend-v1.0.14/winshun.localsend-1.0.14.wsplugin",
-  "sha256": "6e1b9fc3010a0fe194cff33f46d2ff5200b8a8327a7b10a78370895ddf8b3a19",
-  "size": 479873,
+  "version": "1.0.15",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localsend-v1.0.15/winshun.localsend-1.0.15.wsplugin",
+  "sha256": "240df0c937c3f557a7f63b98b3bba3409cb80b35361a8434410ea998f7415179",
+  "size": 486581,
   "name": {
     "zh": "局域网传输",
     "en": "LAN transfer"
@@ -36,10 +36,10 @@
     "program": "WinShunLocalSend.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-18T12:58:59Z",
+  "releaseDate": "2026-12-19T06:36:04Z",
   "dateAdded": "2026-11-01T08:10:31Z",
   "notes": {
-    "zh": "为 TLS 读缓冲增加 256 KiB 上限保护，防止异常报文导致缓冲无限增长（#786）。权限不变。",
-    "en": "Added a 256 KiB cap to the TLS read buffer to guard against unbounded growth on malformed streams (#786). Same permissions."
+    "zh": "身份文件一时被别的程序占用时不再换成新身份，别的设备仍认得这台电脑。权限不变。",
+    "en": "An identity file held by another program for a moment is no longer replaced: other devices still know this PC. Same permissions."
   }
 }

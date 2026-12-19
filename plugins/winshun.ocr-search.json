@@ -6,10 +6,10 @@
     "search",
     "images"
   ],
-  "version": "1.0.52",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.52/winshun.ocr-search-1.0.52.wsplugin",
-  "sha256": "2c62c56e3fbbbb4e5dbfc42e378f31113d55190dfdc8e35912e674c2877ee5fa",
-  "size": 1449444,
+  "version": "1.0.53",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.53/winshun.ocr-search-1.0.53.wsplugin",
+  "sha256": "bc7291496497478133b961fe99990802e1c11c3e13ab8a8c248c38f031dea5fa",
+  "size": 1451822,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.98.2",
-  "releaseDate": "2026-12-17T13:07:15Z",
+  "minWinShun": "0.99.10",
+  "releaseDate": "2026-12-19T06:36:10Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "同步 Win顺 0.98.2 共享的表格 OCR 修复：修复带框线表格识别合并窄相邻单元格（#765），需先更新 Win顺 到 0.98.2。权限不变。",
-    "en": "Includes WinShun 0.98.2's ruled table OCR fix for narrow adjacent cells (#765); update WinShun to 0.98.2 first. Same permissions."
+    "zh": "窗口最大化时关掉再打开，仍是最大化，也能还原。权限不变。",
+    "en": "A window closed while maximized opens maximized again and can be restored. Same permissions."
   }
 }
