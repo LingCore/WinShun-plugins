@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.12.4",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.4/winshun.gestures-2.12.4.wsplugin",
-  "sha256": "1c707b64f654c0b0264910a83a146fe7ebe1178db7182eba07c603cf95fedadc",
-  "size": 1737840,
+  "version": "2.12.5",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.5/winshun.gestures-2.12.5.wsplugin",
+  "sha256": "aa2f0d2ec8cb6d4e9baf1df36929cdb48c513e5dd6c4bb6b87c8ab4362ebf547",
+  "size": 1786979,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-19T06:35:59Z",
+  "releaseDate": "2026-12-20T08:45:00Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "按住手势键停一会儿再滚滚轮也能触发，不用先滑一下（#769）；手势设置窗口最大化时关掉再打开不再跑到左上角。权限不变。",
-    "en": "The wheel still counts when you pause after pressing the gesture button (#769). The settings window closed while maximized opens maximized again instead of in the top-left corner. Same permissions."
+    "zh": "选中文字动作新增“大写金额”（按需在划词工具条、手势或快捷键里添加），将数字金额按财务规范转为人民币大写并复制、在鼠标旁提示结果；手势编辑器窗口字体加载提速。权限不变。",
+    "en": "Added an opt-in 大写金额 text action (for the selection bar, gestures or shortcuts) that converts numeric amounts to Chinese financial uppercase RMB, copies the result and shows it by the pointer; faster UI font loading in the gesture editor. Same permissions."
   }
 }

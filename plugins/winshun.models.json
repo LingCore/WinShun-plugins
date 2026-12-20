@@ -6,10 +6,10 @@
     "files",
     "developer"
   ],
-  "version": "1.1.2",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.1.2/winshun.models-1.1.2.wsplugin",
-  "sha256": "77d570b6d112a8254f9757816d859353d6671828b27a008e03cfaeb8878b9335",
-  "size": 1303660,
+  "version": "1.1.3",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.1.3/winshun.models-1.1.3.wsplugin",
+  "sha256": "1d37ddf07ac7a7e927734941bccd1401a569c4796068f6407113178b961bca5c",
+  "size": 1346821,
   "name": {
     "en": "Model preview",
     "zh": "模型预览"
@@ -35,11 +35,11 @@
     "mode": "resident",
     "program": "WinShunModels.exe"
   },
-  "minWinShun": "0.99.10",
-  "releaseDate": "2026-12-19T06:36:15Z",
+  "minWinShun": "0.99.12",
+  "releaseDate": "2026-12-20T08:45:21Z",
   "dateAdded": "2026-12-11T08:07:37Z",
   "notes": {
-    "zh": "窗口最大化时关掉再打开，仍是最大化，也能还原。权限不变。",
-    "en": "A window closed while maximized opens maximized again and can be restored. Same permissions."
+    "zh": "随 Win顺 0.99.12 同步更新窗口字体加载方式，粗体字不再逐个打开系统字体文件，打开窗口更快。权限不变。",
+    "en": "Updated with WinShun 0.99.12 so bold text no longer opens every installed font, speeding up window startup. Same permissions."
   }
 }

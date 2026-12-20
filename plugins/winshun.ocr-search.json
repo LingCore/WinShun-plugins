@@ -6,10 +6,10 @@
     "search",
     "images"
   ],
-  "version": "1.0.53",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.53/winshun.ocr-search-1.0.53.wsplugin",
-  "sha256": "bc7291496497478133b961fe99990802e1c11c3e13ab8a8c248c38f031dea5fa",
-  "size": 1451822,
+  "version": "1.0.54",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.54/winshun.ocr-search-1.0.54.wsplugin",
+  "sha256": "5857173a892c79f49bb2641e1a67d4a8c3b7fcb8b326cd26bbd0c2315f6cc928",
+  "size": 1494805,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.99.10",
-  "releaseDate": "2026-12-19T06:36:10Z",
+  "minWinShun": "0.99.12",
+  "releaseDate": "2026-12-20T08:45:32Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "窗口最大化时关掉再打开，仍是最大化，也能还原。权限不变。",
-    "en": "A window closed while maximized opens maximized again and can be restored. Same permissions."
+    "zh": "随 Win顺 0.99.12 同步更新窗口字体加载方式，粗体字不再逐个打开系统字体文件，打开窗口更快。权限不变。",
+    "en": "Updated with WinShun 0.99.12 so bold text no longer opens every installed font, speeding up window startup. Same permissions."
   }
 }

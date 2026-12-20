@@ -5,10 +5,10 @@
   "categories": [
     "developer"
   ],
-  "version": "1.0.28",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.28/winshun.devtools-1.0.28.wsplugin",
-  "sha256": "07fe50e5ccd9e4f83bac1495ba5930a5926e11f939ba678769f03af82b5aa5aa",
-  "size": 1119996,
+  "version": "1.0.29",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.29/winshun.devtools-1.0.29.wsplugin",
+  "sha256": "4bf3c2f206a09e159bfb6f0c662bc6572c5307674e6df745c40394704005b1da",
+  "size": 1163357,
   "name": {
     "en": "Developer tools",
     "zh": "开发工具"
@@ -33,11 +33,11 @@
     "mode": "resident",
     "program": "WinShunDevTools.exe"
   },
-  "minWinShun": "0.99.10",
-  "releaseDate": "2026-12-19T06:36:12Z",
+  "minWinShun": "0.99.12",
+  "releaseDate": "2026-12-20T08:45:10Z",
   "dateAdded": "2026-11-18T10:12:26Z",
   "notes": {
-    "zh": "窗口最大化时关掉再打开，仍是最大化，也能还原。权限不变。",
-    "en": "A window closed while maximized opens maximized again and can be restored. Same permissions."
+    "zh": "随 Win顺 0.99.12 同步更新窗口字体加载方式，粗体字不再逐个打开系统字体文件，打开窗口更快。权限不变。",
+    "en": "Updated with WinShun 0.99.12 so bold text no longer opens every installed font, speeding up window startup. Same permissions."
   }
 }
