@@ -5,10 +5,10 @@
   "categories": [
     "developer"
   ],
-  "version": "1.0.29",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.29/winshun.devtools-1.0.29.wsplugin",
-  "sha256": "4bf3c2f206a09e159bfb6f0c662bc6572c5307674e6df745c40394704005b1da",
-  "size": 1163357,
+  "version": "1.0.30",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.30/winshun.devtools-1.0.30.wsplugin",
+  "sha256": "8b1b890b79d2d6f2cfa35617d716fe364dbbe1f9fbef878b95b1583ca4dcb8f1",
+  "size": 1164398,
   "name": {
     "en": "Developer tools",
     "zh": "开发工具"
@@ -33,11 +33,11 @@
     "mode": "resident",
     "program": "WinShunDevTools.exe"
   },
-  "minWinShun": "0.99.12",
-  "releaseDate": "2026-12-20T08:45:10Z",
+  "minWinShun": "0.99.13",
+  "releaseDate": "2026-12-20T11:36:03Z",
   "dateAdded": "2026-11-18T10:12:26Z",
   "notes": {
-    "zh": "随 Win顺 0.99.12 同步更新窗口字体加载方式，粗体字不再逐个打开系统字体文件，打开窗口更快。权限不变。",
-    "en": "Updated with WinShun 0.99.12 so bold text no longer opens every installed font, speeding up window startup. Same permissions."
+    "zh": "随 Win顺 0.99.13 同步更新窗口代码：圣诞、春节完整主题和立体风格下，窗口改变大小时长出的部分不再闪一下冷灰色。权限不变。",
+    "en": "Updated with WinShun 0.99.13's window code: in the full Christmas and Spring Festival themes and the tactile style, the part a window grows by no longer flashes grey. Same permissions."
   }
 }

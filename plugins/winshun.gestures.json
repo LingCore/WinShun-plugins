@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.12.5",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.5/winshun.gestures-2.12.5.wsplugin",
-  "sha256": "aa2f0d2ec8cb6d4e9baf1df36929cdb48c513e5dd6c4bb6b87c8ab4362ebf547",
-  "size": 1786979,
+  "version": "2.12.6",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.6/winshun.gestures-2.12.6.wsplugin",
+  "sha256": "77d9d41b22cae0562e818e16cafd858a8651fc61fc719f50ac8b421380ddff13",
+  "size": 1788678,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-20T08:45:00Z",
+  "releaseDate": "2026-12-20T11:35:56Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "选中文字动作新增“大写金额”（按需在划词工具条、手势或快捷键里添加），将数字金额按财务规范转为人民币大写并复制、在鼠标旁提示结果；手势编辑器窗口字体加载提速。权限不变。",
-    "en": "Added an opt-in 大写金额 text action (for the selection bar, gestures or shortcuts) that converts numeric amounts to Chinese financial uppercase RMB, copies the result and shows it by the pointer; faster UI font loading in the gesture editor. Same permissions."
+    "zh": "随 Win顺 0.99.13 同步更新窗口代码：圣诞、春节完整主题和立体风格下，窗口改变大小时长出的部分不再闪一下冷灰色。权限不变。",
+    "en": "Updated with WinShun 0.99.13's window code: in the full Christmas and Spring Festival themes and the tactile style, the part a window grows by no longer flashes grey. Same permissions."
   }
 }

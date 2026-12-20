@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.97",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.97/winshun.capture-1.1.97.wsplugin",
-  "sha256": "9bae8014f804cc3d3bb729bcda91227977823c29e4311ae9bcfc9012081d07d5",
-  "size": 12102583,
+  "version": "1.1.98",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.98/winshun.capture-1.1.98.wsplugin",
+  "sha256": "fc8ece0fd4593e3b4c86b710a8f25676084073e326f5310dfe42e82833f6507b",
+  "size": 12111497,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-20T08:44:49Z",
+  "releaseDate": "2026-12-20T11:35:49Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "画笔、箭头、直线和矩形/椭圆的淡色填充支持调节透明度（10%–100%，#793）；截图工具条支持在设置 › 工具条里开启“默认收起第二行”，需要时点末尾箭头展开（#796）；长截图工具条新增“改选区”按钮，原“完成”按钮改名为“编辑”更清楚标出裁剪和打码入口（#794）；闲置后保留轻量显卡驱动占位设备以降低再次截图的首帧延迟，窗口字体加载提速。权限不变。",
-    "en": "Added opacity control (10–100%) for pen, arrow, line and rectangle/ellipse light fills (#793). Added an optional Collapse second row by default switch under capture settings › Toolbar (#796). Long screenshots now have a Reselect button and label the editor button Edit (#794). Keeps the graphics driver loaded between captures to cut first-frame wake-up latency, and speeds up UI font loading. Same permissions."
+    "zh": "工具条上的“二维码”按钮只在选区里有二维码时出现：选好区域自动认码，斜的、小的码也能认出来，按 Q 照常能读；鼠标停在工具条上时按钮不增不减，不会点错。截图结束后不再留着整屏的画面，少占内存。节日主题下窗口改变大小不再闪灰。权限不变。",
+    "en": "The toolbar has its QR button only when the selected area holds a code: the area is checked by itself, turned and small codes are found too, and Q still reads them. The button never comes or goes while the pointer is on the toolbar. A finished capture no longer keeps the whole monitor's picture in memory. Windows no longer flash grey as they grow in the holiday themes. Same permissions."
   }
 }
