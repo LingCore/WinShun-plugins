@@ -1,0 +1,43 @@
+{
+  "id": "winshun.mic-feedback",
+  "repo": "LingCore/WinShun-plugins",
+  "autoUpdate": false,
+  "categories": [
+    "system",
+    "windows"
+  ],
+  "version": "1.0.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.mic-feedback-v1.0.0/winshun.mic-feedback-1.0.0.wsplugin",
+  "sha256": "38ae81d7d774f2ddd348fde3b85e77f7ff256c7ae2bfff5709d508fabf62a2a3",
+  "size": 260841,
+  "name": {
+    "zh": "麦克风反馈",
+    "en": "Microphone feedback"
+  },
+  "description": {
+    "zh": "说话时在屏幕底部实时显示紧凑的本机麦克风波形条，并在左侧显示当前使用该麦克风的程序图标。仅反映本机麦克风信号，不录制、不上传，不代表任何应用已收到或理解语音",
+    "en": "Shows a compact live waveform at the bottom of the screen when local microphone input is detected, with the active app icon when identifiable. Local input only; never records or uploads audio, and does not prove any app received or understood speech"
+  },
+  "author": "LingCore",
+  "license": "MIT",
+  "homepage": "https://github.com/LingCore/WinShun",
+  "keywords": [
+    "麦",
+    "麦克风",
+    "mic"
+  ],
+  "permissions": [
+    "ui"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "WinShunMicFeedback.exe"
+  },
+  "minWinShun": "0.46.0",
+  "releaseDate": "2026-12-20T06:29:28Z",
+  "dateAdded": "2026-12-20T06:29:29Z",
+  "notes": {
+    "zh": "说话时在屏幕底部实时显示紧凑的本机麦克风输入波形，并通过本设备 Core Audio 会话在左侧显示当前使用该麦克风的程序图标（多程序同时使用时带数量角标，权限受限或无法识别时显示 ?）；采用 WASAPI 共享模式仅在本地计算音量电平，不录制、不上传，也不抢占其他应用。",
+    "en": "Shows a compact live waveform at the bottom of the screen on local microphone input, with the active app icon via per-device Core Audio sessions (multi-app count badge when several apps are active, explicit ? when restricted or unidentified). Uses WASAPI shared mode for local amplitude only; never records or uploads audio, and never preempts other apps."
+  }
+}
