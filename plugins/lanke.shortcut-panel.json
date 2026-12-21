@@ -2,10 +2,10 @@
   "id": "lanke.shortcut-panel",
   "repo": "lanke683/lanke.shortcut-panel",
   "autoUpdate": true,
-  "version": "1.0.3",
-  "url": "https://github.com/lanke683/lanke.shortcut-panel/releases/download/v1.0.3/lanke.shortcut-panel-1.0.3.wsplugin",
-  "sha256": "3aa1b0d13ffd1773a926659e565da13cdf121c8ef5b8c471bf8d9671bd4e9580",
-  "size": 615524,
+  "version": "1.0.4",
+  "url": "https://github.com/lanke683/lanke.shortcut-panel/releases/download/v1.0.4/lanke.shortcut-panel-1.0.4.wsplugin",
+  "sha256": "137ee07b2aba4a21b6221b4e9a5e2530d686fea50064c13b8c4b22f4d80c4767",
+  "size": 613649,
   "name": {
     "zh": "捷径面板",
     "en": "捷径面板"
@@ -20,7 +20,6 @@
   "permissions": [
     "files:write",
     "processes",
-    "clipboard:read",
     "clipboard:write",
     "ui",
     "winshun:open"
@@ -30,6 +29,6 @@
     "program": "python"
   },
   "minWinShun": "",
-  "releaseDate": "2026-12-21T15:35:53Z",
+  "releaseDate": "2026-12-21T16:44:46Z",
   "dateAdded": "2026-12-21T12:08:49Z"
 }
