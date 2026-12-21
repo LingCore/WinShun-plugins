@@ -7,17 +7,17 @@
     "search",
     "productivity"
   ],
-  "version": "0.1.1",
-  "url": "https://github.com/tabortao/winshun-note-search/releases/download/v0.1.1/tabortao.note-search-0.1.1.wsplugin",
-  "sha256": "6d750ea9e0b72608c7293320731bfc767b9a4220452ee76904e1620205f56c83",
-  "size": 310455,
+  "version": "0.5.1",
+  "url": "https://github.com/tabortao/winshun-note-search/releases/download/v0.5.1/tabortao.note-search-0.5.1.wsplugin",
+  "sha256": "4c4546d69cfc400b2f6625659dc39461d486cacaca41486100a9385c3f6a37d4",
+  "size": 377509,
   "name": {
     "zh": "笔记搜索",
     "en": "Note search"
   },
   "description": {
-    "zh": "输入 bjss / biji / notes + 关键词，同时搜思源笔记、Obsidian 和 Dinox，结果合并成一个列表，Enter 在对应软件里打开",
-    "en": "Search SiYuan, Obsidian and Dinox at once with bjss / biji / notes + words; the hits are merged into one list, Enter opens it in its own app"
+    "zh": "输入 bjss / biji / notes + 关键词，同时搜思源笔记、Obsidian、Dinox、ArcMD、Win顺搜索范围里的本地文件内容和 Memos；结果里直接展示文件内容片段与位置，合并成一个列表，Enter 在对应软件里打开",
+    "en": "Search SiYuan, Obsidian, Dinox, ArcMD, local file contents from your WinShun search scope and Memos at once with bjss / biji / notes + words; file hits show their content snippet and location in one merged list, Enter opens in its app"
   },
   "author": "tabortao",
   "license": "MIT",
@@ -38,10 +38,10 @@
     "program": "note-search.exe"
   },
   "minWinShun": "0.25.0",
-  "releaseDate": "2026-12-14T00:53:59Z",
+  "releaseDate": "2026-12-21T04:43:34Z",
   "dateAdded": "2026-12-13T11:54:20Z",
   "notes": {
-    "zh": "# 笔记搜索 0.1.1\n\n修了几个安全问题和一个界面上的小毛病，用法不变。\n\n- 思源 exe 的自动定位不再从 C: 试到 H: 去找安装目录，只查 `%LOCALAPPDATA%`、`%ProgramFiles%`、`PATH` 和系统卸载登记里的路径；插着 U 盘也不会误跑那里的 exe。\n- 从本机 `conf/conf.json` 读到的 token 只发给本机内核；内核地址填的是另一台电脑时，要自己填那台的 token。\n- 思源和 Dinox 的命令行把搜索词放在 `--` 之后，`-卡片` 这种以减号开头的词不会再被当成选项。\n- 设置窗口标题下面的版本号现在跟插件版本是同一份，不会再显示旧版本。\n- 三个来源的连接缓存加了锁，设置窗口和搜索同时用时不再抢同一个缓存。\n\n- 源码标签：`v0.1.1`，提交 `9c72f1d27b0e0730ebec641e55dbf33302793194`\n- 构建：GitHub Actions（本仓库 `.github/workflows/release.yml`，windows-latest + MSVC + CMake + Ninja）\n- 构建记录：https://github.com/tabortao/winshun-note-search/actions/runs/49187915192\n- 本地等价构建：`build.bat`；离线测试 `--offline`\n- 包：`tabortao.note-search-0.1.1.wsplugin`，sha256 `6d750ea9e0b72608c7293320731bfc767b9a4220452ee76904e1620205f56c83`",
-    "en": "# Note search 0.1.1\n\nFixes a few safety issues and one stale label; usage is unchanged.\n\n- Finding the SiYuan executable no longer scans `C:` through `H:` for an install folder. It only looks at `%LOCALAPPDATA%`, `%ProgramFiles%`, `PATH`, and the uninstall entry's path, so a plugged-in drive cannot get its exe run by typing a keyword.\n- A token read from this machine's `conf/conf.json` is sent only to a local kernel. If the kernel address points at another computer, its own token has to be typed in.\n- SiYuan and Dinox now get their query behind `--`, with the options first, so a word like `-cards` is no longer read as an option.\n- The version under the settings window title comes from the same place as the plugin version, so it cannot show an old number again.\n- The three connection caches are now locked: the settings window and a search can run at the same time without racing on them.\n## 源码与构建"
+    "zh": "# 笔记搜索 0.5.1\n\n设置窗口改为页签分段，打开就能看完。\n\n- 页签：**当前生效、思源笔记、Obsidian、Dinox、ArcMD、文件内容、Memos、通用、测试连接**；窗口高度从 1020 精简到 660。\n- 「当前生效」默认只展示简单摘要（哪些来源开着、哪些关了、搜索方式）；点「详情」ℹ 图标才展开各来源实际用到的地址、命令行与仓库，再点「收起」隐藏。\n- 点底部「测试连接」会自动切到「测试连接」页签显示结果。\n- 切换页签不会丢掉其他页签里还没保存的修改。\n- 其余功能与用法不变。\n\n## 源码与构建\n\n- 源码标签：`v0.5.1`，提交 `e74a732f9c273c464aec2ed267e860a059601509`\n- 构建：GitHub Actions（本仓库 `.github/workflows/release.yml`，windows-latest + MSVC + CMake + Ninja）\n- 构建记录：https://github.com/tabortao/winshun-note-search/actions/runs/50729967750\n- 本地等价构建：`build.bat`；离线测试 `--offline`\n- 包：`tabortao.note-search-0.5.1.wsplugin`，sha256 `4c4546d69cfc400b2f6625659dc39461d486cacaca41486100a9385c3f6a37d4`",
+    "en": "# Note search 0.5.1\n\nThe settings window is no longer one long page — it is split into tabs.\n\n- Tabs: **当前生效, 思源笔记, Obsidian, Dinox, ArcMD, 文件内容, Memos, 通用, 测试连接**; the window height drops from 1020 to 660.\n- \"当前生效\" shows only a short summary (which sources are on/off and how search works); click the \"详情\" ℹ icon button to reveal the actual addresses, CLI paths and vaults, and \"收起\" to hide them again.\n- Clicking \"测试连接\" in the footer switches to the test tab with the results.\n- Switching tabs keeps unsaved edits made in other tabs.\n- Everything else works as before."
   }
 }
