@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.98",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.98/winshun.capture-1.1.98.wsplugin",
-  "sha256": "fc8ece0fd4593e3b4c86b710a8f25676084073e326f5310dfe42e82833f6507b",
-  "size": 12111497,
+  "version": "1.1.99",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.99/winshun.capture-1.1.99.wsplugin",
+  "sha256": "c8d7c25496f2c708b1f2c60a1ebade8884e3b55323cd129eb34cb673ec8e019c",
+  "size": 12120982,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-20T11:35:49Z",
+  "releaseDate": "2026-12-21T03:34:44Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "工具条上的“二维码”按钮只在选区里有二维码时出现：选好区域自动认码，斜的、小的码也能认出来，按 Q 照常能读；鼠标停在工具条上时按钮不增不减，不会点错。截图结束后不再留着整屏的画面，少占内存。节日主题下窗口改变大小不再闪灰。权限不变。",
-    "en": "The toolbar has its QR button only when the selected area holds a code: the area is checked by itself, turned and small codes are found too, and Q still reads them. The button never comes or goes while the pointer is on the toolbar. A finished capture no longer keeps the whole monitor's picture in memory. Windows no longer flash grey as they grow in the holiday themes. Same permissions."
+    "zh": "长截图滚过头时，往回滚到想要的结尾，点控制条提示旁的“截到这里”就去掉多出来的那段；鼠标停在按钮上时，长图预览先把要去掉的部分压暗。贴图的右键菜单里多了“透明度”（100%–20%，按住 Ctrl 滚滚轮微调出来的数值也列在里面）。还没框选时，鼠标中键、侧键也会对鼠标下框着的窗口执行设好的动作，和按 Enter 一样。圣诞、春节主题下，窗口变高变矮时角上的图片不再跟着变。权限不变。",
+    "en": "Scrolled too far in a long screenshot? Scroll back to where it should end and click Cut here beside the panel's hint to drop the extra; with the pointer on it the preview darkens what goes. A pin's menu has Opacity (100–20 %; a value fine-tuned with Ctrl and the wheel is listed too). Before an area is selected, the middle and side buttons act on the window the pointer frames, as Enter does. In the Christmas and Spring Festival themes the corner pictures no longer change as a window grows. Same permissions."
   }
 }

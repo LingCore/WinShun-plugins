@@ -6,10 +6,10 @@
     "search",
     "images"
   ],
-  "version": "1.0.55",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.55/winshun.ocr-search-1.0.55.wsplugin",
-  "sha256": "7de17d3dc0f3b00e262268af98d7ebf8f97918abfd71b99ca98cf868504d3fd4",
-  "size": 1495947,
+  "version": "1.0.56",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.56/winshun.ocr-search-1.0.56.wsplugin",
+  "sha256": "f1860e11982f416f77dd1fd79a2926a5ce977ab313bf5c4bc02181919ad2d2ce",
+  "size": 1496661,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.99.13",
-  "releaseDate": "2026-12-20T11:36:17Z",
+  "minWinShun": "0.99.15",
+  "releaseDate": "2026-12-21T03:35:09Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "随 Win顺 0.99.13 同步更新窗口代码：圣诞、春节完整主题和立体风格下，窗口改变大小时长出的部分不再闪一下冷灰色。权限不变。",
-    "en": "Updated with WinShun 0.99.13's window code: in the full Christmas and Spring Festival themes and the tactile style, the part a window grows by no longer flashes grey. Same permissions."
+    "zh": "随 Win顺 0.99.15 同步更新窗口代码：圣诞、春节主题下，窗口变高变矮时左上角和右上角的图片不再跟着变大变小、变浓变淡。权限不变。",
+    "en": "Updated with WinShun 0.99.15's window code: in the Christmas and Spring Festival themes, the pictures in the top corners no longer resize or fade as a window grows. Same permissions."
   }
 }

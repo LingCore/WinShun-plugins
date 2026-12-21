@@ -6,10 +6,10 @@
     "files",
     "developer"
   ],
-  "version": "1.1.4",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.1.4/winshun.models-1.1.4.wsplugin",
-  "sha256": "aa10a90d3e435d1cd94b8f9e3f33bddc7ba68d7692c9b5c6f97aaa3824aaee75",
-  "size": 1348469,
+  "version": "1.1.5",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.1.5/winshun.models-1.1.5.wsplugin",
+  "sha256": "95ef11252be3189cf434414526a9fcf739706b49ff5099ed8936d881a8cccb95",
+  "size": 1349238,
   "name": {
     "en": "Model preview",
     "zh": "模型预览"
@@ -35,11 +35,11 @@
     "mode": "resident",
     "program": "WinShunModels.exe"
   },
-  "minWinShun": "0.99.13",
-  "releaseDate": "2026-12-20T11:36:10Z",
+  "minWinShun": "0.99.15",
+  "releaseDate": "2026-12-21T03:35:03Z",
   "dateAdded": "2026-12-11T08:07:37Z",
   "notes": {
-    "zh": "随 Win顺 0.99.13 同步更新窗口代码：圣诞、春节完整主题和立体风格下，窗口改变大小时长出的部分不再闪一下冷灰色。权限不变。",
-    "en": "Updated with WinShun 0.99.13's window code: in the full Christmas and Spring Festival themes and the tactile style, the part a window grows by no longer flashes grey. Same permissions."
+    "zh": "随 Win顺 0.99.15 同步更新窗口代码：圣诞、春节主题下，窗口变高变矮时左上角和右上角的图片不再跟着变大变小、变浓变淡。权限不变。",
+    "en": "Updated with WinShun 0.99.15's window code: in the Christmas and Spring Festival themes, the pictures in the top corners no longer resize or fade as a window grows. Same permissions."
   }
 }

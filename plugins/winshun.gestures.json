@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.12.6",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.6/winshun.gestures-2.12.6.wsplugin",
-  "sha256": "77d9d41b22cae0562e818e16cafd858a8651fc61fc719f50ac8b421380ddff13",
-  "size": 1788678,
+  "version": "2.12.7",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.7/winshun.gestures-2.12.7.wsplugin",
+  "sha256": "d21c9bdb4de476babb242fa751f526e9afef418cec4a994922f8818c269d8632",
+  "size": 1789275,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-20T11:35:56Z",
+  "releaseDate": "2026-12-21T03:34:50Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "随 Win顺 0.99.13 同步更新窗口代码：圣诞、春节完整主题和立体风格下，窗口改变大小时长出的部分不再闪一下冷灰色。权限不变。",
-    "en": "Updated with WinShun 0.99.13's window code: in the full Christmas and Spring Festival themes and the tactile style, the part a window grows by no longer flashes grey. Same permissions."
+    "zh": "随 Win顺 0.99.15 同步更新窗口代码：圣诞、春节主题下，窗口变高变矮时左上角和右上角的图片不再跟着变大变小、变浓变淡。权限不变。",
+    "en": "Updated with WinShun 0.99.15's window code: in the Christmas and Spring Festival themes, the pictures in the top corners no longer resize or fade as a window grows. Same permissions."
   }
 }
