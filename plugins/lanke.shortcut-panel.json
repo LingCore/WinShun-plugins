@@ -1,0 +1,35 @@
+{
+  "id": "lanke.shortcut-panel",
+  "repo": "lanke683/lanke.shortcut-panel",
+  "autoUpdate": true,
+  "version": "1.0.0",
+  "url": "https://github.com/lanke683/lanke.shortcut-panel/releases/download/v1.0.0/lanke.shortcut-panel-1.0.0.wsplugin",
+  "sha256": "2320b4a9f5a221e0a3c3341756c08f86752b1e9cfe83f060c8826b2eb31eb4bd",
+  "size": 635288,
+  "name": {
+    "zh": "捷径面板",
+    "en": "捷径面板"
+  },
+  "description": "图标磁贴启动器：单击直接打开程序/文件夹/网址或系统文件；右键运行命令 / 执行脚本 / 添加网址搜索 / 添加收藏夹，文件直接拖入，支持贴边隐藏。随 Win顺 启动。",
+  "author": "lanke683",
+  "license": "MIT",
+  "homepage": "",
+  "keywords": [
+    "捷径"
+  ],
+  "permissions": [
+    "files:write",
+    "processes",
+    "clipboard:read",
+    "clipboard:write",
+    "ui",
+    "winshun:open"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "python"
+  },
+  "minWinShun": "",
+  "releaseDate": "2026-12-21T11:47:03Z",
+  "dateAdded": "2026-12-21T11:47:48Z"
+}
