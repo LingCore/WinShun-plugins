@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.12.7",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.7/winshun.gestures-2.12.7.wsplugin",
-  "sha256": "d21c9bdb4de476babb242fa751f526e9afef418cec4a994922f8818c269d8632",
-  "size": 1789275,
+  "version": "2.12.8",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.8/winshun.gestures-2.12.8.wsplugin",
+  "sha256": "8083cef71e6e0842b4f2ed9f78e1d5f49f7f13add3bea1942a05a0209aa67e27",
+  "size": 1789464,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-21T03:34:50Z",
+  "releaseDate": "2026-12-21T12:11:30Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "随 Win顺 0.99.15 同步更新窗口代码：圣诞、春节主题下，窗口变高变矮时左上角和右上角的图片不再跟着变大变小、变浓变淡。权限不变。",
-    "en": "Updated with WinShun 0.99.15's window code: in the Christmas and Spring Festival themes, the pictures in the top corners no longer resize or fade as a window grows. Same permissions."
+    "zh": "手势设置的页面不再随鼠标拖动而滚动（滚轮、触摸板和滚动条照常），拖动规则时页面不会跟着走。权限不变。",
+    "en": "The gesture settings no longer scroll by a mouse drag (the wheel, the touchpad and the scroll bar still do), so the page stays put while you drag a rule. Same permissions."
   }
 }

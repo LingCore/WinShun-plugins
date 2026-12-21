@@ -5,17 +5,17 @@
   "categories": [
     "images"
   ],
-  "version": "1.1.99",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.1.99/winshun.capture-1.1.99.wsplugin",
-  "sha256": "c8d7c25496f2c708b1f2c60a1ebade8884e3b55323cd129eb34cb673ec8e019c",
-  "size": 12120982,
+  "version": "1.2.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.2.0/winshun.capture-1.2.0.wsplugin",
+  "sha256": "e950b1153933f1dd0e23e7aff4f8eed7f2cd48d1591e92eda75d4ab14b19ce31",
+  "size": 12208568,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
   },
   "description": {
-    "zh": "截图、标注、贴图、长截图、识别文字、录屏和演示白板",
-    "en": "Screenshots, annotations, pins, long screenshots, text recognition, screen recording and a presentation whiteboard"
+    "zh": "截图、标注、贴图、长截图、拼图、识别文字、录屏和演示白板",
+    "en": "Screenshots, annotations, pins, long screenshots, collages, text recognition, screen recording and a presentation whiteboard"
   },
   "author": "LingCore",
   "license": "MIT",
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-21T03:34:44Z",
+  "releaseDate": "2026-12-21T12:11:25Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "长截图滚过头时，往回滚到想要的结尾，点控制条提示旁的“截到这里”就去掉多出来的那段；鼠标停在按钮上时，长图预览先把要去掉的部分压暗。贴图的右键菜单里多了“透明度”（100%–20%，按住 Ctrl 滚滚轮微调出来的数值也列在里面）。还没框选时，鼠标中键、侧键也会对鼠标下框着的窗口执行设好的动作，和按 Enter 一样。圣诞、春节主题下，窗口变高变矮时角上的图片不再跟着变。权限不变。",
-    "en": "Scrolled too far in a long screenshot? Scroll back to where it should end and click Cut here beside the panel's hint to drop the extra; with the pointer on it the preview darkens what goes. A pin's menu has Opacity (100–20 %; a value fine-tuned with Ctrl and the wheel is listed too). Before an area is selected, the middle and side buttons act on the window the pointer frames, as Enter does. In the Christmas and Spring Festival themes the corner pictures no longer change as a window grows. Same permissions."
+    "zh": "新增拼图：截图时按 Alt+D 或点工具条第二行的“加入拼图”，几张截图、贴图拼成一张图，竖着排或横着排，对齐、图片之间和四周的留白、背景（白色、浅灰、黑色、透明）都能调，再复制、保存、另存为、贴图或编辑；贴图、晾衣绳上的图和编辑窗口也能加入，图片文件可以拖进来或粘贴，剪贴板不动。长截图控制条上多了“另存为…”；没设保存文件夹时按保存键也会问存到哪；取消或没存成时，长图在编辑窗口里打开，不会丢。截图设置 › 工具条里把按钮拖到另一行，页面不再跟着滚。权限不变。",
+    "en": "New: Collage. Press Alt+D in a capture, or Add to collage in the toolbar's second row, to lay several screenshots and pins out as one picture, down or across, with the alignment, the space between and around them and a white, light grey, black or clear background you choose, then copy, save, save as, pin or edit it; pins, clothesline pictures and the editing window add theirs too, picture files can be dropped in or pasted, and the clipboard is left alone. The long screenshot's strip has Save as…; with no save folder chosen the save key asks where; cancelled or not written, the picture opens in the editing window instead of being lost. Dragging a button to the other row in the screenshot settings' Toolbar no longer scrolls the page. Same permissions."
   }
 }
