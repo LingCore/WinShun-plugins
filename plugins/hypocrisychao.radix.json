@@ -1,0 +1,41 @@
+{
+  "id": "hypocrisychao.radix",
+  "repo": "HypocrisyChao/winshun-radix",
+  "autoUpdate": true,
+  "categories": [
+    "developer",
+    "productivity"
+  ],
+  "version": "1.1.0",
+  "url": "https://github.com/HypocrisyChao/winshun-radix/releases/download/v1.1.0/hypocrisychao.radix-1.1.0.wsplugin",
+  "sha256": "178a2acba19161ce2f380f3ee2f70d87e375ff8f79995de65cd01c85ba0f04ba",
+  "size": 15033,
+  "name": {
+    "zh": "进制转换",
+    "en": "Radix Converter"
+  },
+  "description": {
+    "zh": "离线整数转换 · BIN / OCT / DEC / HEX",
+    "en": "Convert integers offline between binary, octal, decimal and hexadecimal."
+  },
+  "author": "HypocrisyChao",
+  "license": "MIT",
+  "homepage": "",
+  "keywords": [
+    "jz"
+  ],
+  "permissions": [
+    "clipboard:write"
+  ],
+  "runtime": {
+    "mode": "once",
+    "program": "python"
+  },
+  "minWinShun": "",
+  "releaseDate": "2026-12-22T08:47:05Z",
+  "dateAdded": "2026-12-22T08:47:08Z",
+  "notes": {
+    "zh": "输入 jz 选择进制，或直接输入 jz 255。离线转换整数，按 Enter 复制。需要 Python 3.8+。Built with WinShun-plugins tools/build.py from 025a6d4.",
+    "en": "输入 jz 选择进制，或直接输入 jz 255。离线转换整数，按 Enter 复制。需要 Python 3.8+。Built with WinShun-plugins tools/build.py from 025a6d4."
+  }
+}
