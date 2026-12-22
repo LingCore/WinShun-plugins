@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.2.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.2.0/winshun.capture-1.2.0.wsplugin",
-  "sha256": "e950b1153933f1dd0e23e7aff4f8eed7f2cd48d1591e92eda75d4ab14b19ce31",
-  "size": 12208568,
+  "version": "1.3.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.3.0/winshun.capture-1.3.0.wsplugin",
+  "sha256": "df29b6ec12914699f4bdde73d0cebc6ff4a85101eae094a6219e537146f13bd7",
+  "size": 12252490,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-21T12:11:25Z",
+  "releaseDate": "2026-12-22T05:10:28Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "新增拼图：截图时按 Alt+D 或点工具条第二行的“加入拼图”，几张截图、贴图拼成一张图，竖着排或横着排，对齐、图片之间和四周的留白、背景（白色、浅灰、黑色、透明）都能调，再复制、保存、另存为、贴图或编辑；贴图、晾衣绳上的图和编辑窗口也能加入，图片文件可以拖进来或粘贴，剪贴板不动。长截图控制条上多了“另存为…”；没设保存文件夹时按保存键也会问存到哪；取消或没存成时，长图在编辑窗口里打开，不会丢。截图设置 › 工具条里把按钮拖到另一行，页面不再跟着滚。权限不变。",
-    "en": "New: Collage. Press Alt+D in a capture, or Add to collage in the toolbar's second row, to lay several screenshots and pins out as one picture, down or across, with the alignment, the space between and around them and a white, light grey, black or clear background you choose, then copy, save, save as, pin or edit it; pins, clothesline pictures and the editing window add theirs too, picture files can be dropped in or pasted, and the clipboard is left alone. The long screenshot's strip has Save as…; with no save folder chosen the save key asks where; cancelled or not written, the picture opens in the editing window instead of being lost. Dragging a button to the other row in the screenshot settings' Toolbar no longer scrolls the page. Same permissions."
+    "zh": "新增水印：文字工具的样式栏里点“水印”，写上字就斜着铺满整张图，字号、颜色、透明度、倾斜和间距都能调，写过的字会记住。箭头多了“双向”，直线、折线、曲线都能用。打码里的“模糊”真的糊开，看得出颜色和形状、认不出字，强度可以拖动；智能打码仍整块盖住。贴图右键菜单里多了“隐藏”和“隐藏其他”，托盘菜单里可以再显示。公式识别窗口显示将要复制的内容。已经复制、取消或改了选区时，后台找打码内容的识别马上停下。权限不变。",
+    "en": "New: Watermark, in the text tool's style bar, covers the whole picture with your words at a slant; size, colour, opacity, slant and spacing are yours to set, and the words are remembered. Double puts a head at both ends of an arrow, straight, bent or curved. Blur in Redact really blurs: colours and shapes stay, words cannot be read, with a strength you can drag; smart redaction still covers completely. A pin's menu has Hide and Hide the others, and the tray menu shows them again. The formula window shows what will be copied. The background search for things to redact stops at once when you copy, cancel or change the area. Same permissions."
   }
 }

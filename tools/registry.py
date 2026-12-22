@@ -85,6 +85,7 @@ OFFICIAL_NATIVE = {
     "winshun.topmost": ("WinShunTopmost.exe", (), "topmost-plugin"),
     "winshun.translate": ("WinShunTranslate.exe", (), "translate-plugin"),
     "winshun.window-find": ("WinShunWindowFind.exe", (), "window-find-plugin"),
+    "winshun.otp": ("WinShunOtp.exe", (), "otp-plugin"),
 }
 
 def official_native(repo: str, plugin_id: str) -> bool:
