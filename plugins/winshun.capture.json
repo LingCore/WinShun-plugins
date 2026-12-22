@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.3.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.3.0/winshun.capture-1.3.0.wsplugin",
-  "sha256": "df29b6ec12914699f4bdde73d0cebc6ff4a85101eae094a6219e537146f13bd7",
-  "size": 12252490,
+  "version": "1.4.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.4.0/winshun.capture-1.4.0.wsplugin",
+  "sha256": "7e7ac774ab4859f67bfaf0dd879c868256d04a49d0934aafdc22370878d9f2d8",
+  "size": 12505290,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-22T05:10:28Z",
+  "releaseDate": "2026-12-22T11:38:59Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "新增水印：文字工具的样式栏里点“水印”，写上字就斜着铺满整张图，字号、颜色、透明度、倾斜和间距都能调，写过的字会记住。箭头多了“双向”，直线、折线、曲线都能用。打码里的“模糊”真的糊开，看得出颜色和形状、认不出字，强度可以拖动；智能打码仍整块盖住。贴图右键菜单里多了“隐藏”和“隐藏其他”，托盘菜单里可以再显示。公式识别窗口显示将要复制的内容。已经复制、取消或改了选区时，后台找打码内容的识别马上停下。权限不变。",
-    "en": "New: Watermark, in the text tool's style bar, covers the whole picture with your words at a slant; size, colour, opacity, slant and spacing are yours to set, and the words are remembered. Double puts a head at both ends of an arrow, straight, bent or curved. Blur in Redact really blurs: colours and shapes stay, words cannot be read, with a strength you can drag; smart redaction still covers completely. A pin's menu has Hide and Hide the others, and the tray menu shows them again. The formula window shows what will be copied. The background search for things to redact stops at once when you copy, cancel or change the area. Same permissions."
+    "zh": "支持用 Win+Shift+S 打开 Win顺 截图（#820）：在截图设置 › 快捷键里录成 Win+Shift+S 并点“接管”，Win+S 照旧打开 Windows 搜索，不想用时点“还给 Windows”。截图保存格式可选 PNG、JPG 或小得多的 WebP，保存与另存为统一按所选格式执行（默认仍为 PNG）。选区边框粗细可选细、中、粗（#823），长截图与录屏同步，录屏边框在 100% 和 125% 缩放下不再细得看不清。晾衣绳在屏幕顶边任意位置都可唤出（靠两侧或角落先出小衣架），另一块屏幕全屏看视频时照样可用。贴图在黑色背景上增加柔和亮边（#821）；编辑贴图时可按住工具条旁或图片两侧空白处拖动。演示 / 白板快捷键挪到“快捷键”分类；截图 ? 提示补上 Ctrl+D 复制选中标注；修复管理员运行但账号不在管理员组时启动报退出码 109 的问题。权限不变。",
+    "en": "Win+Shift+S can now open WinShun's screenshot (#820): record it in Settings › Shortcuts and click Take over; Win+S still opens Windows search, and Give back to Windows undoes it. Screenshot file format offers PNG, JPG or the much smaller WebP for both Save and Save as (PNG stays the default). Selection frame thickness offers thin, medium or thick (#823) across screenshots, long screenshots and recordings, and a recording's frame is no longer a single faint pixel at 100% and 125% scaling. The clothesline answers anywhere along the top edge (with a small hanger towards the sides and corners) and still works while a film is in full screen on another monitor. Pins gain a soft light rim so they stand out on black (#821), and can be dragged while edited by the empty space beside the toolbar or picture. The presenter's shortcut moves into Shortcuts; the ? hints list Ctrl+D to duplicate the selected annotation; fixed exit code 109 when elevated under an account outside the Administrators group. Same permissions."
   }
 }
