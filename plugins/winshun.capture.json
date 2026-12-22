@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.4.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.4.0/winshun.capture-1.4.0.wsplugin",
-  "sha256": "7e7ac774ab4859f67bfaf0dd879c868256d04a49d0934aafdc22370878d9f2d8",
-  "size": 12505290,
+  "version": "1.4.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.4.1/winshun.capture-1.4.1.wsplugin",
+  "sha256": "25a2dc5b27aceff680d19807b85096b6d0859118531612b7e97ca61a0030e414",
+  "size": 12508662,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-22T11:38:59Z",
+  "releaseDate": "2026-12-22T14:06:59Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "支持用 Win+Shift+S 打开 Win顺 截图（#820）：在截图设置 › 快捷键里录成 Win+Shift+S 并点“接管”，Win+S 照旧打开 Windows 搜索，不想用时点“还给 Windows”。截图保存格式可选 PNG、JPG 或小得多的 WebP，保存与另存为统一按所选格式执行（默认仍为 PNG）。选区边框粗细可选细、中、粗（#823），长截图与录屏同步，录屏边框在 100% 和 125% 缩放下不再细得看不清。晾衣绳在屏幕顶边任意位置都可唤出（靠两侧或角落先出小衣架），另一块屏幕全屏看视频时照样可用。贴图在黑色背景上增加柔和亮边（#821）；编辑贴图时可按住工具条旁或图片两侧空白处拖动。演示 / 白板快捷键挪到“快捷键”分类；截图 ? 提示补上 Ctrl+D 复制选中标注；修复管理员运行但账号不在管理员组时启动报退出码 109 的问题。权限不变。",
-    "en": "Win+Shift+S can now open WinShun's screenshot (#820): record it in Settings › Shortcuts and click Take over; Win+S still opens Windows search, and Give back to Windows undoes it. Screenshot file format offers PNG, JPG or the much smaller WebP for both Save and Save as (PNG stays the default). Selection frame thickness offers thin, medium or thick (#823) across screenshots, long screenshots and recordings, and a recording's frame is no longer a single faint pixel at 100% and 125% scaling. The clothesline answers anywhere along the top edge (with a small hanger towards the sides and corners) and still works while a film is in full screen on another monitor. Pins gain a soft light rim so they stand out on black (#821), and can be dragged while edited by the empty space beside the toolbar or picture. The presenter's shortcut moves into Shortcuts; the ? hints list Ctrl+D to duplicate the selected annotation; fixed exit code 109 when elevated under an account outside the Administrators group. Same permissions."
+    "zh": "选区框、裁剪框和放大镜像素框改用四条实心边绘制，修复透明矩形加边框在部分显卡驱动或缩放下把刚选中的标注内部涂黑的问题（#824）。权限不变。",
+    "en": "Draws selection, crop and magnifier pixel outlines as four solid edges instead of hollow rectangles, fixing an issue where newly selected annotations could turn black on affected drivers or scaling factors (#824). Same permissions."
   }
 }
