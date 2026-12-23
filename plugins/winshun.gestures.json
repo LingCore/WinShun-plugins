@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.13.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.13.0/winshun.gestures-2.13.0.wsplugin",
-  "sha256": "d6ee9b8a32d2fbb7ff29333b6cbb2edec22c8439b2a54ac02df6f684f878d55c",
-  "size": 1840484,
+  "version": "2.13.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.13.1/winshun.gestures-2.13.1.wsplugin",
+  "sha256": "965807023bfe0ff36c835edc12c29716779ee21a69966122d95836fcfa06a02b",
+  "size": 1840556,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-23T04:39:08Z",
+  "releaseDate": "2026-12-23T06:41:16Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "鼠标手势 2.13.0（同步 Win顺 0.99.20，LingCore/WinShun@d2b54fc8）：「程序」页新增程序分组与单程序优先覆盖（#826）；「常规」页新增 3×3 九宫格拖动调整窗口大小并支持自定义移动/缩放的修饰键与鼠标键组合（#829）；恢复“运行命令”动作里的不显示窗口与管理员说明。",
-    "en": "鼠标手势 2.13.0（同步 Win顺 0.99.20，LingCore/WinShun@d2b54fc8）：「程序」页新增程序分组与单程序优先覆盖（#826）；「常规」页新增 3×3 九宫格拖动调整窗口大小并支持自定义移动/缩放的修饰键与鼠标键组合（#829）；恢复“运行命令”动作里的不显示窗口与管理员说明。"
+    "zh": "鼠标手势 2.13.1（同步 Win顺 0.99.21，LingCore/WinShun@e4c9c222）：补全手势画板 PadReader 重置录入状态时的属性变更通知，避免录制面板界面偶发不刷新。权限不变。",
+    "en": "Mouse gestures 2.13.1 (WinShun 0.99.21, LingCore/WinShun@e4c9c222): emits the missing Q_PROPERTY NOTIFY signal when PadReader resets recording state so the gesture pad UI stays in sync. Same permissions."
   }
 }

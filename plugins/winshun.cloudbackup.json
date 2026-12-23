@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.3.2",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.cloudbackup-v1.3.2/winshun.cloudbackup-1.3.2.wsplugin",
-  "sha256": "67edafa188d9f4bac617b65cc044e6e9267190897ec8441c79493ee782089d79",
-  "size": 292195,
+  "version": "1.4.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.cloudbackup-v1.4.0/winshun.cloudbackup-1.4.0.wsplugin",
+  "sha256": "acebdea9845278076ad54d2d65b1f72e3b1dfa517f99c9c0d376b74f5a167d5f",
+  "size": 333384,
   "name": {
     "zh": "云备份",
     "en": "Cloud Backup"
@@ -35,10 +35,10 @@
     "program": "WinShunCloudBackup.exe"
   },
   "minWinShun": "0.54.0",
-  "releaseDate": "2026-12-18T12:58:47Z",
+  "releaseDate": "2026-12-23T06:41:00Z",
   "dateAdded": "2026-11-13T01:34:30Z",
   "notes": {
-    "zh": "HTTP 客户端升级为受控手工重定向（限制最多 5 跳、禁止 HTTPS→HTTP 降级、跨源 GET/HEAD 剥离鉴权头以兼容 AList 302 下载，非 GET/HEAD 仅允许同源 307/308），并校验 https://、CRLF 与不区分大小写的 localhost（#786）。权限不变。",
-    "en": "Upgraded HTTP client to controlled manual redirects (max 5 hops, block HTTPS-to-HTTP downgrade, strip auth headers on cross-origin GET/HEAD for AList 302, allow 307/308 only same-origin for non-GET/HEAD) and validated https://, CRLF and case-insensitive localhost (#786). Same permissions."
+    "zh": "云备份 1.4.0（同步 Win顺 0.99.21，LingCore/WinShun@e4c9c222）：修复 WebDAV 测试连接假绿灯问题，测试连接现在会严格校验 multistatus XML、逐级创建目标目录并做 2 字节临时探针写入再删除测试（GitHub 同步校验私有仓库写入权限）；新增可选「WebDAV 备份目录」设置（坚果云 /dav/ 根目录默认落入 /dav/WinShun/），上传遇 404/409 自动补建目录并重试；支持 64 KB 分块流式上传与卡片实时进度条、Digest 认证回退及 429/502/503/504 退避重试，失败提示区分阶段与状态码并脱敏写入诊断日志。权限不变。",
+    "en": "Cloud Backup 1.4.0 (WinShun 0.99.21, LingCore/WinShun@e4c9c222): eliminates WebDAV false-positive connection tests by verifying multistatus XML, creating nested folders recursively, and running a 2-byte PUT+DELETE probe (GitHub checks private repository push permission); adds an optional WebDAV backup folder setting (Jianguoyun /dav/ defaults to /dav/WinShun/) with automatic folder creation on PUT 404/409; adds 64 KB chunked streaming uploads with live progress bars, Digest auth fallback, 429/5xx retry backoff, and stage-aware diagnostics. Same permissions."
   }
 }

@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.5.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.5.0/winshun.capture-1.5.0.wsplugin",
-  "sha256": "8267e2dcbabbce88d3888574559569ddda925bfa96e9e980a7f8a7bd7ddf25be",
-  "size": 12530688,
+  "version": "1.5.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.5.1/winshun.capture-1.5.1.wsplugin",
+  "sha256": "97eedbebdeb3faae27ba55b3e2ac0e07c55e7914858f9298133fd57cbb4d15f8",
+  "size": 12530931,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-23T04:39:08Z",
+  "releaseDate": "2026-12-23T06:41:08Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图与录屏 1.5.0（同步 Win顺 0.99.20，LingCore/WinShun@d2b54fc8）：长截图贴到屏幕时按可读尺寸和带滚动条的窗口打开，支持 Alt+滚轮上下滚、Shift+滚轮横滚、PageUp/PageDown/Home/End 翻页及四角调整视口大小；新增「贴图快捷键内容」三选一（全部、不贴文字、仅历史截图，#828）；修复部分全屏应用下截图时 Windows 任务栏重新置顶遮挡工具条（#834）。",
-    "en": "截图与录屏 1.5.0（同步 Win顺 0.99.20，LingCore/WinShun@d2b54fc8）：长截图贴到屏幕时按可读尺寸和带滚动条的窗口打开，支持 Alt+滚轮上下滚、Shift+滚轮横滚、PageUp/PageDown/Home/End 翻页及四角调整视口大小；新增「贴图快捷键内容」三选一（全部、不贴文字、仅历史截图，#828）；修复部分全屏应用下截图时 Windows 任务栏重新置顶遮挡工具条（#834）。"
+    "zh": "截图与录屏 1.5.1（同步 Win顺 0.99.21，LingCore/WinShun@e4c9c222）：修复截图工具条样式面板在部分场景下贴到屏幕左边缘未对齐工具条的回归问题（#834 回归）；补全截图编辑器窗口复用时的 OCR 可用状态与提示文案刷新，以及待处理识别任务的属性变更通知。权限不变。",
+    "en": "Screenshot and recording 1.5.1 (WinShun 0.99.21, LingCore/WinShun@e4c9c222): fixes the style panel sticking to the screen's left edge instead of aligning with the toolbar (#834 regression), and emits missing Q_PROPERTY NOTIFY signals for CaptureEditor (ocrAvailable, notice) and CaptureOcr. Same permissions."
   }
 }
