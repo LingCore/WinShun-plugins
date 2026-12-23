@@ -651,7 +651,7 @@ def source_files(folder: Path) -> list[Path]:
 
 
 def check_files(r: Result, folder: Path, packed: bool, native_binaries: tuple[str, ...] = (), unreviewed_native: bool = False) -> list[Path]:
-    max_file = registry.MAX_PACKAGE if native_binaries or unreviewed_native else MAX_FILE
+    max_file = registry.MAX_NATIVE_FILE if native_binaries else (registry.MAX_PACKAGE if unreviewed_native else MAX_FILE)
     max_total = registry.MAX_UNPACKED if native_binaries or unreviewed_native else MAX_TOTAL
     if packed:  # 解开的包：里面的每个文件都算
         files = sorted(p for p in folder.rglob("*") if p.is_file() or p.is_symlink())

@@ -61,7 +61,7 @@ class NativePolicy(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             folder = Path(temporary)
             with (folder / "WinShunCapture.exe").open("wb") as stream:
-                stream.truncate(registry.MAX_PACKAGE + 1)
+                stream.truncate(registry.MAX_NATIVE_FILE + 1)
             result = check.Result(folder, "fixture")
             check.check_files(result, folder, True, ("WinShunCapture.exe",))
             self.assertTrue(result.errors)

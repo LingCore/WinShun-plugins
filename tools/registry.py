@@ -25,6 +25,7 @@ CONTRIBUTING = f"https://github.com/{REPO}/blob/main/CONTRIBUTING.md"
 USER_AGENT = "WinShun-plugins-tools"
 
 MAX_PACKAGE = 64 * 1024 * 1024    # 和 Win顺 的 Gallery.h kMaxPackageBytes 一样
+MAX_NATIVE_FILE = 128 * 1024 * 1024  # 原生插件单个解压文件上限（如 FFmpeg avcodec DLL），总解压仍受 MAX_UNPACKED 约束
 MAX_UNPACKED = 256 * 1024 * 1024  # Install.h kMaxArchiveBytes：解开后最多这么大
 MAX_ENTRIES = 10000               # 压缩包里最多这么多项
 MAX_API = 16 * 1024 * 1024        # 一次 GitHub 接口的回答
@@ -77,6 +78,13 @@ OFFICIAL_NATIVE = {
         "llama/vcruntime140.dll",
     ), "localmodel-plugin"),
     "winshun.localsend": ("WinShunLocalSend.exe", (), "localsend-plugin"),
+    "winshun.media": ("WinShunMediaDecode.exe", (
+        "avcodec-62.dll",
+        "avformat-62.dll",
+        "avutil-60.dll",
+        "swresample-6.dll",
+        "swscale-9.dll",
+    ), "media-plugin"),
     "winshun.mic-feedback": ("WinShunMicFeedback.exe", (), "mic-feedback-plugin"),
     "winshun.models": ("WinShunModels.exe", ("WinShunModelsApp.dll",), "modelview-plugin"),
     "winshun.ocr-search": ("WinShunOcrSearch.exe", ("WinShunOcrSearchApp.dll",), "ocr-search-plugin"),
