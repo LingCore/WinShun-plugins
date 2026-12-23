@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.12.8",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.12.8/winshun.gestures-2.12.8.wsplugin",
-  "sha256": "8083cef71e6e0842b4f2ed9f78e1d5f49f7f13add3bea1942a05a0209aa67e27",
-  "size": 1789464,
+  "version": "2.13.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.13.0/winshun.gestures-2.13.0.wsplugin",
+  "sha256": "d6ee9b8a32d2fbb7ff29333b6cbb2edec22c8439b2a54ac02df6f684f878d55c",
+  "size": 1840484,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-21T12:11:30Z",
+  "releaseDate": "2026-12-23T04:39:08Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "手势设置的页面不再随鼠标拖动而滚动（滚轮、触摸板和滚动条照常），拖动规则时页面不会跟着走。权限不变。",
-    "en": "The gesture settings no longer scroll by a mouse drag (the wheel, the touchpad and the scroll bar still do), so the page stays put while you drag a rule. Same permissions."
+    "zh": "鼠标手势 2.13.0（同步 Win顺 0.99.20，LingCore/WinShun@d2b54fc8）：「程序」页新增程序分组与单程序优先覆盖（#826）；「常规」页新增 3×3 九宫格拖动调整窗口大小并支持自定义移动/缩放的修饰键与鼠标键组合（#829）；恢复“运行命令”动作里的不显示窗口与管理员说明。",
+    "en": "鼠标手势 2.13.0（同步 Win顺 0.99.20，LingCore/WinShun@d2b54fc8）：「程序」页新增程序分组与单程序优先覆盖（#826）；「常规」页新增 3×3 九宫格拖动调整窗口大小并支持自定义移动/缩放的修饰键与鼠标键组合（#829）；恢复“运行命令”动作里的不显示窗口与管理员说明。"
   }
 }
