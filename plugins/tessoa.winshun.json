@@ -7,10 +7,10 @@
     "files",
     "search"
   ],
-  "version": "0.1.0",
-  "url": "https://github.com/Tessoa/WinShun.Plugin.Tessoa/releases/download/v0.1.0/tessoa.winshun-0.1.0.wsplugin",
-  "sha256": "52b4fc08ca6664ce8e5ff92b6fa20733e830c6de4c90695bddd94caf2b5bd809",
-  "size": 194524,
+  "version": "0.1.1",
+  "url": "https://github.com/Tessoa/WinShun.Plugin.Tessoa/releases/download/v0.1.1/tessoa.winshun-0.1.1.wsplugin",
+  "sha256": "cd21551f9a6cb7ec1339e043105ef08742209c3e6d8ca6a655175d8dbeb1217e",
+  "size": 200844,
   "name": "Tessoa",
   "description": {
     "zh": "搜索和切换 Tessoa 标签页、分屏，从 Win顺 的搜索结果打开文件夹或定位文件。",
@@ -34,10 +34,10 @@
     "program": "winshun-tessoa.exe"
   },
   "minWinShun": "0.99.24",
-  "releaseDate": "2026-12-24T08:09:41Z",
+  "releaseDate": "2026-12-24T08:30:49Z",
   "dateAdded": "2026-12-24T08:12:39Z",
   "notes": {
-    "zh": "适用于 Win顺 0.99.24 及以上和 Tessoa 0.31.2 及以上。下载 `.wsplugin` 后无需解压，在 **Win顺 → 设置 → 插件 → 已安装 → 从压缩包安装** 中选中它，再确认权限并启用 Tessoa。插件包含原生程序，首次安装可能显示未审核提示。\n\n- 输入 `tessoa` 或 `ttab` 并按空格，搜索全部窗口的标签页和分屏。Enter 切换，Ctrl+Enter 复制路径。\n- 右键单个搜索结果，可在 Tessoa 打开文件夹或定位文件，也可以选择在最靠前的 Tessoa 窗口的当前标签页操作。\n- 输入 `tsetup` 并按空格，即可复制两条自定义文件管理器命令。\n\n[详细使用说明](https://github.com/Tessoa/WinShun.Plugin.Tessoa#readme) · [校验文件](https://github.com/Tessoa/WinShun.Plugin.Tessoa/releases/download/v0.1.0/SHA256SUMS.txt)\n\n本版本可独立安装。对话框内的 Ctrl+G、自动跟随与搜索栏依赖 Win顺 本体的支持，进度见 [上游 PR #857](https://github.com/LingCore/WinShun/pull/857)。",
-    "en": "**[下载 Tessoa 插件 · Windows x64](https://github.com/Tessoa/WinShun.Plugin.Tessoa/releases/download/v0.1.0/tessoa.winshun-0.1.0.wsplugin)**"
+    "zh": "- 修正旧版方形 T 图标。「已安装」列表、`ttab`、`tessoa` 和 `tsetup` 现在使用 Tessoa 的文件夹图标，随 Win顺 背景明暗切换。\n- 右键菜单用文件夹表示打开，用放大镜表示定位。插件权限和配置项保持不变。\n\n下载后无需解压，在 **Win顺 → 设置 → 插件 → 已安装 → 添加插件 → 压缩包（.zip / .wsplugin）** 选择安装包。已装 v0.1.0 可直接覆盖安装。插件包含原生程序，Win顺 可能提示尚未审核。\n\n[安装与使用指南](https://github.com/Tessoa/WinShun.Plugin.Tessoa/blob/v0.1.1/docs/安装指南.md) · [源码](https://github.com/Tessoa/WinShun.Plugin.Tessoa/tree/v0.1.1) · [校验文件](https://github.com/Tessoa/WinShun.Plugin.Tessoa/releases/download/v0.1.1/SHA256SUMS.txt)",
+    "en": "**[下载 Tessoa 插件 v0.1.1 · Windows x64](https://github.com/Tessoa/WinShun.Plugin.Tessoa/releases/download/v0.1.1/tessoa.winshun-0.1.1.wsplugin)**"
   }
 }
