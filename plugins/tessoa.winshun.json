@@ -1,0 +1,43 @@
+{
+  "id": "tessoa.winshun",
+  "repo": "Tessoa/WinShun.Plugin.Tessoa",
+  "autoUpdate": true,
+  "review": "unreviewed-native",
+  "categories": [
+    "files",
+    "search"
+  ],
+  "version": "0.1.0",
+  "url": "https://github.com/Tessoa/WinShun.Plugin.Tessoa/releases/download/v0.1.0/tessoa.winshun-0.1.0.wsplugin",
+  "sha256": "52b4fc08ca6664ce8e5ff92b6fa20733e830c6de4c90695bddd94caf2b5bd809",
+  "size": 194524,
+  "name": "Tessoa",
+  "description": {
+    "zh": "搜索和切换 Tessoa 标签页、分屏，从 Win顺 的搜索结果打开文件夹或定位文件。",
+    "en": "Find and switch Tessoa tabs and panes, open folders and locate files from WinShun."
+  },
+  "author": "Tessoa",
+  "license": "MIT",
+  "homepage": "https://github.com/Tessoa/WinShun.Plugin.Tessoa",
+  "keywords": [
+    "tessoa",
+    "ttab",
+    "tsetup"
+  ],
+  "permissions": [
+    "processes",
+    "ui",
+    "files:read"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "winshun-tessoa.exe"
+  },
+  "minWinShun": "0.99.24",
+  "releaseDate": "2026-12-24T08:09:41Z",
+  "dateAdded": "2026-12-24T08:12:39Z",
+  "notes": {
+    "zh": "适用于 Win顺 0.99.24 及以上和 Tessoa 0.31.2 及以上。下载 `.wsplugin` 后无需解压，在 **Win顺 → 设置 → 插件 → 已安装 → 从压缩包安装** 中选中它，再确认权限并启用 Tessoa。插件包含原生程序，首次安装可能显示未审核提示。\n\n- 输入 `tessoa` 或 `ttab` 并按空格，搜索全部窗口的标签页和分屏。Enter 切换，Ctrl+Enter 复制路径。\n- 右键单个搜索结果，可在 Tessoa 打开文件夹或定位文件，也可以选择在最靠前的 Tessoa 窗口的当前标签页操作。\n- 输入 `tsetup` 并按空格，即可复制两条自定义文件管理器命令。\n\n[详细使用说明](https://github.com/Tessoa/WinShun.Plugin.Tessoa#readme) · [校验文件](https://github.com/Tessoa/WinShun.Plugin.Tessoa/releases/download/v0.1.0/SHA256SUMS.txt)\n\n本版本可独立安装。对话框内的 Ctrl+G、自动跟随与搜索栏依赖 Win顺 本体的支持，进度见 [上游 PR #857](https://github.com/LingCore/WinShun/pull/857)。",
+    "en": "**[下载 Tessoa 插件 · Windows x64](https://github.com/Tessoa/WinShun.Plugin.Tessoa/releases/download/v0.1.0/tessoa.winshun-0.1.0.wsplugin)**"
+  }
+}
