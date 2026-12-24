@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.5.2",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.5.2/winshun.capture-1.5.2.wsplugin",
-  "sha256": "f5457d7e085496e9cb0701c5872a58653c6b1799b7850b82d364751972b17d38",
-  "size": 12544194,
+  "version": "1.6.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.6.0/winshun.capture-1.6.0.wsplugin",
+  "sha256": "83c342b4df813edbe02a61c89a81736cf295b84af511e63e5dc6f1b658136795",
+  "size": 12569294,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-23T10:24:28Z",
+  "releaseDate": "2026-12-24T06:58:29Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图与录屏 1.5.2（同步 Win顺 0.99.22，LingCore/WinShun@f3355115）：HDR 屏幕截图改用 DXGI Desktop Duplication，消除长期截图导致的 WGC 显存泄漏，并以 LUT 与并行色调映射加后台预热大幅降低 HDR 截图延迟；修复快捷识别文字悬浮卡片在鼠标移到编辑/钉住/关闭按钮上时意外收起的问题（#838）；启动时自动清理过期截图临时文件。权限不变。",
-    "en": "Screenshot and recording 1.5.2 (WinShun 0.99.22, LingCore/WinShun@f3355115): switches HDR grabs to DXGI Desktop Duplication to eliminate the WGC VRAM leak, speeds up HDR tone mapping with a LUT, parallel mapping, and background warm-up, keeps the quick OCR bubble open while hovering Edit/Pin/Close buttons (#838), and sweeps stale capture temp files on startup. Same permissions."
+    "zh": "截图与录屏 1.6.0（同步 Win顺 0.99.23，LingCore/WinShun@b88ca521）：贴图编辑将画布窗口与独立悬浮工具栏拆开，画布严格按图片尺寸自适应（小贴图不再被工具栏撑宽），缩放与拖动同步跟随；贴图编辑与图片编辑双向共享“记住上次标注工具”（#850）；“贴图快捷键内容”第三项改为“仅历史贴图”，只找回真正贴过并关闭的贴图而不碰剪贴板（#835，自动迁移旧配置）；识别文字窗口点“复制全部”或“复制为表格”后自动关闭并补全工具栏悬停提示（#852）。权限不变。",
+    "en": "Screenshot and recording 1.6.0 (WinShun 0.99.23, LingCore/WinShun@b88ca521): splits pin editing into a picture-fitted canvas window and floating toolbar so small pins are no longer stretched, shares Remember last tool bidirectionally between screenshot overlay and pin/picture editor (#850), switches the third pin-shortcut option to closed-pins-only (auto-migrating saved screenshots-only settings, #835), and auto-closes the OCR window on Copy all / Copy as table with updated tooltips (#852). Same permissions."
   }
 }

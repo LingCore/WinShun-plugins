@@ -5,16 +5,16 @@
   "categories": [
     "ai"
   ],
-  "version": "2.12.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.12.1/winshun.translate-2.12.1.wsplugin",
-  "sha256": "266483c796f8ef8b60b78f8d5cec4fad058a7f5906617b4dffe25f2a97eb3db3",
-  "size": 515847,
+  "version": "2.13.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.13.0/winshun.translate-2.13.0.wsplugin",
+  "sha256": "7b1631e15c85f0049a52a1ae15c10fc2a4e21da964ade7a18e2aaad762c0111e",
+  "size": 530163,
   "name": {
     "zh": "翻译",
     "en": "Translate"
   },
   "description": {
-    "zh": "tr 翻译、dict 离线英语、中文和日语词典及在线英语查词、aidict AI 释义。支持智谱 GLM、硅基流动、本地模型，以及 DeepL、微软翻译和 OpenAI 兼容服务",
+    "zh": "tr 翻译、dict 离线英语、中文和日语词典及在线英语查词、aidict AI 释义。支持百度翻译、DeepL、微软翻译，智谱 GLM、硅基流动、本地模型和 OpenAI 兼容服务",
     "en": "tr translates text, dict looks up offline English, Chinese and Japanese dictionaries and can query an online English dictionary, and aidict explains words with AI"
   },
   "author": "LingCore",
@@ -39,10 +39,10 @@
     "program": "WinShunTranslate.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-18T12:59:11Z",
+  "releaseDate": "2026-12-24T06:58:28Z",
   "dateAdded": "2026-10-23T09:12:43Z",
   "notes": {
-    "zh": "HTTP 客户端升级为受控手工重定向（限制最多 5 跳、禁止 HTTPS→HTTP 降级、跨源 GET/HEAD 剥离鉴权头以兼容词典与模型下载，非 GET/HEAD 仅允许同源 307/308），并校验 https://、CRLF 与不区分大小写的 localhost（#786）。权限不变。",
-    "en": "Upgraded HTTP client to controlled manual redirects (max 5 hops, block HTTPS-to-HTTP downgrade, strip auth headers on cross-origin GET/HEAD for dictionary/model downloads, allow 307/308 only same-origin for non-GET/HEAD) and validated https://, CRLF and case-insensitive localhost (#786). Same permissions."
+    "zh": "翻译 2.13.0（同步 Win顺 0.99.23，LingCore/WinShun@b88ca521）：新增百度翻译开放平台支持（填写 APP ID 与密钥即可使用，支持多行拼接、截图翻译、频率限制重试与开通/认证错误引导），并将百度翻译、DeepL 与微软翻译集中归类为机器翻译选项。权限不变。",
+    "en": "Translate 2.13.0 (WinShun 0.99.23, LingCore/WinShun@b88ca521): adds Baidu Translate Open Platform support (APP ID & secret key with BCrypt MD5 signing, multi-line & screenshot translation, rate-limit retry, and setup guidance on auth/quota errors) and groups Baidu, DeepL, and Microsoft under machine translation options. Same permissions."
   }
 }
