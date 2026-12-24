@@ -85,7 +85,11 @@ OFFICIAL_NATIVE = {
         "swresample-6.dll",
         "swscale-9.dll",
     ), "media-plugin"),
-    "winshun.mic-feedback": ("WinShunMicFeedback.exe", (), "mic-feedback-plugin"),
+    "winshun.mic-feedback": ("WinShunMicFeedback.exe", (
+        "sherpa/onnxruntime.dll",
+        "sherpa/onnxruntime_providers_shared.dll",
+        "sherpa/sherpa-onnx-c-api.dll",
+    ), "mic-feedback-plugin"),
     "winshun.models": ("WinShunModels.exe", ("WinShunModelsApp.dll",), "modelview-plugin"),
     "winshun.ocr-search": ("WinShunOcrSearch.exe", ("WinShunOcrSearchApp.dll",), "ocr-search-plugin"),
     "winshun.semantic": ("WinShunSemantic.exe", (), "semantic-plugin"),
