@@ -1,0 +1,41 @@
+{
+  "id": "hypocrisychao.radix",
+  "repo": "HypocrisyChao/winshun-radix",
+  "autoUpdate": true,
+  "categories": [
+    "developer",
+    "productivity"
+  ],
+  "version": "1.1.1",
+  "url": "https://github.com/HypocrisyChao/winshun-radix/releases/download/v1.1.1/hypocrisychao.radix-1.1.1.wsplugin",
+  "sha256": "5f8cb9d344ddcabdacb45a84db16d353ef8c97fb36c060ff49338772f627cf34",
+  "size": 15578,
+  "name": {
+    "zh": "进制转换",
+    "en": "Radix Converter"
+  },
+  "description": {
+    "zh": "离线整数转换 · BIN / OCT / DEC / HEX",
+    "en": "Convert integers offline between binary, octal, decimal and hexadecimal."
+  },
+  "author": "HypocrisyChao",
+  "license": "MIT",
+  "homepage": "",
+  "keywords": [
+    "jz"
+  ],
+  "permissions": [
+    "clipboard:write"
+  ],
+  "runtime": {
+    "mode": "once",
+    "program": "python"
+  },
+  "minWinShun": "",
+  "releaseDate": "2026-12-22T08:53:05Z",
+  "dateAdded": "2026-12-22T08:47:08Z",
+  "notes": {
+    "zh": "输入 jz 时，结果标题显示「进制转换」。按 Enter 选择输入进制，也可直接输入 jz 255。支持自定义关键字。",
+    "en": "输入 jz 时，结果标题显示「进制转换」。按 Enter 选择输入进制，也可直接输入 jz 255。支持自定义关键字。"
+  }
+}
