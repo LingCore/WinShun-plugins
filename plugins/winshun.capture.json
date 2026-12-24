@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.6.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.6.0/winshun.capture-1.6.0.wsplugin",
-  "sha256": "83c342b4df813edbe02a61c89a81736cf295b84af511e63e5dc6f1b658136795",
-  "size": 12569294,
+  "version": "1.7.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.7.0/winshun.capture-1.7.0.wsplugin",
+  "sha256": "cfb61cfbe416a213bc73f52f56495006241fa5e60dcdb72b99ac0d1bb5ace8bd",
+  "size": 12629622,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-24T06:58:29Z",
+  "releaseDate": "2026-12-24T10:34:14Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图与录屏 1.6.0（同步 Win顺 0.99.23，LingCore/WinShun@b88ca521）：贴图编辑将画布窗口与独立悬浮工具栏拆开，画布严格按图片尺寸自适应（小贴图不再被工具栏撑宽），缩放与拖动同步跟随；贴图编辑与图片编辑双向共享“记住上次标注工具”（#850）；“贴图快捷键内容”第三项改为“仅历史贴图”，只找回真正贴过并关闭的贴图而不碰剪贴板（#835，自动迁移旧配置）；识别文字窗口点“复制全部”或“复制为表格”后自动关闭并补全工具栏悬停提示（#852）。权限不变。",
-    "en": "Screenshot and recording 1.6.0 (WinShun 0.99.23, LingCore/WinShun@b88ca521): splits pin editing into a picture-fitted canvas window and floating toolbar so small pins are no longer stretched, shares Remember last tool bidirectionally between screenshot overlay and pin/picture editor (#850), switches the third pin-shortcut option to closed-pins-only (auto-migrating saved screenshots-only settings, #835), and auto-closes the OCR window on Copy all / Copy as table with updated tooltips (#852). Same permissions."
+    "zh": "截图与录屏 1.7.0（同步 Win顺 0.99.25，LingCore/WinShun@a55c6dec）：全面升级截图原位翻译（贴图原生悬浮操作条、实时切换目标语言、复杂背景贴合圆角毛玻璃矢量卡片、直接选字与分块右键复制、悬停原文对照卡、Shift+T 快捷键，并复用预扫描与贴图已识别 OCR、延迟烘焙位图显著降内存）；新增“自动保存截图”开关（#853）与“截图默认圆角”预设（#855）；明确截图鼠标操作说明（#858）。权限不变。",
+    "en": "Screenshot and recording 1.7.0 (WinShun 0.99.25, LingCore/WinShun@a55c6dec): modernizes in-place screenshot translation (native floating bar with Original/Translation toggle, live target language switcher, frosted-glass vector cards on complex backgrounds, direct text selection, block-level right-click copy, hover Original+Translation card, Shift+T, prescan/pin OCR reuse, and lower pin RAM); adds automatic screenshot saving (#853) and default corner radius presets (#855); clarifies mouse settings notes (#858). Same permissions."
   }
 }

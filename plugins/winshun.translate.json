@@ -5,10 +5,10 @@
   "categories": [
     "ai"
   ],
-  "version": "2.13.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.13.0/winshun.translate-2.13.0.wsplugin",
-  "sha256": "7b1631e15c85f0049a52a1ae15c10fc2a4e21da964ade7a18e2aaad762c0111e",
-  "size": 530163,
+  "version": "2.14.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.14.0/winshun.translate-2.14.0.wsplugin",
+  "sha256": "6d42d690b2ff2bdcb9afc4cae9a0effbf01f101e7cfe9436a65851b723d0900d",
+  "size": 540477,
   "name": {
     "zh": "翻译",
     "en": "Translate"
@@ -39,10 +39,10 @@
     "program": "WinShunTranslate.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-24T06:58:28Z",
+  "releaseDate": "2026-12-24T10:34:13Z",
   "dateAdded": "2026-10-23T09:12:43Z",
   "notes": {
-    "zh": "翻译 2.13.0（同步 Win顺 0.99.23，LingCore/WinShun@b88ca521）：新增百度翻译开放平台支持（填写 APP ID 与密钥即可使用，支持多行拼接、截图翻译、频率限制重试与开通/认证错误引导），并将百度翻译、DeepL 与微软翻译集中归类为机器翻译选项。权限不变。",
-    "en": "Translate 2.13.0 (WinShun 0.99.23, LingCore/WinShun@b88ca521): adds Baidu Translate Open Platform support (APP ID & secret key with BCrypt MD5 signing, multi-line & screenshot translation, rate-limit retry, and setup guidance on auth/quota errors) and groups Baidu, DeepL, and Microsoft under machine translation options. Same permissions."
+    "zh": "翻译 2.14.0（同步 Win顺 0.99.25，LingCore/WinShun@a55c6dec）：命令翻译改用独立并发工作线程不再互相取消，新增 64 条 5 分钟 LRU 缓存（修改设置时自动清空）；修复日文、韩文等外语界面混有少量中文标签时自动判向误译为英文的问题；多行 JSON/API 响应保留空行占位，并支持宿主 translate_text 显式指定目标语言。权限不变。",
+    "en": "Translate 2.14.0 (WinShun 0.99.25, LingCore/WinShun@a55c6dec): runs command translation queries on independent worker threads so concurrent requests no longer cancel each other, adds a 64-entry 5-minute LRU cache cleared on settings changes, fixes auto target direction for Japanese/Korean/foreign pages containing stray Chinese UI labels, preserves empty slots in multi-line responses, and supports explicit target language parameters from the host. Same permissions."
   }
 }
