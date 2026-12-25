@@ -6,10 +6,10 @@
     "system",
     "windows"
   ],
-  "version": "2.1.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.mic-feedback-v2.1.0/winshun.mic-feedback-2.1.0.wsplugin",
-  "sha256": "bc0a9fca634450159c5d39c07d4c9e2d128c90c286502a98e8e98ba1aa6e2317",
-  "size": 9512117,
+  "version": "2.1.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.mic-feedback-v2.1.1/winshun.mic-feedback-2.1.1.wsplugin",
+  "sha256": "ce8d04a31567923817b2ad65d046ec753e497db9247f4450f3bd849ee6ad2171",
+  "size": 9513454,
   "name": {
     "zh": "语音与麦克风",
     "en": "Voice & Mic"
@@ -42,10 +42,10 @@
     "program": "WinShunMicFeedback.exe"
   },
   "minWinShun": "0.49.0",
-  "releaseDate": "2026-12-25T10:46:23Z",
+  "releaseDate": "2026-12-25T13:19:15Z",
   "dateAdded": "2026-12-20T06:29:29Z",
   "notes": {
-    "zh": "语音与麦克风 2.1.0（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：语音指令新增复用便携应用、收藏夹与网页搜索网站；个人词典改进中英混排空格与 ASCII 大小写匹配；同步支援繁體中文環境下維持中文介面（#872）。权限不变。",
-    "en": "Voice & Mic 2.1.0 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): reuses portable apps, favorites, and Web Search sites for voice commands; improves CJK-Latin spacing and ASCII case matching in the personal dictionary; keeps Chinese UI under zh_TW (#872). Same permissions."
+    "zh": "语音与麦克风 2.1.1（同步 Win顺 0.99.27，LingCore/WinShun@d625fa5e）：语音命令“浏览器/默认浏览器”改为调用 Win顺 配置的浏览器或系统默认浏览器（不再硬编码 Edge）；新增百分浏览器与微信 4.x 别名；关闭网页搜索插件时仍可直接打开无协议裸网址。权限不变。",
+    "en": "Voice & Mic 2.1.1 (WinShun 0.99.27, LingCore/WinShun@d625fa5e): opens WinShun's configured browser or Windows' default browser for browser voice commands instead of hardcoding Edge; adds Cent Browser and WeChat 4.x aliases; keeps opening bare URLs even when the Web Search plugin is off. Same permissions."
   }
 }

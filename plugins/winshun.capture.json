@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.8.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.8.0/winshun.capture-1.8.0.wsplugin",
-  "sha256": "1ecd7a8cffae02ae8b8a02f60467ef0a31513d202b8790f244df4a8c9713309a",
-  "size": 12763828,
+  "version": "1.8.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.8.1/winshun.capture-1.8.1.wsplugin",
+  "sha256": "ef2fd1970cf56482969eeebcac300bb71794042d1e5889ee5eea6bdf942af33c",
+  "size": 12780780,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-25T10:45:59Z",
+  "releaseDate": "2026-12-25T13:19:27Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图与录屏 1.8.0（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：新增可视化历史贴图总览窗口（集中查看/恢复/编辑/删除关闭的贴图，并直达截图历史、录屏与截图目录，#868）；升级长截图拼接算法消除固定栏重影与平行边框重叠；晾衣绳卡片支持就地重新编辑；工具条空白边距可拖动，按 H 隐藏后的提示可点击恢复；手动归还内存同步解锁锁页；新增繁體中文（台灣）翻譯目錄（#872）。权限不变。",
-    "en": "Screenshot and recording 1.8.0 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): adds visual Pin history overview window with direct shortcuts to capture history, recordings, and save folders (#868); eliminates fixed-bar ghosting and parallel-border overlap in long screenshots; supports in-place editing of clothesline cards; allows dragging the toolbar from empty margins and clicking the H-hidden hint; unlocks pinned pages on manual memory give-back; embeds Traditional Chinese (zh_TW) translations (#872). Same permissions."
+    "zh": "截图与录屏 1.8.1（同步 Win顺 0.99.27，LingCore/WinShun@d625fa5e）：切换或移除 OCR 语言包/自定义/精准模型后立即重载读取器并失效贴图 OCR 缓存；非中英文语言包活跃时高亮地球按钮并显示提示条，一键换回中英文并立即重读（气泡卡片同步提示，#861）；识别到完整链接或无协议裸域名时，网页搜索按钮自动变为打开网址。权限不变。",
+    "en": "Screenshot and recording 1.8.1 (WinShun 0.99.27, LingCore/WinShun@d625fa5e): reloads cached OCR readers and invalidates pin OCR caches immediately on model changes; highlights the globe button with a one-click Switch to CN/EN banner whenever a non-Chinese language pack is active (#861); turns the web button into Open URL for recognized links and bare domains. Same permissions."
   }
 }

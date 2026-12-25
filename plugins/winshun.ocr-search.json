@@ -6,10 +6,10 @@
     "search",
     "images"
   ],
-  "version": "1.0.57",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.57/winshun.ocr-search-1.0.57.wsplugin",
-  "sha256": "8000ba54bd96225c696eb3cf93431c7795d5ee816cdd7e72e1270f2382d2e410",
-  "size": 1502979,
+  "version": "1.0.58",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.58/winshun.ocr-search-1.0.58.wsplugin",
+  "sha256": "8e4d0ab5e3bd5c9a7827380823089d4a56c936a40f971d1fb59d2746219bb3f5",
+  "size": 1503083,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.99.26",
-  "releaseDate": "2026-12-25T10:47:29Z",
+  "minWinShun": "0.99.27",
+  "releaseDate": "2026-12-25T13:19:17Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "图片文字搜索 1.0.57（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：新增原生繁體中文（台灣）翻譯目錄（#872），同步共享 IdleTrim 内存归还更新。权限不变。",
-    "en": "Image text search 1.0.57 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): embeds Traditional Chinese (zh_TW) translations (#872) and updates shared IdleTrim memory handling. Same permissions."
+    "zh": "图片文字搜索 1.0.58（同步 Win顺 0.99.27，LingCore/WinShun@d625fa5e）：随主程序共享 OCR 模块同步更新发版。权限不变。",
+    "en": "Image text search 1.0.58 (WinShun 0.99.27, LingCore/WinShun@d625fa5e): rebuilt with updated shared OCR file utilities from WinShun 0.99.27. Same permissions."
   }
 }
