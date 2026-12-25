@@ -1,0 +1,69 @@
+{
+  "id": "baiy.ctool",
+  "repo": "Pepste2/winshun-ctools",
+  "autoUpdate": true,
+  "categories": [
+    "developer",
+    "productivity"
+  ],
+  "version": "1.0.0",
+  "url": "https://github.com/Pepste2/winshun-ctools/releases/download/v1.0.0/baiy.ctool-1.0.0.wsplugin",
+  "sha256": "49813b7d2d42cb9ca021e26409e2a5c105e7dd8a4efb7cafdbd1090b4230776c",
+  "size": 507456,
+  "name": {
+    "zh": "Ctool · 开发者工具箱",
+    "en": "Ctool · Developer Toolbox"
+  },
+  "description": {
+    "zh": "精选 Ctool 开发者常用工具：Base64 图片自动识别预览、URL/Unicode/HTML/Hex/GZIP、JWT（校验/改时间戳/延长 exp）、时间戳、JSON、文本/Diff、实时哈希/HMAC、AES/DES/RC4/SM4、随机/UUID/Bcrypt、IP子网与 CRC/BCC/LRC",
+    "en": "Selected Ctool developer utilities: Base64 with auto image preview, URL/Unicode/HTML/Hex/GZIP, JWT (verify/edit timestamps/extend exp), Timestamp, JSON, Text/Diff, live Hash/HMAC, AES/DES/RC4/SM4, Random/UUID/Bcrypt, IP Subnet & CRC/BCC/LRC"
+  },
+  "author": "baiy",
+  "license": "MIT",
+  "homepage": "https://github.com/baiy/Ctool",
+  "keywords": [
+    "ct",
+    "ctool",
+    "cb64",
+    "base64",
+    "codec",
+    "url",
+    "uni",
+    "hex",
+    "gzip",
+    "jwt",
+    "ts",
+    "time",
+    "timestamp",
+    "json",
+    "txt",
+    "diff",
+    "chash",
+    "hmac",
+    "sm3",
+    "cipher",
+    "aes",
+    "sm4",
+    "rand",
+    "cuuid",
+    "bcrypt",
+    "ipcalc",
+    "cidr",
+    "crc"
+  ],
+  "permissions": [
+    "files:write",
+    "clipboard:read",
+    "clipboard:write",
+    "ui",
+    "winshun:open",
+    "files:read"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "python"
+  },
+  "minWinShun": "0.55.0",
+  "releaseDate": "2026-12-25T14:58:12Z",
+  "dateAdded": "2026-12-25T15:03:31Z"
+}
