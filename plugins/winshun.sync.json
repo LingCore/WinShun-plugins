@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.0.6",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.sync-v1.0.6/winshun.sync-1.0.6.wsplugin",
-  "sha256": "4c16d0e6fb713a8f7a090c8285994a6fe55b233891cc38104af5445b9da956d0",
-  "size": 419566,
+  "version": "1.0.7",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.sync-v1.0.7/winshun.sync-1.0.7.wsplugin",
+  "sha256": "e30f90f4e069923e6aaea89c30a79c8fb14d8eef12a7055b1da897861f610a0d",
+  "size": 419405,
   "name": {
     "zh": "剪贴板同步",
     "en": "Clipboard sync"
@@ -37,10 +37,10 @@
     "program": "WinShunSync.exe"
   },
   "minWinShun": "0.42.0",
-  "releaseDate": "2026-12-19T06:36:06Z",
+  "releaseDate": "2026-12-25T10:49:01Z",
   "dateAdded": "2026-11-20T07:25:21Z",
   "notes": {
-    "zh": "身份文件一时被别的程序占用时不再退出同步组；清理旧文件时遇到被删掉的文件夹不再崩溃。权限不变。",
-    "en": "This PC no longer leaves its group when another program holds the identity file for a moment, and clearing old received files survives a folder that is gone meanwhile. Same permissions."
+    "zh": "剪贴板同步 1.0.7（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：更新插件 SDK，在繁體中文（zh_TW）环境下保持中文界面而非英文（#872）。权限不变。",
+    "en": "Clipboard sync 1.0.7 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): updates plugin SDK so Traditional Chinese (zh_TW) falls back to Chinese instead of English (#872). Same permissions."
   }
 }

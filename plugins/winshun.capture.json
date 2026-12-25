@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.7.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.7.0/winshun.capture-1.7.0.wsplugin",
-  "sha256": "cfb61cfbe416a213bc73f52f56495006241fa5e60dcdb72b99ac0d1bb5ace8bd",
-  "size": 12629622,
+  "version": "1.8.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.8.0/winshun.capture-1.8.0.wsplugin",
+  "sha256": "1ecd7a8cffae02ae8b8a02f60467ef0a31513d202b8790f244df4a8c9713309a",
+  "size": 12763828,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-24T10:34:14Z",
+  "releaseDate": "2026-12-25T10:45:59Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图与录屏 1.7.0（同步 Win顺 0.99.25，LingCore/WinShun@a55c6dec）：全面升级截图原位翻译（贴图原生悬浮操作条、实时切换目标语言、复杂背景贴合圆角毛玻璃矢量卡片、直接选字与分块右键复制、悬停原文对照卡、Shift+T 快捷键，并复用预扫描与贴图已识别 OCR、延迟烘焙位图显著降内存）；新增“自动保存截图”开关（#853）与“截图默认圆角”预设（#855）；明确截图鼠标操作说明（#858）。权限不变。",
-    "en": "Screenshot and recording 1.7.0 (WinShun 0.99.25, LingCore/WinShun@a55c6dec): modernizes in-place screenshot translation (native floating bar with Original/Translation toggle, live target language switcher, frosted-glass vector cards on complex backgrounds, direct text selection, block-level right-click copy, hover Original+Translation card, Shift+T, prescan/pin OCR reuse, and lower pin RAM); adds automatic screenshot saving (#853) and default corner radius presets (#855); clarifies mouse settings notes (#858). Same permissions."
+    "zh": "截图与录屏 1.8.0（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：新增可视化历史贴图总览窗口（集中查看/恢复/编辑/删除关闭的贴图，并直达截图历史、录屏与截图目录，#868）；升级长截图拼接算法消除固定栏重影与平行边框重叠；晾衣绳卡片支持就地重新编辑；工具条空白边距可拖动，按 H 隐藏后的提示可点击恢复；手动归还内存同步解锁锁页；新增繁體中文（台灣）翻譯目錄（#872）。权限不变。",
+    "en": "Screenshot and recording 1.8.0 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): adds visual Pin history overview window with direct shortcuts to capture history, recordings, and save folders (#868); eliminates fixed-bar ghosting and parallel-border overlap in long screenshots; supports in-place editing of clothesline cards; allows dragging the toolbar from empty margins and clicking the H-hidden hint; unlocks pinned pages on manual memory give-back; embeds Traditional Chinese (zh_TW) translations (#872). Same permissions."
   }
 }

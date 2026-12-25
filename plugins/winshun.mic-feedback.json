@@ -6,10 +6,10 @@
     "system",
     "windows"
   ],
-  "version": "2.0.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.mic-feedback-v2.0.0/winshun.mic-feedback-2.0.0.wsplugin",
-  "sha256": "56a2a0eb3343cefb2236900ea6ae9719515b4cbced337d1c02894da5f8e5192b",
-  "size": 9503864,
+  "version": "2.1.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.mic-feedback-v2.1.0/winshun.mic-feedback-2.1.0.wsplugin",
+  "sha256": "bc0a9fca634450159c5d39c07d4c9e2d128c90c286502a98e8e98ba1aa6e2317",
+  "size": 9512117,
   "name": {
     "zh": "语音与麦克风",
     "en": "Voice & Mic"
@@ -42,10 +42,10 @@
     "program": "WinShunMicFeedback.exe"
   },
   "minWinShun": "0.49.0",
-  "releaseDate": "2026-12-24T10:34:13Z",
+  "releaseDate": "2026-12-25T10:46:23Z",
   "dateAdded": "2026-12-20T06:29:29Z",
   "notes": {
-    "zh": "语音与麦克风 2.0.0（同步 Win顺 0.99.25，LingCore/WinShun@a55c6dec）：由“麦克风反馈”全面升级为“语音与麦克风”。支持三种模式：保留严守不录音不联网的纯本地麦克风波形检测，或启用零键盘钩子 Raw Input 全局语音打字（右 Alt 长按说话、双击免提锁定、Esc 取消）与独立指令键语音控制 Win顺/Windows（右 Ctrl 或小助手/嘿助手口令唤醒）。内置按语言与显卡推荐的多模型离线引擎（Qwen3-ASR 0.6B/1.7B Vulkan GPU 或 CPU、Parakeet TDT 0.6B、Whisper Large-v3-Turbo、轻量 SenseVoice-Small）及云端接口，支持个人热词多音字离线纠偏、可选 AI 润色、不污染剪贴板历史的智能粘贴与语音历史。新增权限：elevated、network、clipboard:read、clipboard:write、winshun:open、system:settings。",
-    "en": "Voice & Mic 2.0.0 (WinShun 0.99.25, LingCore/WinShun@a55c6dec): upgrades Microphone feedback into Voice & Mic. Stay in zero-recording local waveform-only mode, or turn on zero-hook Raw Input global voice dictation (Right Alt hold-to-talk, double-tap hands-free lock, Esc cancel) and dedicated voice commands for WinShun & Windows (Right Ctrl or wake-word prefix). Includes language- and GPU-recommended offline models (Qwen3-ASR 0.6B/1.7B Vulkan GPU or CPU, Parakeet TDT 0.6B, Whisper Large-v3-Turbo, lightweight SenseVoice-Small) and cloud ASR, personal hotword and polyphonic homophone correction, optional AI polish, clipboard-history-safe smart paste, and searchable voice history. Added permissions: elevated, network, clipboard:read, clipboard:write, winshun:open, system:settings."
+    "zh": "语音与麦克风 2.1.0（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：语音指令新增复用便携应用、收藏夹与网页搜索网站；个人词典改进中英混排空格与 ASCII 大小写匹配；同步支援繁體中文環境下維持中文介面（#872）。权限不变。",
+    "en": "Voice & Mic 2.1.0 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): reuses portable apps, favorites, and Web Search sites for voice commands; improves CJK-Latin spacing and ASCII case matching in the personal dictionary; keeps Chinese UI under zh_TW (#872). Same permissions."
   }
 }

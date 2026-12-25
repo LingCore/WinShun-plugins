@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "1.2.2",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.topmost-v1.2.2/winshun.topmost-1.2.2.wsplugin",
-  "sha256": "7f39d764a9541c188655fcb7db8cb9961482e31326f5fe9a5bbac6b8769a7520",
-  "size": 250723,
+  "version": "1.2.3",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.topmost-v1.2.3/winshun.topmost-1.2.3.wsplugin",
+  "sha256": "44ce276e461c4ff60f1382b37a4ed3b7c283a1719436711b6d9b2e1941573eae",
+  "size": 255435,
   "name": {
     "zh": "窗口置顶",
     "en": "Always on top"
@@ -33,10 +33,10 @@
     "program": "WinShunTopmost.exe"
   },
   "minWinShun": "0.45.0",
-  "releaseDate": "2026-12-12T04:20:24Z",
+  "releaseDate": "2026-12-25T10:49:10Z",
   "dateAdded": "2026-11-25T06:06:10Z",
   "notes": {
-    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
-    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
+    "zh": "窗口置顶 1.2.3（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：更新插件 SDK，在繁體中文（zh_TW）环境下保持中文界面而非英文（#872）。权限不变。",
+    "en": "Always on top 1.2.3 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): updates plugin SDK so Traditional Chinese (zh_TW) falls back to Chinese instead of English (#872). Same permissions."
   }
 }

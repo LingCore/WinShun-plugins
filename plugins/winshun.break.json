@@ -5,10 +5,10 @@
   "categories": [
     "productivity"
   ],
-  "version": "1.1.7",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.break-v1.1.7/winshun.break-1.1.7.wsplugin",
-  "sha256": "ae9ad27bbabaf11c2a24667f5d983de1f4ab3504d43ba07d00f86e1b8123798e",
-  "size": 251612,
+  "version": "1.1.8",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.break-v1.1.8/winshun.break-1.1.8.wsplugin",
+  "sha256": "bd7292de58c98f1c17a3abf824b828aad7066651cf9286b4165db08f4337bf40",
+  "size": 256848,
   "name": {
     "zh": "休息提醒",
     "en": "Break reminder"
@@ -32,10 +32,10 @@
     "program": "WinShunBreak.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-12T04:19:44Z",
+  "releaseDate": "2026-12-25T10:48:00Z",
   "dateAdded": "2026-11-01T08:10:28Z",
   "notes": {
-    "zh": "适配 Win顺 的俄语界面。插件未提供俄语时，使用英文作为后备语言。沿用现有权限。",
-    "en": "Updated for WinShun’s Russian interface. When Russian text is unavailable, the plugin falls back to English. No new permissions."
+    "zh": "休息提醒 1.1.8（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：更新插件 SDK，在繁體中文（zh_TW）环境下保持中文界面而非英文（#872）。权限不变。",
+    "en": "Break reminder 1.1.8 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): updates plugin SDK so Traditional Chinese (zh_TW) falls back to Chinese instead of English (#872). Same permissions."
   }
 }

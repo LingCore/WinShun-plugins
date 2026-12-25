@@ -5,10 +5,10 @@
   "categories": [
     "productivity"
   ],
-  "version": "1.1.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.expander-v1.1.1/winshun.expander-1.1.1.wsplugin",
-  "sha256": "36b727960611097ad0e771a70435a1bb8e4659b1854a00b65cb407f53aa537e2",
-  "size": 203785,
+  "version": "1.1.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.expander-v1.1.2/winshun.expander-1.1.2.wsplugin",
+  "sha256": "0a77ee06aaf980c5a0acaccfd83175218be5616e1fc69573762da4ef3b3566c4",
+  "size": 207194,
   "name": {
     "zh": "缩写展开",
     "en": "Text expander"
@@ -32,10 +32,10 @@
     "program": "WinShunExpander.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-18T12:58:50Z",
+  "releaseDate": "2026-12-25T10:48:08Z",
   "dateAdded": "2026-11-19T15:08:45Z",
   "notes": {
-    "zh": "跨线程保存与加载设置传回真实错误码，并将命中缩写时的 IME 状态查询超时收紧至 20 ms 且去除阻塞标志（#786）。权限不变。",
-    "en": "Propagated real cross-thread error codes and tightened IME status query timeout on abbreviation hits to 20 ms without SMTO_BLOCK (#786). Same permissions."
+    "zh": "缩写展开 1.1.2（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：更新插件 SDK，在繁體中文（zh_TW）环境下保持中文界面而非英文（#872）。权限不变。",
+    "en": "Text expander 1.1.2 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): updates plugin SDK so Traditional Chinese (zh_TW) falls back to Chinese instead of English (#872). Same permissions."
   }
 }

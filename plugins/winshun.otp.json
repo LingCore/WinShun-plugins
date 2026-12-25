@@ -5,10 +5,10 @@
   "categories": [
     "productivity"
   ],
-  "version": "1.0.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.otp-v1.0.0/winshun.otp-1.0.0.wsplugin",
-  "sha256": "0561ef20934e92b86e9706198065c2079d8a2cae33315597882c1aa7fde517a9",
-  "size": 339248,
+  "version": "1.0.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.otp-v1.0.1/winshun.otp-1.0.1.wsplugin",
+  "sha256": "2537cf33f8eb34a2cbc33af55eb64029c13b27d0b589890742ee404a62eb70c3",
+  "size": 340543,
   "name": {
     "en": "Two-step codes",
     "zh": "两步验证码"
@@ -36,11 +36,11 @@
     "mode": "resident",
     "program": "WinShunOtp.exe"
   },
-  "minWinShun": "0.99.17",
-  "releaseDate": "2026-12-22T05:10:32Z",
+  "minWinShun": "0.99.26",
+  "releaseDate": "2026-12-25T10:48:53Z",
   "dateAdded": "2026-12-22T05:10:47Z",
   "notes": {
-    "zh": "新插件：登录网站时要的 6 位两步验证码。输入 otp 和网站名，回车复制，不进剪贴板历史；剪贴板里有验证码链接或密钥时，输入 otp 就能添加，也可以截图识别二维码。能从 Bitwarden、KeePassXC、1Password、2FAS、Aegis、Proton、Ente 等导出的文件导入。密钥加密存在这台电脑上，不联网；换电脑或重装系统前请先导出。需要 Win顺 0.99.17。",
-    "en": "New plugin: the 6-digit codes of two-step sign-in. Type otp and a site's name, Enter copies the code, out of the clipboard histories; with a code's link or key on the clipboard, otp adds it, and a QR code can be read off the screen. Imports files exported from Bitwarden, KeePassXC, 1Password, 2FAS, Aegis, Proton, Ente and others. The keys are encrypted on this PC and never go online; export them before you change or reinstall the PC. Needs WinShun 0.99.17."
+    "zh": "两步验证码 1.0.1（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：更新插件 SDK，在繁體中文（zh_TW）环境下保持中文界面而非英文（#872）。权限不变。",
+    "en": "Two-step codes 1.0.1 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): updates plugin SDK so Traditional Chinese (zh_TW) falls back to Chinese instead of English (#872). Same permissions."
   }
 }

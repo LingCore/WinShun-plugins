@@ -6,10 +6,10 @@
     "search",
     "ai"
   ],
-  "version": "1.3.7",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.semantic-v1.3.7/winshun.semantic-1.3.7.wsplugin",
-  "sha256": "aebaba21c80a50a1459e0bbf6e32e94ecbaf1006646b0b8cac272462549a599d",
-  "size": 345231,
+  "version": "1.3.8",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.semantic-v1.3.8/winshun.semantic-1.3.8.wsplugin",
+  "sha256": "d2262936ff276a0814c4a92e0d218d8130ec68c40ffc667ba90da9ca0ec3d2d5",
+  "size": 346735,
   "name": {
     "zh": "按意思找",
     "en": "Search by meaning"
@@ -34,10 +34,10 @@
     "program": "WinShunSemantic.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-19T06:36:09Z",
+  "releaseDate": "2026-12-25T10:47:44Z",
   "dateAdded": "2026-11-01T08:10:33Z",
   "notes": {
-    "zh": "索引文件一时被别的程序占用时不再整个重建；数据文件夹打不开时 10 分钟后再试，不用等一天。权限不变。",
-    "en": "The index is no longer built anew when another program holds its file for a moment, and a data folder that does not open is tried again after 10 minutes instead of a day. Same permissions."
+    "zh": "按意思找 1.3.8（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：适配繁體中文（zh_TW）环境回退至中文界面而非英文（#872）。权限不变。",
+    "en": "Search by meaning 1.3.8 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): falls back to Chinese instead of English under Traditional Chinese (zh_TW) (#872). Same permissions."
   }
 }

@@ -6,10 +6,10 @@
     "windows",
     "search"
   ],
-  "version": "1.0.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.window-find-v1.0.0/winshun.window-find-1.0.0.wsplugin",
-  "sha256": "7b679787f25af9210626057f219e3367083c86a0e0501b6f752126627cc2dfc5",
-  "size": 347252,
+  "version": "1.1.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.window-find-v1.1.0/winshun.window-find-1.1.0.wsplugin",
+  "sha256": "effd5d1d0efdff6a7196b1d44f825c2839a7c89cb0eb79dd36ca77a518e7773c",
+  "size": 349589,
   "name": {
     "zh": "窗内定位",
     "en": "Find in window",
@@ -38,10 +38,10 @@
     "program": "WinShunWindowFind.exe"
   },
   "minWinShun": "0.46.0",
-  "releaseDate": "2026-12-17T10:12:49Z",
+  "releaseDate": "2026-12-25T10:46:33Z",
   "dateAdded": "2026-12-17T10:13:08Z",
   "notes": {
-    "zh": "- 经典列表与树形控件中直接打拼音或关键词定位条目\n- 按 Win+Alt+F 拼音搜索当前活动窗口内的按钮、标签页、列表项与开关，并实时高亮框选",
-    "en": "- 经典列表与树形控件中直接打拼音或关键词定位条目\n- 按 Win+Alt+F 拼音搜索当前活动窗口内的按钮、标签页、列表项与开关，并实时高亮框选"
+    "zh": "窗内定位 1.1.0（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：默认排除 Ditto.exe 避免列表盲打干扰，并在遇到受 UIPI 保护的管理员窗口时给出明确的权限提示（#865）；同步适配繁體中文環境（#872）。权限不变。",
+    "en": "Find in window 1.1.0 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): excludes Ditto.exe from blind list typing by default and shows a clear elevation notice on UIPI-blocked windows (#865); supports zh_TW locale (#872). Same permissions."
   }
 }

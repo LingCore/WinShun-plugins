@@ -6,10 +6,10 @@
     "search",
     "images"
   ],
-  "version": "1.0.56",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.56/winshun.ocr-search-1.0.56.wsplugin",
-  "sha256": "f1860e11982f416f77dd1fd79a2926a5ce977ab313bf5c4bc02181919ad2d2ce",
-  "size": 1496661,
+  "version": "1.0.57",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.57/winshun.ocr-search-1.0.57.wsplugin",
+  "sha256": "8000ba54bd96225c696eb3cf93431c7795d5ee816cdd7e72e1270f2382d2e410",
+  "size": 1502979,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.99.15",
-  "releaseDate": "2026-12-21T03:35:09Z",
+  "minWinShun": "0.99.26",
+  "releaseDate": "2026-12-25T10:47:29Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "随 Win顺 0.99.15 同步更新窗口代码：圣诞、春节主题下，窗口变高变矮时左上角和右上角的图片不再跟着变大变小、变浓变淡。权限不变。",
-    "en": "Updated with WinShun 0.99.15's window code: in the Christmas and Spring Festival themes, the pictures in the top corners no longer resize or fade as a window grows. Same permissions."
+    "zh": "图片文字搜索 1.0.57（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：新增原生繁體中文（台灣）翻譯目錄（#872），同步共享 IdleTrim 内存归还更新。权限不变。",
+    "en": "Image text search 1.0.57 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): embeds Traditional Chinese (zh_TW) translations (#872) and updates shared IdleTrim memory handling. Same permissions."
   }
 }

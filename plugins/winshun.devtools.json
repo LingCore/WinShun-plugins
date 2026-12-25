@@ -5,10 +5,10 @@
   "categories": [
     "developer"
   ],
-  "version": "1.0.31",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.31/winshun.devtools-1.0.31.wsplugin",
-  "sha256": "a27ec316f7197d9c9313fc487404b6e4bf068be5acba06d852cd1026e4827d64",
-  "size": 1164822,
+  "version": "1.0.32",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.32/winshun.devtools-1.0.32.wsplugin",
+  "sha256": "f74617a3e2cf89d21c2efaee54861dca54cfd0384f2ed889ef48be452f76f296",
+  "size": 1169236,
   "name": {
     "en": "Developer tools",
     "zh": "开发工具"
@@ -33,11 +33,11 @@
     "mode": "resident",
     "program": "WinShunDevTools.exe"
   },
-  "minWinShun": "0.99.15",
-  "releaseDate": "2026-12-21T03:34:56Z",
+  "minWinShun": "0.99.26",
+  "releaseDate": "2026-12-25T10:47:06Z",
   "dateAdded": "2026-11-18T10:12:26Z",
   "notes": {
-    "zh": "随 Win顺 0.99.15 同步更新窗口代码：圣诞、春节主题下，窗口变高变矮时左上角和右上角的图片不再跟着变大变小、变浓变淡。权限不变。",
-    "en": "Updated with WinShun 0.99.15's window code: in the Christmas and Spring Festival themes, the pictures in the top corners no longer resize or fade as a window grows. Same permissions."
+    "zh": "开发工具 1.0.32（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：新增原生繁體中文（台灣）翻譯目錄（#872），同步共享 IdleTrim 内存归还更新。权限不变。",
+    "en": "Developer tools 1.0.32 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): embeds Traditional Chinese (zh_TW) translations (#872) and updates shared IdleTrim memory handling. Same permissions."
   }
 }

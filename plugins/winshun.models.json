@@ -6,10 +6,10 @@
     "files",
     "developer"
   ],
-  "version": "1.1.5",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.1.5/winshun.models-1.1.5.wsplugin",
-  "sha256": "95ef11252be3189cf434414526a9fcf739706b49ff5099ed8936d881a8cccb95",
-  "size": 1349238,
+  "version": "1.1.6",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.models-v1.1.6/winshun.models-1.1.6.wsplugin",
+  "sha256": "35f43aba790a79a591f44cf67967917af36f35a2df65461c792ac346ad6db485",
+  "size": 1353736,
   "name": {
     "en": "Model preview",
     "zh": "模型预览"
@@ -35,11 +35,11 @@
     "mode": "resident",
     "program": "WinShunModels.exe"
   },
-  "minWinShun": "0.99.15",
-  "releaseDate": "2026-12-21T03:35:03Z",
+  "minWinShun": "0.99.26",
+  "releaseDate": "2026-12-25T10:47:21Z",
   "dateAdded": "2026-12-11T08:07:37Z",
   "notes": {
-    "zh": "随 Win顺 0.99.15 同步更新窗口代码：圣诞、春节主题下，窗口变高变矮时左上角和右上角的图片不再跟着变大变小、变浓变淡。权限不变。",
-    "en": "Updated with WinShun 0.99.15's window code: in the Christmas and Spring Festival themes, the pictures in the top corners no longer resize or fade as a window grows. Same permissions."
+    "zh": "模型预览 1.1.6（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：新增原生繁體中文（台灣）翻譯目錄（#872），同步共享 IdleTrim 内存归还更新。权限不变。",
+    "en": "Model preview 1.1.6 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): embeds Traditional Chinese (zh_TW) translations (#872) and updates shared IdleTrim memory handling. Same permissions."
   }
 }

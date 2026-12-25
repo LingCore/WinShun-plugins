@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.0.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.media-v1.0.0/winshun.media-1.0.0.wsplugin",
-  "sha256": "38d17323ad5ef9f2d25a43fd0d05b90a601239cffd3ffb98163803296e872065",
-  "size": 56669452,
+  "version": "1.0.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.media-v1.0.1/winshun.media-1.0.1.wsplugin",
+  "sha256": "e2b81e44437f0c5ae0de54a2e4ae5c9621bf5614434680ff58aa30fd638b7d56",
+  "size": 56670333,
   "name": {
     "en": "Media preview",
     "zh": "媒体预览增强"
@@ -32,11 +32,11 @@
     "mode": "once",
     "program": "WinShunMediaDecode.exe"
   },
-  "minWinShun": "0.99.22",
-  "releaseDate": "2026-12-23T10:24:31Z",
+  "minWinShun": "0.99.26",
+  "releaseDate": "2026-12-25T10:48:35Z",
   "dateAdded": "2026-12-23T10:24:50Z",
   "notes": {
-    "zh": "媒体预览增强 1.0.0（同步 Win顺 0.99.22，LingCore/WinShun@f3355115）：为空格预览和预览窗补充独立的 FFmpeg（LGPL）视频与音频解码兜底，自动接管系统播不了的索尼相机 H.265 10-bit 4:2:2 + LPCM MP4、未装 HEVC/AV1 扩展的视频、MKV/MOV/MXF/ProRes 以及高精度 WAV/FLAC；仅在需要时于隔离进程启动，关闭预览即退出释放全部内存。",
-    "en": "Media preview 1.0.0 (WinShun 0.99.22, LingCore/WinShun@f3355115): adds an isolated FFmpeg (LGPL) fallback decoder for Space and Alt+P previews, automatically handling Sony H.265 10-bit 4:2:2 + LPCM MP4, HEVC/AV1 without Windows extensions, MKV/MOV/MXF/ProRes, and high-bit-depth WAV/FLAC; runs only while previewing and frees all memory on close."
+    "zh": "媒体预览增强 1.0.1（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：更新插件 SDK，在繁體中文（zh_TW）环境下保持中文界面而非英文（#872）。权限不变。",
+    "en": "Media preview 1.0.1 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): updates plugin SDK so Traditional Chinese (zh_TW) falls back to Chinese instead of English (#872). Same permissions."
   }
 }

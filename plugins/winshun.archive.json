@@ -6,10 +6,10 @@
     "search",
     "files"
   ],
-  "version": "1.0.5",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.archive-v1.0.5/winshun.archive-1.0.5.wsplugin",
-  "sha256": "d0d985a142c3e1950a8e005b42a42d26728d18fe3c023a091b0da7e0a2cc6c52",
-  "size": 574690,
+  "version": "1.0.6",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.archive-v1.0.6/winshun.archive-1.0.6.wsplugin",
+  "sha256": "9989384f878d8b8acc84acca95a0805611f1b19e58c8097035daabbb24dba20f",
+  "size": 583309,
   "name": {
     "en": "Archive search",
     "zh": "压缩包搜索"
@@ -33,11 +33,11 @@
     "mode": "resident",
     "program": "WinShunArchive.exe"
   },
-  "minWinShun": "0.97.0",
-  "releaseDate": "2026-12-17T00:28:59Z",
+  "minWinShun": "0.99.26",
+  "releaseDate": "2026-12-25T10:47:52Z",
   "dateAdded": "2026-11-25T09:00:45Z",
   "notes": {
-    "zh": "随 Win顺 0.97.0 重新编译，功能不变，需要 Win顺 0.97.0。权限不变。",
-    "en": "Rebuilt along with WinShun 0.97.0, which it needs; nothing it does has changed. Same permissions."
+    "zh": "压缩包搜索 1.0.6（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：更新插件 SDK，在繁體中文（zh_TW）环境下保持中文界面而非英文（#872）。权限不变。",
+    "en": "Archive search 1.0.6 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): updates plugin SDK so Traditional Chinese (zh_TW) falls back to Chinese instead of English (#872). Same permissions."
   }
 }

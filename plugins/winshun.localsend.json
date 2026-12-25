@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.0.15",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localsend-v1.0.15/winshun.localsend-1.0.15.wsplugin",
-  "sha256": "240df0c937c3f557a7f63b98b3bba3409cb80b35361a8434410ea998f7415179",
-  "size": 486581,
+  "version": "1.0.16",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localsend-v1.0.16/winshun.localsend-1.0.16.wsplugin",
+  "sha256": "f5f35a5a99c089621fdc5775acf8dbb6ed3dfcb84b1dc1c5389758e41fe033f7",
+  "size": 487037,
   "name": {
     "zh": "局域网传输",
     "en": "LAN transfer"
@@ -36,10 +36,10 @@
     "program": "WinShunLocalSend.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-19T06:36:04Z",
+  "releaseDate": "2026-12-25T10:48:23Z",
   "dateAdded": "2026-11-01T08:10:31Z",
   "notes": {
-    "zh": "身份文件一时被别的程序占用时不再换成新身份，别的设备仍认得这台电脑。权限不变。",
-    "en": "An identity file held by another program for a moment is no longer replaced: other devices still know this PC. Same permissions."
+    "zh": "局域网传输 1.0.16（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：更新插件 SDK，在繁體中文（zh_TW）环境下保持中文界面而非英文（#872）。权限不变。",
+    "en": "LAN transfer 1.0.16 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): updates plugin SDK so Traditional Chinese (zh_TW) falls back to Chinese instead of English (#872). Same permissions."
   }
 }

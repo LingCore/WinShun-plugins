@@ -5,10 +5,10 @@
   "categories": [
     "ai"
   ],
-  "version": "1.2.7",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localmodel-v1.2.7/winshun.localmodel-1.2.7.wsplugin",
-  "sha256": "9ea163735e1d139401c538e2e61934506554ba2cc7d196d86f9b3ad02413c454",
-  "size": 33549978,
+  "version": "1.2.8",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localmodel-v1.2.8/winshun.localmodel-1.2.8.wsplugin",
+  "sha256": "abb0f2f4176ccfc98e9fb6a57d0033f5f0bdf5ba1480efd0729fbc9f39a03b36",
+  "size": 33553724,
   "name": {
     "zh": "本地模型",
     "en": "Local models"
@@ -35,10 +35,10 @@
     "program": "WinShunLocalModel.exe"
   },
   "minWinShun": "0.49.0",
-  "releaseDate": "2026-12-19T06:36:04Z",
+  "releaseDate": "2026-12-25T10:46:51Z",
   "dateAdded": "2026-11-26T06:50:21Z",
   "notes": {
-    "zh": "选“只用 CPU”时完全不碰显卡驱动：以前驱动一加载就卡住的电脑，用 CPU 也起不来（#733）。权限不变。",
-    "en": "“The CPU only” leaves the graphics driver alone: where the driver hung as it was loaded, the model never started on the CPU either (#733). Same permissions."
+    "zh": "本地模型 1.2.8（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：GPU 启动发生静默崩溃时自动回退 CPU 并在界面与诊断日志中上报具体退出码（#861）；同步支援繁體中文環境下維持中文介面（#872）。权限不变。",
+    "en": "Local models 1.2.8 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): automatically falls back to CPU on silent GPU startup crashes and surfaces exit codes in UI and diagnostics (#861); keeps Chinese UI under zh_TW (#872). Same permissions."
   }
 }

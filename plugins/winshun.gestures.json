@@ -5,10 +5,10 @@
   "categories": [
     "windows"
   ],
-  "version": "2.13.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.13.1/winshun.gestures-2.13.1.wsplugin",
-  "sha256": "965807023bfe0ff36c835edc12c29716779ee21a69966122d95836fcfa06a02b",
-  "size": 1840556,
+  "version": "2.13.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.gestures-v2.13.2/winshun.gestures-2.13.2.wsplugin",
+  "sha256": "66aa1968790644a8a4258699ac1a90e97bb7aae22092bbdd6fdeae9afa9d4a2f",
+  "size": 1846775,
   "name": {
     "zh": "鼠标手势",
     "en": "Mouse gestures"
@@ -39,10 +39,10 @@
     "program": "WinShunGestures.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-23T06:41:16Z",
+  "releaseDate": "2026-12-25T10:47:14Z",
   "dateAdded": "2026-11-18T02:57:12Z",
   "notes": {
-    "zh": "鼠标手势 2.13.1（同步 Win顺 0.99.21，LingCore/WinShun@e4c9c222）：补全手势画板 PadReader 重置录入状态时的属性变更通知，避免录制面板界面偶发不刷新。权限不变。",
-    "en": "Mouse gestures 2.13.1 (WinShun 0.99.21, LingCore/WinShun@e4c9c222): emits the missing Q_PROPERTY NOTIFY signal when PadReader resets recording state so the gesture pad UI stays in sync. Same permissions."
+    "zh": "鼠标手势 2.13.2（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：新增原生繁體中文（台灣）翻譯目錄（#872），同步编辑器细节优化与共享 IdleTrim 内存归还更新。权限不变。",
+    "en": "Mouse gestures 2.13.2 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): embeds Traditional Chinese (zh_TW) translations (#872), refines editor UI details, and updates shared IdleTrim memory handling. Same permissions."
   }
 }
