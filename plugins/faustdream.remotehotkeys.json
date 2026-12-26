@@ -1,0 +1,40 @@
+{
+  "id": "faustdream.remotehotkeys",
+  "repo": "FaustDream/winshun-remote-hotkeys",
+  "autoUpdate": true,
+  "categories": [
+    "system",
+    "productivity"
+  ],
+  "version": "1.0.0",
+  "url": "https://github.com/FaustDream/winshun-remote-hotkeys/releases/download/v1.0.0/faustdream.remotehotkeys-1.0.0.wsplugin",
+  "sha256": "073bd3c805147a4baecb6ad0c1b15d6020d08920ae036da3a66c29072682bf44",
+  "size": 58718,
+  "name": {
+    "zh": "远程控制时暂停快捷键",
+    "en": "Pause Hotkeys on Remote Control"
+  },
+  "description": {
+    "zh": "电脑被远程控制时暂停 Win顺 及其插件的快捷键，控制结束后自动恢复；系统自带快捷键不受影响。",
+    "en": "Pause WinShun and plugin shortcuts while this PC is remotely controlled, then restore them. System shortcuts stay untouched."
+  },
+  "author": "FaustDream",
+  "license": "MIT",
+  "homepage": "https://github.com/FaustDream/winshun-remote-hotkeys",
+  "keywords": [
+    "远控",
+    "rctrl",
+    "remotehotkeys"
+  ],
+  "permissions": [
+    "files:write",
+    "files:read"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "python"
+  },
+  "minWinShun": "0.46.0",
+  "releaseDate": "2026-12-26T04:44:21Z",
+  "dateAdded": "2026-12-26T04:44:47Z"
+}
