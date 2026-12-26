@@ -39,6 +39,7 @@ OFFICIAL_NATIVE = {
     "winshun.break": ("WinShunBreak.exe", (), "break-plugin"),
     "winshun.capture": ("WinShunCapture.exe", ("WinShunCaptureApp.dll",), "capture-plugin"),
     "winshun.cloudbackup": ("WinShunCloudBackup.exe", (), "cloudbackup-plugin"),
+    "winshun.deskbox": ("WinShunDeskBox.exe", (), "deskbox-plugin"),
     "winshun.devtools": ("WinShunDevTools.exe", ("WinShunDevToolsApp.dll",), "devtools-plugin"),
     "winshun.explorer-tabs": ("WinShunExplorerTabs.exe", (), "explorer-tabs-plugin"),
     "winshun.expander": ("WinShunExpander.exe", (), "expander-plugin"),

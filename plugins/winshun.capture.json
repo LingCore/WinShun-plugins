@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.8.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.8.1/winshun.capture-1.8.1.wsplugin",
-  "sha256": "ef2fd1970cf56482969eeebcac300bb71794042d1e5889ee5eea6bdf942af33c",
-  "size": 12780780,
+  "version": "1.9.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.9.0/winshun.capture-1.9.0.wsplugin",
+  "sha256": "24fa8629189ef4e50748e1356ac8541b708c81a680247dec5ce6be58447e4f83",
+  "size": 12791199,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-25T13:19:27Z",
+  "releaseDate": "2026-12-26T11:10:01Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图与录屏 1.8.1（同步 Win顺 0.99.27，LingCore/WinShun@d625fa5e）：切换或移除 OCR 语言包/自定义/精准模型后立即重载读取器并失效贴图 OCR 缓存；非中英文语言包活跃时高亮地球按钮并显示提示条，一键换回中英文并立即重读（气泡卡片同步提示，#861）；识别到完整链接或无协议裸域名时，网页搜索按钮自动变为打开网址。权限不变。",
-    "en": "Screenshot and recording 1.8.1 (WinShun 0.99.27, LingCore/WinShun@d625fa5e): reloads cached OCR readers and invalidates pin OCR caches immediately on model changes; highlights the globe button with a one-click Switch to CN/EN banner whenever a non-Chinese language pack is active (#861); turns the web button into Open URL for recognized links and bare domains. Same permissions."
+    "zh": "截图与录屏 1.9.0。识别文字后可自动复制，默认关闭。改善小截图识字，切回中英文时重新翻译。需要 Win顺 0.23.0 或更新版本。源码 LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a。",
+    "en": "Screenshot and recording 1.9.0. Optional automatic copying after OCR, improved short-line recognition and refreshed translations after switching back to Chinese and English. Requires WinShun 0.23.0 or newer. Source LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a."
   }
 }

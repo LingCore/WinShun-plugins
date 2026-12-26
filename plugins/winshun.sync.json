@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.0.7",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.sync-v1.0.7/winshun.sync-1.0.7.wsplugin",
-  "sha256": "e30f90f4e069923e6aaea89c30a79c8fb14d8eef12a7055b1da897861f610a0d",
-  "size": 419405,
+  "version": "1.0.8",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.sync-v1.0.8/winshun.sync-1.0.8.wsplugin",
+  "sha256": "11417df4ccb8f71d7d0eac97f7adc2cb7bdf74575a2d368c51ef8e42e7e71c41",
+  "size": 419591,
   "name": {
     "zh": "剪贴板同步",
     "en": "Clipboard sync"
@@ -37,10 +37,10 @@
     "program": "WinShunSync.exe"
   },
   "minWinShun": "0.42.0",
-  "releaseDate": "2026-12-25T10:49:01Z",
+  "releaseDate": "2026-12-26T11:10:44Z",
   "dateAdded": "2026-11-20T07:25:21Z",
   "notes": {
-    "zh": "剪贴板同步 1.0.7（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：更新插件 SDK，在繁體中文（zh_TW）环境下保持中文界面而非英文（#872）。权限不变。",
-    "en": "Clipboard sync 1.0.7 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): updates plugin SDK so Traditional Chinese (zh_TW) falls back to Chinese instead of English (#872). Same permissions."
+    "zh": "剪贴板同步 1.0.8。同步支持托盘菜单回调的 C++ SDK。权限不变。需要 Win顺 0.42.0 或更新版本。源码 LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a。",
+    "en": "Clipboard sync 1.0.8. Built with the updated C++ SDK supporting tray menu callbacks. Permissions are unchanged. Requires WinShun 0.42.0 or newer. Source LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a."
   }
 }

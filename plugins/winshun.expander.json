@@ -1,14 +1,14 @@
 {
   "id": "winshun.expander",
   "repo": "LingCore/WinShun-plugins",
-  "autoUpdate": true,
+  "autoUpdate": false,
   "categories": [
     "productivity"
   ],
-  "version": "1.1.2",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.expander-v1.1.2/winshun.expander-1.1.2.wsplugin",
-  "sha256": "0a77ee06aaf980c5a0acaccfd83175218be5616e1fc69573762da4ef3b3566c4",
-  "size": 207194,
+  "version": "1.1.3",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.expander-v1.1.3/winshun.expander-1.1.3.wsplugin",
+  "sha256": "2a9b07cdadb2b3eb921a099953818adebf4c6dcb9c1145c108211d5edf0e632b",
+  "size": 207564,
   "name": {
     "zh": "缩写展开",
     "en": "Text expander"
@@ -32,10 +32,10 @@
     "program": "WinShunExpander.exe"
   },
   "minWinShun": "0.41.0",
-  "releaseDate": "2026-12-25T10:48:08Z",
+  "releaseDate": "2026-12-26T11:10:07Z",
   "dateAdded": "2026-11-19T15:08:45Z",
   "notes": {
-    "zh": "缩写展开 1.1.2（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：更新插件 SDK，在繁體中文（zh_TW）环境下保持中文界面而非英文（#872）。权限不变。",
-    "en": "Text expander 1.1.2 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): updates plugin SDK so Traditional Chinese (zh_TW) falls back to Chinese instead of English (#872). Same permissions."
+    "zh": "缩写展开 1.1.3。同步支持托盘菜单回调的 C++ SDK。权限不变。需要 Win顺 0.41.0 或更新版本。源码 LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a。",
+    "en": "Text expander 1.1.3. Built with the updated C++ SDK supporting tray menu callbacks. Permissions are unchanged. Requires WinShun 0.41.0 or newer. Source LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a."
   }
 }

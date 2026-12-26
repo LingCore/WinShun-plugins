@@ -6,10 +6,10 @@
     "search",
     "images"
   ],
-  "version": "1.0.58",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.58/winshun.ocr-search-1.0.58.wsplugin",
-  "sha256": "8e4d0ab5e3bd5c9a7827380823089d4a56c936a40f971d1fb59d2746219bb3f5",
-  "size": 1503083,
+  "version": "1.0.59",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.59/winshun.ocr-search-1.0.59.wsplugin",
+  "sha256": "79a844efb66af979cdb0178893ba9b313beac4c32ce4de4f3824d9b6a40f8ca2",
+  "size": 1505602,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.99.27",
-  "releaseDate": "2026-12-25T13:19:17Z",
+  "minWinShun": "0.99.28",
+  "releaseDate": "2026-12-26T11:10:32Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "图片文字搜索 1.0.58（同步 Win顺 0.99.27，LingCore/WinShun@d625fa5e）：随主程序共享 OCR 模块同步更新发版。权限不变。",
-    "en": "Image text search 1.0.58 (WinShun 0.99.27, LingCore/WinShun@d625fa5e): rebuilt with updated shared OCR file utilities from WinShun 0.99.27. Same permissions."
+    "zh": "图片文字搜索 1.0.59。更新共享识别引擎，改善单行小图识别。需要 Win顺 0.99.28 或更新版本。源码 LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a。",
+    "en": "Image text search 1.0.59. Updates the shared OCR engine for small single-line images. Requires WinShun 0.99.28 or newer. Source LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a."
   }
 }

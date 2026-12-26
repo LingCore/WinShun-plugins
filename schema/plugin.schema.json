@@ -167,5 +167,5 @@
       }
     }
   },
-  "allOf": [{"if": {"required": ["runtime"], "properties": {"runtime": {"required": ["program"], "properties": {"program": {"enum": ["WinShunBookmarks.exe", "WinShunBreak.exe", "WinShunCapture.exe", "WinShunLocalSend.exe", "WinShunSemantic.exe", "WinShunTranslate.exe"]}}}}}, "then": {"properties": {"id": {"enum": ["winshun.bookmarks", "winshun.break", "winshun.capture", "winshun.localsend", "winshun.semantic", "winshun.translate"]}}}}]
+  "allOf": [{"if": {"required": ["runtime"], "properties": {"runtime": {"required": ["program"], "properties": {"program": {"enum": ["WinShunBookmarks.exe", "WinShunBreak.exe", "WinShunCapture.exe", "WinShunDeskBox.exe", "WinShunLocalSend.exe", "WinShunSemantic.exe", "WinShunTranslate.exe"]}}}}}, "then": {"properties": {"id": {"enum": ["winshun.bookmarks", "winshun.break", "winshun.capture", "winshun.deskbox", "winshun.localsend", "winshun.semantic", "winshun.translate"]}}}}]
 }

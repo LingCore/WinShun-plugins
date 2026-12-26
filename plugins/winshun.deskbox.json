@@ -1,0 +1,49 @@
+{
+  "id": "winshun.deskbox",
+  "repo": "LingCore/WinShun-plugins",
+  "autoUpdate": false,
+  "categories": [
+    "files",
+    "productivity"
+  ],
+  "version": "1.11.4",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.deskbox-v1.11.4/winshun.deskbox-1.11.4.wsplugin",
+  "sha256": "84585de8b7c71dd098fae114906cb81aeb969c425a2cb3521e42ab76219de1a4",
+  "size": 777923,
+  "name": {
+    "zh": "桌面盒子",
+    "zh_TW": "桌面盒子",
+    "en": "Desktop Boxes"
+  },
+  "description": {
+    "zh": "轻量贴壁纸桌面收纳盒：真实文件夹映射、直连 Win顺 索引的智能盒子、一键速览置顶、隐私遮蔽与可撤销自动归类，不注入资源管理器",
+    "zh_TW": "輕量貼桌布桌面收納盒：真實資料夾映射、直連 Win順 索引的智慧盒子、一鍵速覽置頂、隱私遮蔽與可復原自動歸類，不注入檔案總管",
+    "en": "Lightweight wallpaper-layer desktop boxes: real-folder portals, WinShun-indexed smart boxes, instant Peek, privacy shield, and undoable auto-organize with zero Explorer injection"
+  },
+  "author": "LingCore",
+  "license": "MIT",
+  "homepage": "https://github.com/LingCore/WinShun",
+  "keywords": [
+    "盒子",
+    "桌面",
+    "desk",
+    "box"
+  ],
+  "permissions": [
+    "files:write",
+    "ui",
+    "winshun:search",
+    "winshun:open"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "WinShunDeskBox.exe"
+  },
+  "minWinShun": "0.60.0",
+  "releaseDate": "2026-12-26T11:10:01Z",
+  "dateAdded": "2026-12-26T11:10:47Z",
+  "notes": {
+    "zh": "桌面盒子 1.11.4。新增桌面盒子。可映射文件夹、筛选文件和预览整理。拖入分类盒会移动文件，按住 Ctrl 拖入可复制。需要 Win顺 0.60.0 或更新版本。源码 LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a。",
+    "en": "Desktop Boxes 1.11.4. Map folders, filter files and preview moves. Drop into a category to move files, or hold Ctrl to copy. Requires WinShun 0.60.0 or newer. Source LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a."
+  }
+}

@@ -6,10 +6,10 @@
     "search",
     "ai"
   ],
-  "version": "1.3.8",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.semantic-v1.3.8/winshun.semantic-1.3.8.wsplugin",
-  "sha256": "d2262936ff276a0814c4a92e0d218d8130ec68c40ffc667ba90da9ca0ec3d2d5",
-  "size": 346735,
+  "version": "1.3.9",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.semantic-v1.3.9/winshun.semantic-1.3.9.wsplugin",
+  "sha256": "eb8fda4029326c228f8e63c7363d7601e62150083e7d2aa18220f266362dd182",
+  "size": 346736,
   "name": {
     "zh": "按意思找",
     "en": "Search by meaning"
@@ -34,10 +34,10 @@
     "program": "WinShunSemantic.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-25T10:47:44Z",
+  "releaseDate": "2026-12-26T11:10:41Z",
   "dateAdded": "2026-11-01T08:10:33Z",
   "notes": {
-    "zh": "按意思找 1.3.8（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：适配繁體中文（zh_TW）环境回退至中文界面而非英文（#872）。权限不变。",
-    "en": "Search by meaning 1.3.8 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): falls back to Chinese instead of English under Traditional Chinese (zh_TW) (#872). Same permissions."
+    "zh": "按意思找 1.3.9。同步支持托盘菜单回调的 C++ SDK。权限不变。需要 Win顺 0.17.0 或更新版本。源码 LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a。",
+    "en": "Search by meaning 1.3.9. Built with the updated C++ SDK supporting tray menu callbacks. Permissions are unchanged. Requires WinShun 0.17.0 or newer. Source LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a."
   }
 }

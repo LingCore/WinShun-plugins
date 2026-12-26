@@ -5,10 +5,10 @@
   "categories": [
     "developer"
   ],
-  "version": "1.0.32",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.32/winshun.devtools-1.0.32.wsplugin",
-  "sha256": "f74617a3e2cf89d21c2efaee54861dca54cfd0384f2ed889ef48be452f76f296",
-  "size": 1169236,
+  "version": "1.0.33",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.devtools-v1.0.33/winshun.devtools-1.0.33.wsplugin",
+  "sha256": "1812f12c53c0325d7e2578e876a65b28c2fe09a18fb34ee55ef9ffdb3aeacf5e",
+  "size": 1169283,
   "name": {
     "en": "Developer tools",
     "zh": "开发工具"
@@ -33,11 +33,11 @@
     "mode": "resident",
     "program": "WinShunDevTools.exe"
   },
-  "minWinShun": "0.99.26",
-  "releaseDate": "2026-12-25T10:47:06Z",
+  "minWinShun": "0.99.28",
+  "releaseDate": "2026-12-26T11:10:07Z",
   "dateAdded": "2026-11-18T10:12:26Z",
   "notes": {
-    "zh": "开发工具 1.0.32（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：新增原生繁體中文（台灣）翻譯目錄（#872），同步共享 IdleTrim 内存归还更新。权限不变。",
-    "en": "Developer tools 1.0.32 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): embeds Traditional Chinese (zh_TW) translations (#872) and updates shared IdleTrim memory handling. Same permissions."
+    "zh": "开发工具 1.0.33。同步支持托盘菜单回调的 C++ SDK。权限不变。需要 Win顺 0.99.28 或更新版本。源码 LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a。",
+    "en": "Developer tools 1.0.33. Built with the updated C++ SDK supporting tray menu callbacks. Permissions are unchanged. Requires WinShun 0.99.28 or newer. Source LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a."
   }
 }

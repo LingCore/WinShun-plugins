@@ -5,10 +5,10 @@
   "categories": [
     "files"
   ],
-  "version": "1.0.16",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localsend-v1.0.16/winshun.localsend-1.0.16.wsplugin",
-  "sha256": "f5f35a5a99c089621fdc5775acf8dbb6ed3dfcb84b1dc1c5389758e41fe033f7",
-  "size": 487037,
+  "version": "1.0.17",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.localsend-v1.0.17/winshun.localsend-1.0.17.wsplugin",
+  "sha256": "9db8f37e7188c3ffddb8000c16d9516e7dc7da3bdd5fa36c98dfbbff5b37ad19",
+  "size": 487260,
   "name": {
     "zh": "局域网传输",
     "en": "LAN transfer"
@@ -36,10 +36,10 @@
     "program": "WinShunLocalSend.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-25T10:48:23Z",
+  "releaseDate": "2026-12-26T11:10:14Z",
   "dateAdded": "2026-11-01T08:10:31Z",
   "notes": {
-    "zh": "局域网传输 1.0.16（同步 Win顺 0.99.26，LingCore/WinShun@1a2c0160）：更新插件 SDK，在繁體中文（zh_TW）环境下保持中文界面而非英文（#872）。权限不变。",
-    "en": "LAN transfer 1.0.16 (WinShun 0.99.26, LingCore/WinShun@1a2c0160): updates plugin SDK so Traditional Chinese (zh_TW) falls back to Chinese instead of English (#872). Same permissions."
+    "zh": "局域网传输 1.0.17。同步支持托盘菜单回调的 C++ SDK。权限不变。需要 Win顺 0.17.0 或更新版本。源码 LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a。",
+    "en": "LAN transfer 1.0.17. Built with the updated C++ SDK supporting tray menu callbacks. Permissions are unchanged. Requires WinShun 0.17.0 or newer. Source LingCore/WinShun@7e94edf15f27fa900fbaee1b313cdddbf5ae040a."
   }
 }
