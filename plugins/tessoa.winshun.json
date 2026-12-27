@@ -1,0 +1,43 @@
+{
+  "id": "tessoa.winshun",
+  "repo": "Tessoa/WinShun.Plugin.Tessoa",
+  "autoUpdate": true,
+  "review": "unreviewed-native",
+  "categories": [
+    "files",
+    "search"
+  ],
+  "version": "0.1.1",
+  "url": "https://github.com/Tessoa/WinShun.Plugin.Tessoa/releases/download/v0.1.1/tessoa.winshun-0.1.1.wsplugin",
+  "sha256": "cd21551f9a6cb7ec1339e043105ef08742209c3e6d8ca6a655175d8dbeb1217e",
+  "size": 200844,
+  "name": "Tessoa",
+  "description": {
+    "zh": "搜索和切换 Tessoa 标签页、分屏，从 Win顺 的搜索结果打开文件夹或定位文件。",
+    "en": "Find and switch Tessoa tabs and panes, open folders and locate files from WinShun."
+  },
+  "author": "Tessoa",
+  "license": "MIT",
+  "homepage": "https://github.com/Tessoa/WinShun.Plugin.Tessoa",
+  "keywords": [
+    "tessoa",
+    "ttab",
+    "tsetup"
+  ],
+  "permissions": [
+    "processes",
+    "ui",
+    "files:read"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "winshun-tessoa.exe"
+  },
+  "minWinShun": "0.99.24",
+  "releaseDate": "2026-12-24T08:30:49Z",
+  "dateAdded": "2026-12-24T08:12:39Z",
+  "notes": {
+    "zh": "- 修正旧版方形 T 图标。「已安装」列表、`ttab`、`tessoa` 和 `tsetup` 现在使用 Tessoa 的文件夹图标，随 Win顺 背景明暗切换。\n- 右键菜单用文件夹表示打开，用放大镜表示定位。插件权限和配置项保持不变。\n\n下载后无需解压，在 **Win顺 → 设置 → 插件 → 已安装 → 添加插件 → 压缩包（.zip / .wsplugin）** 选择安装包。已装 v0.1.0 可直接覆盖安装。插件包含原生程序，Win顺 可能提示尚未审核。\n\n[安装与使用指南](https://github.com/Tessoa/WinShun.Plugin.Tessoa/blob/v0.1.1/docs/安装指南.md) · [源码](https://github.com/Tessoa/WinShun.Plugin.Tessoa/tree/v0.1.1) · [校验文件](https://github.com/Tessoa/WinShun.Plugin.Tessoa/releases/download/v0.1.1/SHA256SUMS.txt)",
+    "en": "**[下载 Tessoa 插件 v0.1.1 · Windows x64](https://github.com/Tessoa/WinShun.Plugin.Tessoa/releases/download/v0.1.1/tessoa.winshun-0.1.1.wsplugin)**"
+  }
+}
