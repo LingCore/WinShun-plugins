@@ -6,10 +6,10 @@
   "categories": [
     "productivity"
   ],
-  "version": "1.0.11",
-  "url": "https://github.com/lanke683/lanke.shortcut-panel/releases/download/v1.0.11/lanke.shortcut-panel-1.0.11.wsplugin",
-  "sha256": "2856bfdbca3f0cc8ef771ea7b00125a282205840b7fbf00749080bb1c4a114cd",
-  "size": 798577,
+  "version": "1.0.12",
+  "url": "https://github.com/lanke683/lanke.shortcut-panel/releases/download/v1.0.12/lanke.shortcut-panel-1.0.12.wsplugin",
+  "sha256": "43dccb2880ed9f42f84a2d3e1a7e7dc1fcf3e283ff929a954d15b3eb52eeef85",
+  "size": 940088,
   "name": {
     "zh": "捷径面板",
     "en": "Shortcut Panel"
@@ -33,6 +33,6 @@
     "program": "shortcut-panel.exe"
   },
   "minWinShun": "0.22.0",
-  "releaseDate": "2026-12-26T19:35:27Z",
+  "releaseDate": "2026-12-27T15:52:03Z",
   "dateAdded": "2026-12-21T12:08:49Z"
 }
