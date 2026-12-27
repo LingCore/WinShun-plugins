@@ -3,6 +3,9 @@
   "repo": "lanke683/lanke.shortcut-panel",
   "autoUpdate": true,
   "review": "unreviewed-native",
+  "categories": [
+    "productivity"
+  ],
   "version": "1.0.11",
   "url": "https://github.com/lanke683/lanke.shortcut-panel/releases/download/v1.0.11/lanke.shortcut-panel-1.0.11.wsplugin",
   "sha256": "2856bfdbca3f0cc8ef771ea7b00125a282205840b7fbf00749080bb1c4a114cd",
