@@ -1,0 +1,43 @@
+{
+  "id": "erkundensie.restcue",
+  "repo": "ErkundenSie/RestCue-WinShun",
+  "autoUpdate": true,
+  "review": "unreviewed-native",
+  "categories": [
+    "productivity"
+  ],
+  "version": "1.0.0",
+  "url": "https://github.com/ErkundenSie/RestCue-WinShun/releases/download/v1.0.0/erkundensie.restcue-1.0.0.wsplugin",
+  "sha256": "5949c5a88081a47a4143c747b7cb971e7069556a202a6dde11bc774b20a95904",
+  "size": 255358,
+  "name": {
+    "zh": "RestCue 休息提醒",
+    "en": "RestCue"
+  },
+  "description": {
+    "zh": "轻量的桌面休息提醒：青绿渐变透明进度环、多屏可调遮罩、温和眨眼提示与强制休息",
+    "en": "Lightweight eye-rest reminder with translucent teal progress ring, multi-monitor dim veil, gentle blink cue, and optional forced rest"
+  },
+  "author": "ErkundenSie",
+  "license": "MIT",
+  "homepage": "https://github.com/ErkundenSie/RestCue-WinShun",
+  "keywords": [
+    "rest",
+    "restcue",
+    "休息提醒"
+  ],
+  "permissions": [
+    "ui"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "RestCuePlugin.exe"
+  },
+  "minWinShun": "0.55.0",
+  "releaseDate": "2026-12-28T05:22:20Z",
+  "dateAdded": "2026-12-28T08:39:05Z",
+  "notes": {
+    "zh": "RestCue 原生 C++ Win顺（WinShun）常驻插件 1.0.0 正式版：完整还原多屏渐变遮罩、青绿透明进度圆环、原版卡片设置窗、右键跳过与强制休息模式，采用 DirectWrite 清晰字体渲染与空闲内存回收（待机专用内存 ~1 MB），最低要求 Win顺 0.55.0，仅申请 `ui` 权限，SHA-256：`5949c5a88081a47a4143c747b7cb971e7069556a202a6dde11bc774b20a95904`。",
+    "en": "Initial 1.0.0 release of the native C++ RestCue resident plugin for WinShun: multi-monitor dim veil, translucent teal progress ring, classic settings window, right-click skip, and optional forced-rest mode, with DirectWrite crisp text rendering and idle working-set trimming (~1 MB private idle). Requires WinShun 0.55.0+, `ui` permission only. SHA-256: `5949c5a88081a47a4143c747b7cb971e7069556a202a6dde11bc774b20a95904`."
+  }
+}
