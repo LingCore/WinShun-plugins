@@ -6,10 +6,10 @@
     "files",
     "productivity"
   ],
-  "version": "1.12.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.deskbox-v1.12.0/winshun.deskbox-1.12.0.wsplugin",
-  "sha256": "5e46b0b6a56fd5e526b8a765c5469b84ce7a271da28d7061176de3369a4d4265",
-  "size": 786221,
+  "version": "1.15.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.deskbox-v1.15.1/winshun.deskbox-1.15.1.wsplugin",
+  "sha256": "9b23ef868e306208f728fa41a1e7759742d698fd62d178b20685f8edf693b2ea",
+  "size": 828129,
   "name": {
     "zh": "桌面盒子",
     "zh_TW": "桌面盒子",
@@ -39,11 +39,11 @@
     "mode": "resident",
     "program": "WinShunDeskBox.exe"
   },
-  "minWinShun": "0.60.0",
-  "releaseDate": "2026-12-27T06:30:18Z",
+  "minWinShun": "0.89.0",
+  "releaseDate": "2026-12-28T06:14:27Z",
   "dateAdded": "2026-12-26T11:10:47Z",
   "notes": {
-    "zh": "桌面盒子 1.12.0。支持拖动任意盒子到目标盒标题栏合并为多标签页（含卷起状态），新增合并到与重命名菜单及溢出标签滚轮/下拉切换；收紧盒子吸附间距，按类型收纳保留回收站和此电脑，防止菜单和激活把桌面抬到程序前面，并优化名称筛选热路径。需要 Win顺 0.60.0 或更新版本。源码 LingCore/WinShun@c982deaae9d0418db6db0d3e82e2933c1a8a9dec。",
-    "en": "Desktop Boxes 1.12.0. Drag any box onto another title bar to merge into tabs (including collapsed boxes), adds Merge into/Rename menus and overflow tab scrolling/picker, tightens snapping gaps, preserves Recycle Bin and This PC during organizing, prevents menus/activation from lifting the desktop over apps and optimizes matching. Requires WinShun 0.60.0 or newer. Source LingCore/WinShun@c982deaae9d0418db6db0d3e82e2933c1a8a9dec."
+    "zh": "桌面盒子 1.15.1。拖动标签排序，悬停看全名，按住 Shift 无缝贴齐。支持空格预览、更改分类收纳位置、按修改时间筛选和删除单份布局备份。修复底部展开、文件夹快捷方式和程序启动问题。 需要 Win顺 0.89.0 或更新版本。源码 LingCore/WinShun@0d6fb8a6ab4fcc6ba7c17a2e9372a49f7846397b。",
+    "en": "Desktop Boxes 1.15.1. Reorder tabs, hover for full titles, snap with Shift and preview with Space. Choose where to sort files, filter by modification date and remove individual layout backups. Fixed expansion at screen edges, folder shortcuts and application launching. Requires WinShun 0.89.0 or newer. Source LingCore/WinShun@0d6fb8a6ab4fcc6ba7c17a2e9372a49f7846397b."
   }
 }
