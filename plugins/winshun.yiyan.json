@@ -1,0 +1,48 @@
+{
+  "id": "winshun.yiyan",
+  "repo": "LingCore/WinShun-plugins",
+  "autoUpdate": false,
+  "categories": [
+    "productivity"
+  ],
+  "version": "1.1.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.yiyan-v1.1.0/winshun.yiyan-1.1.0.wsplugin",
+  "sha256": "f8e80b4572908ac74581afe566e580d1ad8fccb357b7082c450760e2f0372f2b",
+  "size": 322301,
+  "name": {
+    "en": "One line",
+    "ru": "Одна строка",
+    "zh": "一言",
+    "zh_TW": "一言"
+  },
+  "description": {
+    "en": "Show the date, time or a quote in the empty search box",
+    "ru": "Дата, время или цитата в пустой строке поиска",
+    "zh": "在空搜索框显示日期、时间或短句",
+    "zh_TW": "在空白搜尋框顯示日期、時間或短句"
+  },
+  "author": "LingCore",
+  "license": "MIT",
+  "homepage": "https://github.com/LingCore/WinShun",
+  "keywords": [
+    "一言",
+    "yiyan"
+  ],
+  "permissions": [
+    "files:write",
+    "ui",
+    "network",
+    "files:read"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "WinShunYiyan.exe"
+  },
+  "minWinShun": "0.99.31",
+  "releaseDate": "2026-12-28T12:02:50Z",
+  "dateAdded": "2026-12-28T12:02:49Z",
+  "notes": {
+    "zh": "一言 1.1.0。在空搜索框显示日期、星期、时间或短句。支持点击插入变量、即时预览、导入和导出 UTF-8 TXT 句库，以及按每次唤出、每小时、每天或自定义间隔顺序/随机轮换；默认离线，也可选在线一言。需要 Win顺 0.99.31 或更新版本。源码 LingCore/WinShun@b9f4d4f5a893e6d2fdfad1f4153000db874a6565。",
+    "en": "One line 1.1.0. Show the date, weekday, time or a quote in the empty search box. Supports click-to-insert variables, live preview, UTF-8 TXT quote import/export and timed sequential or shuffled rotation. Offline by default with optional Hitokoto online quotes. Requires WinShun 0.99.31 or newer. Source LingCore/WinShun@b9f4d4f5a893e6d2fdfad1f4153000db874a6565."
+  }
+}

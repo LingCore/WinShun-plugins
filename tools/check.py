@@ -52,7 +52,7 @@ ICON_EXT = {".png", ".jpg", ".jpeg", ".ico"}
 ICON_SCHEMES = ("ext:", "file:", "app:", "glyph:", "color:", "data:", "site:")
 KNOWN_TOP = {"$schema", "manifest", "id", "name", "version", "description", "author", "homepage", "license",
              "icon", "minWinShun", "runtime", "permissions", "commands", "settings", "ai",
-             "trayMenu", "pictures", "settingsWindow", "systemSwitches", "webSearch", "translate"}
+             "trayMenu", "pictures", "settingsWindow", "searchPlaceholder", "systemSwitches", "webSearch", "translate"}
 SUGGEST_KINDS = ("files", "folders", "paths")  # run.suggest：命令的 args 里 %s 要补什么
 
 VERSION_RE = re.compile(r"\d+(\.\d+)*([-+][0-9A-Za-z.-]+)?")  # Manifest.cpp kVersion
@@ -546,6 +546,13 @@ def validate_manifest(o, e: Errors, native_program: str | None = None) -> dict:
         if runtime.get("sandbox") == "strict":
             e.fail("elevated 权限不能和 runtime.sandbox strict 一起用")
 
+    if "searchPlaceholder" in o and not isinstance(o["searchPlaceholder"], bool):
+        e.fail("searchPlaceholder 要是布尔值")
+    if o.get("searchPlaceholder") is True:
+        runtime = o.get("runtime") if isinstance(o.get("runtime"), dict) else {}
+        idle = runtime.get("idleExitSec")
+        if runtime.get("mode") != "resident" or runtime.get("start") != "eager" or isinstance(idle, bool) or idle != 0:
+            e.fail("searchPlaceholder 要常驻，start eager 和 idleExitSec 0")
     if "webSearch" in o and not isinstance(o["webSearch"], bool):
         e.fail("webSearch 要是布尔值")
     web_search = o.get("webSearch") is True

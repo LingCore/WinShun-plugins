@@ -5,10 +5,10 @@
   "categories": [
     "productivity"
   ],
-  "version": "1.0.3",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.otp-v1.0.3/winshun.otp-1.0.3.wsplugin",
-  "sha256": "70cccf898f7f30a11770e5b1aed233eb8be5abc1753a8939f1d8cad45a597880",
-  "size": 340336,
+  "version": "1.0.4",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.otp-v1.0.4/winshun.otp-1.0.4.wsplugin",
+  "sha256": "9bfdf3e12387ea94f68c33129f9814e161637ed29520be7dfe9d95bdef107b48",
+  "size": 340589,
   "name": {
     "en": "Two-step codes",
     "zh": "两步验证码"
@@ -36,11 +36,11 @@
     "mode": "resident",
     "program": "WinShunOtp.exe"
   },
-  "minWinShun": "0.99.29",
-  "releaseDate": "2026-12-27T06:32:00Z",
+  "minWinShun": "0.99.31",
+  "releaseDate": "2026-12-28T12:02:43Z",
   "dateAdded": "2026-12-22T05:10:47Z",
   "notes": {
-    "zh": "两步验证码 1.0.3。优化热路径的匹配、排序与缓存实现，降低 CPU 与内存开销。需要 Win顺 0.99.29 或更新版本。源码 LingCore/WinShun@c982deaae9d0418db6db0d3e82e2933c1a8a9dec。",
-    "en": "Two-step codes 1.0.3. Optimizes hot-path matching, sorting and caching to reduce CPU and memory overhead. Requires WinShun 0.99.29 or newer. Source LingCore/WinShun@c982deaae9d0418db6db0d3e82e2933c1a8a9dec."
+    "zh": "两步验证码 1.0.4。打开添加/改名表单或显示提示横幅时允许管理窗口滚动，避免小屏裁切底部按钮。需要 Win顺 0.99.31 或更新版本。源码 LingCore/WinShun@b9f4d4f5a893e6d2fdfad1f4153000db874a6565。",
+    "en": "Two-step codes 1.0.4. Enables scrolling in the manager window whenever a form panel or status banner is shown so action buttons stay accessible on small screens. Requires WinShun 0.99.31 or newer. Source LingCore/WinShun@b9f4d4f5a893e6d2fdfad1f4153000db874a6565."
   }
 }

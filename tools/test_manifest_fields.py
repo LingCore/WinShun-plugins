@@ -129,3 +129,24 @@ class Permissions(unittest.TestCase):
         self.assertEqual(errors(manifest(permissions=["ui", "selection:read"])), [])
         self.assertEqual(check.PERMISSIONS[-1], "selection:read")
         self.assertIn("selection:read", check.RISKY)
+
+
+class SearchPlaceholder(unittest.TestCase):
+    def test_valid_eager_resident_plugin(self):
+        m = manifest(
+            searchPlaceholder=True,
+            runtime={"mode": "resident", "program": "python", "start": "eager", "idleExitSec": 0},
+        )
+        self.assertEqual(errors(m), [])
+        self.assertIn("searchPlaceholder", check.KNOWN_TOP)
+
+    def test_requires_bool_and_eager_resident_no_idle_exit(self):
+        self.assertEqual(errors(manifest(searchPlaceholder="true")), ["searchPlaceholder 要是布尔值"])
+        self.assertEqual(
+            errors(manifest(searchPlaceholder=True, runtime={"mode": "resident", "program": "python", "start": "lazy", "idleExitSec": 0})),
+            ["searchPlaceholder 要常驻，start eager 和 idleExitSec 0"],
+        )
+        self.assertEqual(
+            errors(manifest(searchPlaceholder=True, runtime={"mode": "resident", "program": "python", "start": "eager", "idleExitSec": 60})),
+            ["searchPlaceholder 要常驻，start eager 和 idleExitSec 0"],
+        )

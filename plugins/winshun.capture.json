@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.10.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.10.1/winshun.capture-1.10.1.wsplugin",
-  "sha256": "00763b64264e3b0b8b7c886da54db26415124e7e46ec488e47caacb765cf1191",
-  "size": 12813150,
+  "version": "1.10.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.10.2/winshun.capture-1.10.2.wsplugin",
+  "sha256": "53e7f2063159b68a5435374ec13d4ce310aea706825f82b191e679a5db9d68ee",
+  "size": 12824386,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-28T06:14:20Z",
+  "releaseDate": "2026-12-28T12:02:25Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图与录屏 1.10.1。贴图选中文字后可右键高亮、加下划线或波浪线。历史贴图标出未贴截图，恢复历史和拼图列表的滚轮滚动，修复横向长截图重复页头。 需要 Win顺 0.23.0 或更新版本。源码 LingCore/WinShun@0d6fb8a6ab4fcc6ba7c17a2e9372a49f7846397b。",
-    "en": "Screenshot and recording 1.10.1. Highlight or underline selected text on a pin. Pin history now identifies unpinned shots. Fixed wheel scrolling in Pin history and Collage and duplicated headers in scrolling captures. Requires WinShun 0.23.0 or newer. Source LingCore/WinShun@0d6fb8a6ab4fcc6ba7c17a2e9372a49f7846397b."
+    "zh": "截图与录屏 1.10.2。修复首次截图和演示白板全屏时遍历系统字体造成的卡顿，2K/4K 带标注大截图先收起遮罩并快速无损打包以减少粘贴等待；翻译工具条与对照提示跟随界面语言，修复译文局部拖选和置顶贴图遮挡右键菜单；分段记录快捷键到首帧耗时，空画面立即提示并允许重试。需要 Win顺 0.23.0 或更新版本。源码 LingCore/WinShun@b9f4d4f5a893e6d2fdfad1f4153000db874a6565。",
+    "en": "Screenshot and recording 1.10.2. Skips a slow system font scan on first capture and whiteboard opening, hides the overlay before fast lossless packaging of large annotated captures, localizes the translation bar and prompts, fixes partial translation selection and pin context menu z-order, and adds per-stage hotkey timing with immediate retry on empty frames. Requires WinShun 0.23.0 or newer. Source LingCore/WinShun@b9f4d4f5a893e6d2fdfad1f4153000db874a6565."
   }
 }

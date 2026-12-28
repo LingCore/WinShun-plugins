@@ -39,6 +39,7 @@
     "trayMenu": {"$ref": "#/$defs/text"},
     "pictures": {"type": "array", "items": {"enum": ["pin", "edit"]}, "uniqueItems": true},
     "settingsWindow": {"type": "boolean"},
+    "searchPlaceholder": {"description": "为未输入内容的搜索框提供单行占位文字（需常驻、start eager、idleExitSec 0）", "type": "boolean"},
     "systemSwitches": {"type": "boolean"},
     "ai": {
       "description": "允许命令成为 AI 的工具（用户还要在设置里打开）",
