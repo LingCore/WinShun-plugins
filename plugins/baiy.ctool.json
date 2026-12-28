@@ -6,10 +6,10 @@
     "developer",
     "productivity"
   ],
-  "version": "1.0.0",
-  "url": "https://github.com/Pepste2/winshun-ctools/releases/download/v1.0.0/baiy.ctool-1.0.0.wsplugin",
-  "sha256": "49813b7d2d42cb9ca021e26409e2a5c105e7dd8a4efb7cafdbd1090b4230776c",
-  "size": 507456,
+  "version": "1.1.0",
+  "url": "https://github.com/Pepste2/winshun-ctools/releases/download/v1.1.0/baiy.ctool-1.1.0.wsplugin",
+  "sha256": "ec0d9fb35fdc317c981d05c90e80242f0f78058d7ac20fc09d7cf075d50b9a66",
+  "size": 517154,
   "name": {
     "zh": "Ctool · 开发者工具箱",
     "en": "Ctool · Developer Toolbox"
@@ -28,27 +28,19 @@
     "base64",
     "codec",
     "url",
-    "uni",
-    "hex",
-    "gzip",
     "jwt",
     "ts",
     "time",
-    "timestamp",
     "json",
     "txt",
     "diff",
-    "chash",
+    "hash",
     "hmac",
-    "sm3",
-    "cipher",
+    "crypto",
     "aes",
-    "sm4",
     "rand",
-    "cuuid",
-    "bcrypt",
+    "uuid",
     "ipcalc",
-    "cidr",
     "crc"
   ],
   "permissions": [
@@ -64,6 +56,6 @@
     "program": "python"
   },
   "minWinShun": "0.55.0",
-  "releaseDate": "2026-12-25T14:58:12Z",
+  "releaseDate": "2026-12-28T05:40:05Z",
   "dateAdded": "2026-12-25T15:03:31Z"
 }
