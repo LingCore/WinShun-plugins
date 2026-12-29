@@ -1,0 +1,40 @@
+{
+  "id": "sjzplaning.geosearch",
+  "repo": "itsroc/winshun-geosearch",
+  "autoUpdate": true,
+  "categories": [
+    "search",
+    "files"
+  ],
+  "version": "1.0.0",
+  "url": "https://github.com/itsroc/winshun-geosearch/releases/download/v1.0.0/sjzplaning.geosearch-1.0.0.wsplugin",
+  "sha256": "e0c0ebaf24685791ebf064a7c9324fa103966ff7bdffe624ac4df2ca441af3c5",
+  "size": 82952,
+  "name": {
+    "zh": "GIS 资产检索",
+    "en": "GIS Assets"
+  },
+  "description": {
+    "zh": "在 Win顺 搜索框里直接检索本地 gdb / mdb / shp 里的图层、工程与影像",
+    "en": "Search layers, projects and rasters inside local gdb / mdb / shp from the Win顺 search box"
+  },
+  "author": "sjzplaning",
+  "license": "MIT",
+  "homepage": "",
+  "keywords": [
+    "gis",
+    "gdb",
+    "shp"
+  ],
+  "permissions": [
+    "processes",
+    "files:read"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "powershell"
+  },
+  "minWinShun": "0.46.0",
+  "releaseDate": "2026-12-29T01:38:11Z",
+  "dateAdded": "2026-12-29T01:40:31Z"
+}
