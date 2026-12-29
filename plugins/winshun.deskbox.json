@@ -6,10 +6,10 @@
     "files",
     "productivity"
   ],
-  "version": "1.15.4",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.deskbox-v1.15.4/winshun.deskbox-1.15.4.wsplugin",
-  "sha256": "80a932068e1994ecd57f48378260ec19f6ae6f2c9702be0a3ac3bba7d3b5b59e",
-  "size": 833779,
+  "version": "1.15.5",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.deskbox-v1.15.5/winshun.deskbox-1.15.5.wsplugin",
+  "sha256": "0b78438e261571dca2fe0b636b5cd3705b0b773169de1e784f0273c8964dabca",
+  "size": 839597,
   "name": {
     "zh": "桌面盒子",
     "zh_TW": "桌面盒子",
@@ -40,10 +40,10 @@
     "program": "WinShunDeskBox.exe"
   },
   "minWinShun": "0.89.0",
-  "releaseDate": "2026-12-28T12:02:34Z",
+  "releaseDate": "2026-12-29T09:25:08Z",
   "dateAdded": "2026-12-26T11:10:47Z",
   "notes": {
-    "zh": "桌面盒子 1.15.4。修复点击桌面空白处、盒子与 Win+D 后窗口层级错乱（#894）；批量拖入或粘贴前有源文件缺失时中止整批并加固退出唤醒；管理窗口始终支持小屏滚轮滚动并保留表单校验草稿。需要 Win顺 0.89.0 或更新版本。源码 LingCore/WinShun@b9f4d4f5a893e6d2fdfad1f4153000db874a6565。",
-    "en": "Desktop Boxes 1.15.4. Fixes window z-order after desktop clicks, box clicks and Win+D (#894), aborts incomplete batch drops or pastes when a source file is missing, hardens shutdown wakeup, and keeps manager windows scrollable on small screens while preserving form drafts. Requires WinShun 0.89.0 or newer. Source LingCore/WinShun@b9f4d4f5a893e6d2fdfad1f4153000db874a6565."
+    "zh": "桌面盒子 1.15.5。在「显示与备份」打开「用文件管理器打开子文件夹」，双击或按 Enter 就能在文件管理器里看文件，盒子留在原处。默认仍在盒内浏览，右键也能单次打开。修复空闲后切回桌面时部分图标闪动的问题。需要 Win顺 0.89.0 或更新版本。源码 LingCore/WinShun@d144ca660e9e125927c8233b0facfafcc227b317。",
+    "en": "Desktop Boxes 1.15.5. Under Display & Backups, enable Open subfolders in file manager to use double-click and Enter without leaving the current folder. In-box browsing remains the default, and right-click still offers a one-time choice. Visible icons stay loaded after idle periods. Requires WinShun 0.89.0 or newer. Source LingCore/WinShun@d144ca660e9e125927c8233b0facfafcc227b317."
   }
 }
