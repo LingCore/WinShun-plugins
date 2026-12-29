@@ -6,10 +6,10 @@
     "search",
     "files"
   ],
-  "version": "1.0.0",
-  "url": "https://github.com/itsroc/winshun-geosearch/releases/download/v1.0.0/sjzplaning.geosearch-1.0.0.wsplugin",
-  "sha256": "e0c0ebaf24685791ebf064a7c9324fa103966ff7bdffe624ac4df2ca441af3c5",
-  "size": 82952,
+  "version": "1.0.1",
+  "url": "https://github.com/itsroc/winshun-geosearch/releases/download/v1.0.1/sjzplaning.geosearch-1.0.1.wsplugin",
+  "sha256": "51d5a867d692b3bfac27303558ce93f9732bc6cc5565637cbbc665b10e8ad94b",
+  "size": 84716,
   "name": {
     "zh": "GIS 资产检索",
     "en": "GIS Assets"
@@ -35,6 +35,6 @@
     "program": "powershell"
   },
   "minWinShun": "0.46.0",
-  "releaseDate": "2026-12-29T01:38:11Z",
+  "releaseDate": "2026-12-29T04:01:31Z",
   "dateAdded": "2026-12-29T01:40:31Z"
 }
