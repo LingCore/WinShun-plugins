@@ -7,17 +7,17 @@
     "files",
     "productivity"
   ],
-  "version": "1.9.1",
-  "url": "https://github.com/csdjk/WinShun-Download/releases/download/v1.9.1/csdjk.download-1.9.1.wsplugin",
-  "sha256": "1f68f8fa9cc8aa9c9b22787d7939501630d5a3bb72c106e6678e73b532ad812b",
-  "size": 387694,
+  "version": "1.9.3",
+  "url": "https://github.com/csdjk/WinShun-Download/releases/download/v1.9.3/csdjk.download-1.9.3.wsplugin",
+  "sha256": "755d011d9318a09efc330d638598ff9eda2009a14fd82e2cf9dd397021f2d501",
+  "size": 414099,
   "name": {
     "zh": "下载管理",
     "en": "Downloads"
   },
   "description": {
-    "zh": "分段下载、排队和断点续传。自动连接 Chrome 或 Edge 扩展，接管下载、发现网页视频。",
-    "en": "Queue, accelerate and resume downloads. Automatically connect the Chrome or Edge extension for downloads and videos."
+    "zh": "分段下载、排队和断点续传，支持下载 GitHub 文件夹。自动连接 Chrome 或 Edge 扩展，接管下载、发现网页视频。",
+    "en": "Queue, accelerate and resume downloads, including GitHub folders. Automatically connect the Chrome or Edge extension for downloads and videos."
   },
   "author": "csdjk",
   "license": "MIT",
@@ -41,10 +41,10 @@
     "program": "WinShunDownload.exe"
   },
   "minWinShun": "0.89.0",
-  "releaseDate": "2026-12-15T10:13:17Z",
+  "releaseDate": "2026-12-29T07:22:29Z",
   "dateAdded": "2026-12-15T10:13:45Z",
   "notes": {
-    "zh": "首个独立社区版支持多任务排队、分段续传、下载进度浮窗和按域名设置代理。可选的浏览器扩展支持接管下载和发现网页视频。\n\n在 Win顺 的「设置 → 插件 → 添加插件」中选择 `csdjk.download-1.9.1.wsplugin`，确认权限后输入 `dm` 打开下载管理。安装包内含扩展 1.3.1，单独的 ZIP 仅供手动加载扩展使用。请先停用试用版及其扩展，原有任务和设置不会自动迁移。",
-    "en": "The first standalone community release includes queued and resumable downloads, a multi-task progress popup and per-domain proxy rules. The optional Chromium extension handles downloads and detects video links. Open the plugin with `dm`.\n\nRequires Windows x64 and WinShun 0.89.0 or later with Qt 6.12.0. This native community plugin has not been reviewed by the WinShun maintainers."
+    "zh": "在 Win顺 搜索框粘贴公开 GitHub 仓库的目录链接，选中「下载 GitHub 文件夹」并按回车。也可以输入 `dm` 加空格和链接，直接回车下载。插件会保留子目录，每个文件都能单独暂停、继续或重试。只需要一个文件时，把 `/blob/` 链接粘贴到 `dm ` 后面即可。\n\n一次可添加最多 1000 个文件。遇到 GitHub 接口限流或仓库清单被截断时，插件会逐个读取公开目录。清单不完整或队列空间不足时，整批任务不会开始，插件会提示原因。\n\n在 Win顺 的「设置 → 插件 → 添加插件」中选择 `csdjk.download-1.9.3.wsplugin`。本次没有新增权限。社区原生插件未经官方代码审核，更新时仍需确认。安装包内含浏览器扩展 1.3.1，已安装该版本扩展的用户无需重新加载。",
+    "en": "Paste a public GitHub folder URL into WinShun, select **Download GitHub folder** and press Enter. Or type `dm` followed by a space and the URL. Downloads keep their subfolders. Pause, resume or retry individual files, or use `dm` with a GitHub `/blob/` link to download one file.\n\nAdd up to 1,000 files at a time. If the GitHub API rate limit is reached or the repository listing is truncated, the plugin reads the public folder one directory at a time. If the listing is incomplete or the queue lacks space, the plugin explains why the batch could not start.\n\nInstall `csdjk.download-1.9.3.wsplugin` on Windows x64 with WinShun 0.89.0 or later and Qt 6.12.0. This update requests no new permissions. WinShun asks for confirmation because this native community plugin has not been reviewed by the maintainers. The included browser extension remains at 1.3.1."
   }
 }
