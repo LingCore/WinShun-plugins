@@ -7,17 +7,17 @@
     "search",
     "productivity"
   ],
-  "version": "0.1.0",
-  "url": "https://github.com/linnkzzz/winshun-steam/releases/download/v0.1.0/linnkzzz.steam-0.1.0.wsplugin",
-  "sha256": "da70d992504009df38dfecb4e93766c9cc0bb807e17bbd10f350f202495e7105",
-  "size": 763480,
+  "version": "0.2.0",
+  "url": "https://github.com/linnkzzz/winshun-steam/releases/download/v0.2.0/linnkzzz.steam-0.2.0.wsplugin",
+  "sha256": "215716c198464b46efe80e67cfb4a639d93fd6b9b6cbb37d33e99d7c186a8475",
+  "size": 778859,
   "name": {
     "zh": "Steam 游戏启动器",
     "en": "Steam Game Launcher"
   },
   "description": {
-    "zh": "搜索并启动本机已安装的 Steam 游戏：支持本地化游戏名、英文原名、AppID 和首字母缩写，按本机 Steam 显示语言展示中文/英文名，结果使用各游戏自己的本地图标，Enter 打开 Steam 游戏链接。查询只读取本地 Steam 数据。",
-    "en": "Search and launch locally installed Steam games by localized name, original English name, AppID or initials. Display names follow the local Steam client language, with each game's own local icon and a Steam game link on Enter. Queries only read local Steam data."
+    "zh": "搜索并启动本机已安装的 Steam 游戏和通过 Steam 添加的非 Steam 快捷方式：支持本地化游戏名、英文原名、AppID 和首字母缩写，按本机 Steam 显示语言展示中文/英文名，结果使用各游戏自己的本地图标，Enter 通过 Steam 启动。查询只读取本地 Steam 数据。",
+    "en": "Search and launch locally installed Steam games and non-Steam shortcuts added to Steam by localized name, original English name, AppID or initials. Display names follow the local Steam client language, with each game's own local icon and Steam launch on Enter. Queries only read local Steam data."
   },
   "author": "linnkzzz",
   "license": "MIT",
@@ -35,10 +35,10 @@
     "program": "steam-games.exe"
   },
   "minWinShun": "0.25.0",
-  "releaseDate": "2026-12-30T22:43:53Z",
+  "releaseDate": "2026-12-30T22:59:57Z",
   "dateAdded": "2026-12-30T22:44:07Z",
   "notes": {
-    "zh": "Win顺插件 0.1.0：搜索并启动本机已安装的 Steam 游戏，游戏名跟随本机 Steam 显示语言，保留英文原名作为搜索别名；使用游戏本地图标，副标题只显示 AppID。\n\n- 源码标签：v0.1.0（提交 e4594ef）\n- 构建：Zig 0.15.2，`npm run build`，Windows x64 静态链接\n- 权限：`processes`、`files:read`；不联网、不写文件\n- 社区原生包，按“未审核的原生插件”收录；安装和更新时需要确认权限",
-    "en": "WinShun plugin 0.1.0: search and launch installed Steam games with names localized to the local Steam client language. The original English manifest name remains searchable. Rows use each game's local icon and show only the AppID.\n\n- Source tag: v0.1.0 (commit e4594ef)\n- Built with Zig 0.15.2 via `npm run build`, static Windows x64 executable\n- Permissions: `processes`, `files:read`; no network access and no file writes\n- Community native package listed as unreviewed-native; install and update require confirmation"
+    "zh": "Win顺插件 0.2.0：新增对 Steam 库中非 Steam 快捷方式的支持。通过 Steam“添加非 Steam 游戏”加入的快捷方式可以按名称搜索、显示图标并通过 Steam 启动；隐藏快捷方式不会出现，自定义图标可用。\n\nSteam 原有能力保持不变：按本机 Steam 显示语言展示名称，中文名和英文原名都能搜，使用游戏自己的图标，AppID 副标题保持精简。\n\n- 源码标签：v0.2.0（提交 534c98f）\n- 构建：Zig 0.15.2，`npm run build`，Windows x64 静态链接\n- 权限：`processes`、`files:read`；不联网、不写文件\n- 社区原生包，按“未审核的原生插件”收录；安装和更新时需要确认权限",
+    "en": "WinShun plugin 0.2.0 adds support for non-Steam shortcuts stored by Steam. Shortcuts added through \"Add a Non-Steam Game\" can be searched by name, use their local icon, and launch through Steam. Hidden shortcuts are skipped and custom icons are supported.\n\nExisting Steam behavior is unchanged: names follow the local Steam client language, both localized and original English names are searchable, rows use each game's icon, and subtitles remain minimal.\n\n- Source tag: v0.2.0 (commit 534c98f)\n- Built with Zig 0.15.2 via `npm run build`, static Windows x64 executable\n- Permissions: `processes`, `files:read`; no network access and no file writes\n- Community native package listed as unreviewed-native; install and update require confirmation"
   }
 }
