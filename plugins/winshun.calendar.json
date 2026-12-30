@@ -1,0 +1,50 @@
+{
+  "id": "winshun.calendar",
+  "repo": "LingCore/WinShun-plugins",
+  "autoUpdate": false,
+  "categories": [
+    "system",
+    "productivity"
+  ],
+  "version": "1.2.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.calendar-v1.2.0/winshun.calendar-1.2.0.wsplugin",
+  "sha256": "2b94c019d0480b9f31a9bea21324ba4c25e1591fe7226028562fe4b841fd43cd",
+  "size": 1332559,
+  "name": {
+    "en": "Clock and calendar",
+    "ru": "Часы и календарь",
+    "zh": "时钟与日历",
+    "zh_TW": "時鐘與日曆"
+  },
+  "description": {
+    "en": "Customize the taskbar clock, check the Chinese calendar and get reminders for important dates",
+    "ru": "Настройка часов на панели задач, китайский календарь и напоминания о важных датах",
+    "zh": "自定义任务栏时钟，点击查看农历、节气和调休，提醒生日、纪念日和倒数日",
+    "zh_TW": "自訂工作列時鐘，點選檢視農曆、節氣和調休，提醒生日、紀念日和倒數日"
+  },
+  "author": "LingCore",
+  "license": "MIT",
+  "homepage": "https://github.com/LingCore/WinShun",
+  "keywords": [
+    "日历",
+    "日曆",
+    "时钟",
+    "cal"
+  ],
+  "permissions": [
+    "files:write",
+    "ui",
+    "notifications"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "WinShunCalendar.exe"
+  },
+  "minWinShun": "0.99.36",
+  "releaseDate": "2026-12-30T10:44:51Z",
+  "dateAdded": "2026-12-30T10:45:06Z",
+  "notes": {
+    "zh": "时钟与日历 1.2.0。自定义 Windows 11 原生任务栏时钟（等宽秒数、农历/节气/周次、无闪烁隐藏系统提示），左键打开原生透明材质月历，中键或 Shift+单击打开系统通知中心，右键直达时钟设置。支持年月快选、农历与闰月直接录入、提前加当天双阶段提醒与点击通知直达日期。需要 Win顺 0.99.36 或更新版本。源码 LingCore/WinShun@95c78320cbac650839bdf14335ac79f58866846b。",
+    "en": "Clock and calendar 1.2.0. Customize the native Windows 11 taskbar clock (tabular seconds, lunar dates, solar terms, weeks and zero-flash tooltip suppression), click for a native Mica/Acrylic calendar, middle-click or Shift+click for Notification Center, and right-click for clock settings. Supports quick year/month picking, direct lunar entry with leap months, and clickable reminder notifications. Requires WinShun 0.99.36 or later. Source LingCore/WinShun@95c78320cbac650839bdf14335ac79f58866846b."
+  }
+}

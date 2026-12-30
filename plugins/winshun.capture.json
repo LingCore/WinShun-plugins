@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.11.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.11.1/winshun.capture-1.11.1.wsplugin",
-  "sha256": "d31066fd3f802629329873d8069d511d02684302df772eb48e8fe20fabf8ba0c",
-  "size": 12875730,
+  "version": "1.12.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.12.0/winshun.capture-1.12.0.wsplugin",
+  "sha256": "d8197295b8a4a6fc5f8748d37659d5926eeccec0927c651b72d91aa334a2faa7",
+  "size": 12882663,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-30T03:40:29Z",
+  "releaseDate": "2026-12-30T10:44:52Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图与录屏 1.11.1。按住 Ctrl 单击二维码旁的小按钮，直接打开这个码里的网页。普通单击或按 Q 仍可先看内容。修复鼠标从工具栏移回选区后二维码按钮有时不出现的问题。需要 Win顺 0.23.0 或更新版本。源码 LingCore/WinShun@7fecb071603e9ecc26b09dbaeef05a7f862fb34d。",
-    "en": "Screenshot and recording 1.11.1. Ctrl-click the button beside a QR code to open its HTTP or HTTPS link directly. Click normally or press Q to review the contents first. Fixed the QR button sometimes staying hidden when the pointer returned from the toolbar. Requires WinShun 0.23.0 or later. Source LingCore/WinShun@7fecb071603e9ecc26b09dbaeef05a7f862fb34d."
+    "zh": "截图与录屏 1.12.0。截图翻译支持在线和本地模型流式实时预览，配合翻译 2.16.0 协调限流重试。录屏期间支持正常截图、识字与翻译且快照排除录屏控制条。修复圆角贴图缺失边框阴影以及不同缩放屏幕间切换时长截图控制条和弹窗被裁切的问题。需要 Win顺 0.23.0 或更新版本（流式预览需要 Win顺 0.99.36 或更新版本）。源码 LingCore/WinShun@95c78320cbac650839bdf14335ac79f58866846b。",
+    "en": "Screenshot and recording 1.12.0. Streams live screenshot translation previews for online and local models with coordinated rate-limit retries alongside Translate 2.16.0. Allows taking screenshots, OCR and translation during active recording while excluding recording controls. Fixes missing curved borders and shadows on rounded pins and cross-DPI clipping of the long-capture bar and popups. Requires WinShun 0.23.0 or later (streaming preview requires 0.99.36+). Source LingCore/WinShun@95c78320cbac650839bdf14335ac79f58866846b."
   }
 }
