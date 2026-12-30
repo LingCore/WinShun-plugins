@@ -37,6 +37,7 @@ OFFICIAL_NATIVE = {
     "winshun.archive": ("WinShunArchive.exe", (), "archive-plugin"),
     "winshun.bookmarks": ("WinShunBookmarks.exe", (), "bookmarks-plugin"),
     "winshun.break": ("WinShunBreak.exe", (), "break-plugin"),
+    "winshun.calendar": ("WinShunCalendar.exe", ("WinShunCalendarApp.dll", "WinShunCalendarFace.dll"), "calendar-plugin"),
     "winshun.capture": ("WinShunCapture.exe", ("WinShunCaptureApp.dll",), "capture-plugin"),
     "winshun.cloudbackup": ("WinShunCloudBackup.exe", (), "cloudbackup-plugin"),
     "winshun.deskbox": ("WinShunDeskBox.exe", (), "deskbox-plugin"),
