@@ -1,0 +1,45 @@
+{
+  "id": "tancan.free-translate",
+  "repo": "TanCan1998/winshun-multi-translate",
+  "autoUpdate": true,
+  "categories": [
+    "ai",
+    "productivity"
+  ],
+  "version": "1.0.1",
+  "url": "https://github.com/TanCan1998/winshun-multi-translate/releases/download/v1.0.1/tancan.free-translate-1.0.1.wsplugin",
+  "sha256": "92c42b037caf76f7122a230d7e2a4ee629ab51fd9023aa5ea22cb2af54cae758",
+  "size": 117528,
+  "name": {
+    "zh": "多源翻译（免key）",
+    "en": "Multi-source Translate (No Key)"
+  },
+  "description": {
+    "zh": "多源免费网页翻译与词典查询，无需 API Key",
+    "en": "Multi-source free web translation and dictionary lookup, no API key needed"
+  },
+  "author": "TanCan1998",
+  "license": "MIT",
+  "homepage": "https://github.com/TanCan1998/winshun-multi-translate",
+  "keywords": [
+    "tf",
+    "translate",
+    "dict",
+    "dic",
+    "字典"
+  ],
+  "permissions": [
+    "network"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "python"
+  },
+  "minWinShun": "0.97.0",
+  "releaseDate": "2026-12-30T15:30:40Z",
+  "dateAdded": "2026-12-30T15:32:14Z",
+  "notes": {
+    "zh": "Win顺插件「多源翻译（免key）」1.0.1：\n- 自动模式同时查询五个免费翻译源，拿到至少两个结果后再短暂等待其余源，一次展示多个结果\n- 支持微软、Yandex、DuckDuckGo（Mozhi）、Google、MyMemory 五个免费源与自动目标语言\n- 支持英汉 / 汉英词典查询（有道 + Free Dictionary），无需 API Key",
+    "en": "Multi-source Translate (No Key) 1.0.1 for WinShun:\n- Auto mode queries all five free translation sources concurrently and returns multiple results\n- Sources: Microsoft, Yandex, DuckDuckGo (Mozhi), Google, MyMemory; automatic target language\n- English/Chinese dictionary lookup (Youdao + Free Dictionary), no API key required\n\nInstall: WinShun Settings -> Plugins -> Install from archive, choose tancan.free-translate-1.0.1.wsplugin."
+  }
+}
