@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.11.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.11.0/winshun.capture-1.11.0.wsplugin",
-  "sha256": "b719850a7f477067f89dada0798ea84c6d4e79848bdafbe010e315901536eaf1",
-  "size": 12872722,
+  "version": "1.11.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.11.1/winshun.capture-1.11.1.wsplugin",
+  "sha256": "d31066fd3f802629329873d8069d511d02684302df772eb48e8fe20fabf8ba0c",
+  "size": 12875730,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-30T03:10:59Z",
+  "releaseDate": "2026-12-30T03:40:29Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图与录屏 1.11.0。另存为时可预览文件大小，JPEG 和 WebP 可调画质。悬停在「识别文字」上可直接复制，标注文字和序号有更多字号。改进贴图与拼图提示。需要 Win顺 0.23.0 或更新版本。源码 LingCore/WinShun@bae21a12028293d9f5b1227fba52d5ad5bd54662。",
-    "en": "Screenshot and recording 1.11.0. Compare estimated sizes before saving and adjust JPEG or WebP quality. Copy text from the OCR menu, choose more font sizes and find pin and collage actions more easily. Requires WinShun 0.23.0 or later. Source LingCore/WinShun@bae21a12028293d9f5b1227fba52d5ad5bd54662."
+    "zh": "截图与录屏 1.11.1。按住 Ctrl 单击二维码旁的小按钮，直接打开这个码里的网页。普通单击或按 Q 仍可先看内容。修复鼠标从工具栏移回选区后二维码按钮有时不出现的问题。需要 Win顺 0.23.0 或更新版本。源码 LingCore/WinShun@7fecb071603e9ecc26b09dbaeef05a7f862fb34d。",
+    "en": "Screenshot and recording 1.11.1. Ctrl-click the button beside a QR code to open its HTTP or HTTPS link directly. Click normally or press Q to review the contents first. Fixed the QR button sometimes staying hidden when the pointer returned from the toolbar. Requires WinShun 0.23.0 or later. Source LingCore/WinShun@7fecb071603e9ecc26b09dbaeef05a7f862fb34d."
   }
 }
