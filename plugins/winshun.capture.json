@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.12.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.12.0/winshun.capture-1.12.0.wsplugin",
-  "sha256": "d8197295b8a4a6fc5f8748d37659d5926eeccec0927c651b72d91aa334a2faa7",
-  "size": 12882663,
+  "version": "1.13.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.13.0/winshun.capture-1.13.0.wsplugin",
+  "sha256": "2612512599cafdb0fc50eabe366535f348091347b3652eadeb1faf93235a875b",
+  "size": 12904242,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-30T10:44:52Z",
+  "releaseDate": "2026-12-31T04:02:28Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图与录屏 1.12.0。截图翻译支持在线和本地模型流式实时预览，配合翻译 2.16.0 协调限流重试。录屏期间支持正常截图、识字与翻译且快照排除录屏控制条。修复圆角贴图缺失边框阴影以及不同缩放屏幕间切换时长截图控制条和弹窗被裁切的问题。需要 Win顺 0.23.0 或更新版本（流式预览需要 Win顺 0.99.36 或更新版本）。源码 LingCore/WinShun@95c78320cbac650839bdf14335ac79f58866846b。",
-    "en": "Screenshot and recording 1.12.0. Streams live screenshot translation previews for online and local models with coordinated rate-limit retries alongside Translate 2.16.0. Allows taking screenshots, OCR and translation during active recording while excluding recording controls. Fixes missing curved borders and shadows on rounded pins and cross-DPI clipping of the long-capture bar and popups. Requires WinShun 0.23.0 or later (streaming preview requires 0.99.36+). Source LingCore/WinShun@95c78320cbac650839bdf14335ac79f58866846b."
+    "zh": "截图与录屏 1.13.0。统一可视化「截图与贴图历史」窗口，支持全部/仅截图/仅贴图筛选、Ctrl+F 实时搜索图中文字与匹配片段预览（#921）；HDR 截屏和录屏色调映射升级至 ITU-R BT.2390（#922）；贴图放大超屏后支持中键拖动或 Shift+左键拖动二维平移，首次放大超屏提示滚动快捷键并提高暗底滚动条对比度（#928）；明确标注文字「底框」提示。需要 Win顺 0.23.0 或更新版本（合并剪贴板历史截图需要 Win顺 0.99.37 或更新版本）。源码 LingCore/WinShun@7efbe8517bf473247e48956b5e7400192938a077。",
+    "en": "Screenshot and recording 1.13.0. Unified visual Screenshot & Pin History window with All/Screenshots/Pins filters and live Ctrl+F OCR text search (#921). Upgrades HDR capture and recording tone mapping to ITU-R BT.2390 (#922). Adds middle-drag and Shift+left-drag 2D panning on zoomed pins, a first-time scroll hint, and higher-contrast scrollbars on dark images (#928). Requires WinShun 0.23.0 or later (clipboard screenshot merging requires 0.99.37+). Source LingCore/WinShun@7efbe8517bf473247e48956b5e7400192938a077."
   }
 }
