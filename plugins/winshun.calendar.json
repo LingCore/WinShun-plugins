@@ -6,10 +6,10 @@
     "system",
     "productivity"
   ],
-  "version": "1.4.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.calendar-v1.4.0/winshun.calendar-1.4.0.wsplugin",
-  "sha256": "9c3a5003c02dcbb00973413c682bc34b288063be472f17f575ac80f3e59c3c15",
-  "size": 1346602,
+  "version": "1.4.1",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.calendar-v1.4.1/winshun.calendar-1.4.1.wsplugin",
+  "sha256": "15383bd123a55cb3649e1d576e147fb8435f18f7558ca6d967a342a0253d9a07",
+  "size": 1349368,
   "name": {
     "en": "Clock and calendar",
     "ru": "Часы и календарь",
@@ -40,11 +40,11 @@
     "mode": "resident",
     "program": "WinShunCalendar.exe"
   },
-  "minWinShun": "0.99.38",
-  "releaseDate": "2026-12-31T09:38:49Z",
+  "minWinShun": "0.99.39",
+  "releaseDate": "2026-12-31T12:02:59Z",
   "dateAdded": "2026-12-30T10:45:06Z",
   "notes": {
-    "zh": "时钟与日历 1.4.0。任务栏时钟新增「对齐」选项（跟随任务栏 / 居中），修复重启资源管理器后不自动重连及漏收 TaskbarCreated 等系统广播的问题（#927）。需要 Win顺 0.99.38 或更新版本。源码 LingCore/WinShun@b88635f3bad064e951401f4ccb084ba0644bcd29。",
-    "en": "Clock and calendar 1.4.0. Adds centered taskbar clock alignment and fixes automatic reconnection and system broadcasts after Explorer restarts (#927). Requires WinShun 0.99.38 or later. Source LingCore/WinShun@b88635f3bad064e951401f4ccb084ba0644bcd29."
+    "zh": "时钟与日历 1.4.1。任务栏时钟暂时不可用时自动重试，持续异常时说明出错阶段和恢复方法。需要 Win顺 0.99.39 或更新版本。源码 LingCore/WinShun@328951717e6187ae0b9674ec439ad096d6c7bbeb。",
+    "en": "Clock and calendar 1.4.1. Retries temporary taskbar clock failures and explains persistent errors and recovery steps. Requires WinShun 0.99.39 or later. Source LingCore/WinShun@328951717e6187ae0b9674ec439ad096d6c7bbeb."
   }
 }

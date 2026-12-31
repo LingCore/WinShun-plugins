@@ -1,0 +1,37 @@
+{
+  "id": "winshun.design",
+  "repo": "LingCore/WinShun-plugins",
+  "autoUpdate": false,
+  "categories": [
+    "files",
+    "images"
+  ],
+  "version": "1.0.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.design-v1.0.0/winshun.design-1.0.0.wsplugin",
+  "sha256": "33ae61e427f766bb36678531bb01b3bf84523849107df7aea7cc312843e9427d",
+  "size": 1502,
+  "name": {
+    "en": "Design file previews",
+    "zh": "设计文件预览增强"
+  },
+  "description": {
+    "en": "View and zoom the canvas preview saved in CorelDRAW (.cdr) files, including off-page artwork when available. No CorelDRAW installation required.",
+    "zh": "预览 CorelDRAW (.cdr) 保存的画布图，方便辨认页面外的素材。可放大查看，无需安装 CorelDRAW。"
+  },
+  "author": "LingCore",
+  "license": "MIT",
+  "homepage": "https://github.com/LingCore/WinShun",
+  "keywords": [],
+  "permissions": [],
+  "runtime": {
+    "mode": "zero-code",
+    "program": null
+  },
+  "minWinShun": "0.99.39",
+  "releaseDate": "2026-12-31T12:02:29Z",
+  "dateAdded": "2026-12-31T12:02:31Z",
+  "notes": {
+    "zh": "设计文件预览增强 1.0.0。按空格查看 CorelDRAW 文件自带的画布图，支持放大和查看图中包含的页外素材，无需安装 CorelDRAW。需要 Win顺 0.99.39 或更新版本。源码 LingCore/WinShun@328951717e6187ae0b9674ec439ad096d6c7bbeb。",
+    "en": "Design file previews 1.0.0. Press Space to zoom the canvas image saved in a CorelDRAW drawing, including off-page artwork when present. CorelDRAW is not required. Requires WinShun 0.99.39 or later. Source LingCore/WinShun@328951717e6187ae0b9674ec439ad096d6c7bbeb."
+  }
+}

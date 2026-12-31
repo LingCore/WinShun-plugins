@@ -6,10 +6,10 @@
     "search",
     "images"
   ],
-  "version": "1.0.60",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.60/winshun.ocr-search-1.0.60.wsplugin",
-  "sha256": "e1f7098869b5183aab61704f3f785bca8ed3e01051e7c9b0fe9d56bd6505f87d",
-  "size": 1510666,
+  "version": "1.0.61",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.61/winshun.ocr-search-1.0.61.wsplugin",
+  "sha256": "06a8b9a8c893439c273e123077ffa0d2911804e3f01955703c8c6d52ff28422c",
+  "size": 1511794,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.99.29",
-  "releaseDate": "2026-12-27T06:31:53Z",
+  "minWinShun": "0.99.39",
+  "releaseDate": "2026-12-31T12:02:49Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "图片文字搜索 1.0.60。优化热路径的匹配、排序与缓存实现，降低 CPU 与内存开销。需要 Win顺 0.99.29 或更新版本。源码 LingCore/WinShun@c982deaae9d0418db6db0d3e82e2933c1a8a9dec。",
-    "en": "Image text search 1.0.60. Optimizes hot-path matching, sorting and caching to reduce CPU and memory overhead. Requires WinShun 0.99.29 or newer. Source LingCore/WinShun@c982deaae9d0418db6db0d3e82e2933c1a8a9dec."
+    "zh": "图片文字搜索 1.0.61。同步读取 Office 文件内嵌图片时使用的 ZIP 组件，已有识别设置不变。需要 Win顺 0.99.39 或更新版本。源码 LingCore/WinShun@328951717e6187ae0b9674ec439ad096d6c7bbeb。",
+    "en": "Image text search 1.0.61. Updates the shared ZIP reader used for images embedded in Office files. Existing recognition settings are unchanged. Requires WinShun 0.99.39 or later. Source LingCore/WinShun@328951717e6187ae0b9674ec439ad096d6c7bbeb."
   }
 }
