@@ -1,0 +1,44 @@
+{
+  "id": "linnkzzz.games",
+  "repo": "linnkzzz/WinShun-games",
+  "autoUpdate": true,
+  "review": "unreviewed-native",
+  "categories": [
+    "search",
+    "productivity"
+  ],
+  "version": "0.4.3",
+  "url": "https://github.com/linnkzzz/WinShun-games/releases/download/v0.4.3/linnkzzz.games-0.4.3.wsplugin",
+  "sha256": "6398b4ac58dc7daeb71a0ce98a8af97d9a5d4ff694d72e6ae9c56fa398ab205b",
+  "size": 488176,
+  "name": {
+    "zh": "游戏启动器",
+    "en": "Game Launcher"
+  },
+  "description": {
+    "zh": "在后台索引并快速搜索 Steam、Epic、GOG、Ubisoft Connect、EA、Battle.net、Xbox 和 itch.io 的已安装游戏。支持中英文名称、本地化别名、AppID、首字母缩写和模糊匹配；游戏多时查询只读内存，不访问磁盘。",
+    "en": "Index installed games from Steam, Epic, GOG, Ubisoft Connect, EA, Battle.net, Xbox, and itch.io in the background and search them instantly. Supports localized titles, English names, AppIDs, initials, and fuzzy matches; queries only read memory."
+  },
+  "author": "linnkzzz",
+  "license": "MIT",
+  "homepage": "https://github.com/linnkzzz/WinShun-games",
+  "keywords": [
+    "游戏",
+    "game"
+  ],
+  "permissions": [
+    "processes",
+    "files:read"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "winshun-games.exe"
+  },
+  "minWinShun": "0.25.0",
+  "releaseDate": "2027-01-01T00:20:31Z",
+  "dateAdded": "2026-12-31T23:58:08Z",
+  "notes": {
+    "zh": "0.4.3：图标中的手柄与线缆整体上移，视觉重心更靠近圆心。浅色和深色图标同步调整。\n\n安装：Win顺 设置 → 插件 → 已安装 → 从压缩包安装，选择 `linnkzzz.games-0.4.3.wsplugin`。插件 ID 为 `linnkzzz.games`。",
+    "en": "0.4.3：图标中的手柄与线缆整体上移，视觉重心更靠近圆心。浅色和深色图标同步调整。\n\n安装：Win顺 设置 → 插件 → 已安装 → 从压缩包安装，选择 `linnkzzz.games-0.4.3.wsplugin`。插件 ID 为 `linnkzzz.games`。"
+  }
+}
