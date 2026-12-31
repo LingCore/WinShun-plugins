@@ -33,6 +33,12 @@
       }
     },
     "commands": {"type": "array", "items": {"$ref": "#/$defs/command"}},
+    "embeddedPng": {
+      "description": "官方设计文件预览插件按扩展名指定文件内的 PNG 相对路径",
+      "type": "object", "minProperties": 1, "maxProperties": 32,
+      "propertyNames": {"pattern": "^[a-z0-9]{1,16}$"},
+      "additionalProperties": {"type": "string", "maxLength": 240, "pattern": "\\.[pP][nN][gG]$"}
+    },
     "webSearch": {"description": "官方网页搜索插件的宿主能力，网站在插件设置中管理", "type": "boolean"},
     "translate": {"description": "翻译用的命令：写 commands 里一个命令的 id，这个命令要由插件自己的程序回答（不能有 run，不能是零代码命令）；schema 只能查类型，id 对不对由 tools/check.py 查", "type": "string", "minLength": 1},
     "settings": {"type": "array", "items": {"$ref": "#/$defs/setting"}},
@@ -50,8 +56,12 @@
   "allOf": [
     {
       "if": {"required": ["webSearch"], "properties": {"webSearch": {"const": true}}},
-      "then": {"properties": {"id": {"const": "winshun.web"}, "commands": {"maxItems": 0}}, "not": {"required": ["runtime"]}},
-      "else": {"properties": {"commands": {"minItems": 1}}}
+      "then": {"properties": {"id": {"const": "winshun.web"}, "commands": {"maxItems": 0}}, "not": {"anyOf": [{"required": ["runtime"]}, {"required": ["embeddedPng"]}]}},
+      "else": {
+        "if": {"required": ["embeddedPng"]},
+        "then": {"properties": {"id": {"const": "winshun.design"}, "commands": {"maxItems": 0}}, "not": {"required": ["runtime"]}},
+        "else": {"properties": {"commands": {"minItems": 1}}}
+      }
     },
     {
       "if": {"properties": {"commands": {"contains": {"required": ["contentSearch"], "properties": {"contentSearch": {"const": true}}}}}},

@@ -52,7 +52,7 @@ ICON_EXT = {".png", ".jpg", ".jpeg", ".ico"}
 ICON_SCHEMES = ("ext:", "file:", "app:", "glyph:", "color:", "data:", "site:")
 KNOWN_TOP = {"$schema", "manifest", "id", "name", "version", "description", "author", "homepage", "license",
              "icon", "minWinShun", "runtime", "permissions", "commands", "settings", "ai",
-             "trayMenu", "pictures", "settingsWindow", "searchPlaceholder", "systemSwitches", "webSearch", "translate"}
+             "trayMenu", "pictures", "settingsWindow", "searchPlaceholder", "systemSwitches", "webSearch", "embeddedPng", "translate"}
 SUGGEST_KINDS = ("files", "folders", "paths")  # run.suggest：命令的 args 里 %s 要补什么
 
 VERSION_RE = re.compile(r"\d+(\.\d+)*([-+][0-9A-Za-z.-]+)?")  # Manifest.cpp kVersion
@@ -561,7 +561,17 @@ def validate_manifest(o, e: Errors, native_program: str | None = None) -> dict:
     if web_search and info["runtime"] is not None:
         e.fail("webSearch 是零代码网址功能，不能声明 runtime")
     commands = o.get("commands")
-    if not isinstance(commands, list) or (not commands and not web_search):
+    if "embeddedPng" in o:
+        images = o["embeddedPng"]
+        if pid != "winshun.design" or "runtime" in o or commands != []:
+            e.fail("embeddedPng 仅用于官方设计文件预览插件，不能声明程序或命令")
+        if not isinstance(images, dict) or not 1 <= len(images) <= 32:
+            e.fail("embeddedPng 需要 1 到 32 个文件类型")
+        elif any(not re.fullmatch("[a-z0-9]{1,16}", ext) or not isinstance(path, str)
+                 or not inside_folder(path) or len(path) > 240 or "\0" in path or not path.lower().endswith(".png")
+                 for ext, path in images.items()):
+            e.fail("embeddedPng 应从小写扩展名指向文件内的 PNG 相对路径")
+    if not isinstance(commands, list) or (not commands and not web_search and "embeddedPng" not in o):
         e.fail("commands 要至少有一个命令")
     else:
         has_runtime = info["runtime"] is not None

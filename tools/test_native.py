@@ -101,6 +101,19 @@ class ManifestPolicy(unittest.TestCase):
         check.validate_manifest(manifest, errors)
         return errors.items
 
+    def test_embedded_canvas_is_declarative_and_reserved(self):
+        manifest = {"manifest": 1, "id": "winshun.design", "name": "Canvas", "version": "1.0.0",
+                    "embeddedPng": {"cdr": "previews/thumbnail.png"}, "commands": []}
+        self.assertEqual(self.errors(manifest), [])
+        self.assertTrue(index.source_of(manifest | {"repo": registry.REPO}).endswith("src/design-plugin"))
+        for changes in [{"id": "other.design"}, {"runtime": {"mode": "resident", "program": "python"}},
+                        {"commands": [{"id": "open", "run": {"url": "https://example.com"}}]},
+                        *({"embeddedPng": value} for value in
+                          [{}, None, [], {"CDR": "p.png"}, {"cdr": "../p.png"}, {"cdr": 1},
+                           {"cdr": "x.jpg"}, {"cdr": "a" * 237 + ".png"}, {str(i): "p.png" for i in range(33)}])]:
+            with self.subTest(changes=changes):
+                self.assertTrue(self.errors(manifest | changes))
+
     def test_web_search_has_no_static_commands_or_process(self):
         self.assertEqual(self.errors(self.manifest()), [])
         for changes in [{"id": "other.web"}, {"webSearch": "true"}, {"webSearch": False},
