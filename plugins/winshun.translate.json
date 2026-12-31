@@ -5,10 +5,10 @@
   "categories": [
     "ai"
   ],
-  "version": "2.16.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.16.0/winshun.translate-2.16.0.wsplugin",
-  "sha256": "6e2a2ccb71fd871080112d831093fcb54b03bdfe732f1dad0eee0abb526b5e03",
-  "size": 549152,
+  "version": "2.17.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.translate-v2.17.0/winshun.translate-2.17.0.wsplugin",
+  "sha256": "10b31d6bbb96612297612d9ca90b9f91d44f12504e3aa62c7c1929e02f3090ed",
+  "size": 549570,
   "name": {
     "zh": "翻译",
     "en": "Translate"
@@ -39,10 +39,10 @@
     "program": "WinShunTranslate.exe"
   },
   "minWinShun": "0.17.0",
-  "releaseDate": "2026-12-30T10:44:51Z",
+  "releaseDate": "2026-12-31T09:39:20Z",
   "dateAdded": "2026-10-23T09:12:43Z",
   "notes": {
-    "zh": "翻译 2.16.0。截图翻译支持在线与本地模型流式预览；遇到临时限流时按服务和模型协调等待时间与重试，行数不匹配时自动分组重试并记录阶段耗时。需要 Win顺 0.17.0 或更新版本（流式预览需要 Win顺 0.99.36 或更新版本）。源码 LingCore/WinShun@95c78320cbac650839bdf14335ac79f58866846b。",
-    "en": "Translate 2.16.0. Adds live streaming preview for online and local model screenshot translations, coordinates backoff per service and model on temporary rate limits, and retries mismatched line counts in smaller batches. Requires WinShun 0.17.0 or later (streaming preview requires 0.99.36+). Source LingCore/WinShun@95c78320cbac650839bdf14335ac79f58866846b."
+    "zh": "翻译 2.17.0。支持搜索框智能内容推荐：直接粘贴外语句子或英文单词（无本地直接匹配时）自动推荐「翻译这段文字」或「查词典」入口，按回车才触发翻译不提前扣额度（需要 Win顺 0.99.38 或更新版本）。需要 Win顺 0.17.0 或更新版本。源码 LingCore/WinShun@b88635f3bad064e951401f4ccb084ba0644bcd29。",
+    "en": "Translate 2.17.0. Adds smart search-box suggestions for foreign sentences and English words when no local match exists, without triggering API calls until you press Enter (requires WinShun 0.99.38+). Requires WinShun 0.17.0 or later. Source LingCore/WinShun@b88635f3bad064e951401f4ccb084ba0644bcd29."
   }
 }

@@ -6,10 +6,10 @@
     "system",
     "productivity"
   ],
-  "version": "1.3.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.calendar-v1.3.0/winshun.calendar-1.3.0.wsplugin",
-  "sha256": "9de59fe8b0e121ff080cff7731fdebfcf6e8f6c2aebe6336a67f3f5b4079cc72",
-  "size": 1340566,
+  "version": "1.4.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.calendar-v1.4.0/winshun.calendar-1.4.0.wsplugin",
+  "sha256": "9c3a5003c02dcbb00973413c682bc34b288063be472f17f575ac80f3e59c3c15",
+  "size": 1346602,
   "name": {
     "en": "Clock and calendar",
     "ru": "Часы и календарь",
@@ -40,11 +40,11 @@
     "mode": "resident",
     "program": "WinShunCalendar.exe"
   },
-  "minWinShun": "0.99.37",
-  "releaseDate": "2026-12-31T04:02:28Z",
+  "minWinShun": "0.99.38",
+  "releaseDate": "2026-12-31T09:38:49Z",
   "dateAdded": "2026-12-30T10:45:06Z",
   "notes": {
-    "zh": "时钟与日历 1.3.0。时钟格式新增 {n} 手动换行，竖向任务栏自动折行居中并为竖向/多行时钟放开容器固定高度避免截断（#929）；兼容无日期块的单行 Win11 任务栏时钟，并在经典任务栏下明确提示原因（#927）。需要 Win顺 0.99.37 或更新版本。源码 LingCore/WinShun@7efbe8517bf473247e48956b5e7400192938a077。",
-    "en": "Clock and calendar 1.3.0. Adds the {n} manual line-break token, automatic wrapping and unconstrained height for vertical or multi-line taskbar clocks (#929), single-line Windows 11 clock support, and clear messaging on classic taskbars (#927). Requires WinShun 0.99.37 or later. Source LingCore/WinShun@7efbe8517bf473247e48956b5e7400192938a077."
+    "zh": "时钟与日历 1.4.0。任务栏时钟新增「对齐」选项（跟随任务栏 / 居中），修复重启资源管理器后不自动重连及漏收 TaskbarCreated 等系统广播的问题（#927）。需要 Win顺 0.99.38 或更新版本。源码 LingCore/WinShun@b88635f3bad064e951401f4ccb084ba0644bcd29。",
+    "en": "Clock and calendar 1.4.0. Adds centered taskbar clock alignment and fixes automatic reconnection and system broadcasts after Explorer restarts (#927). Requires WinShun 0.99.38 or later. Source LingCore/WinShun@b88635f3bad064e951401f4ccb084ba0644bcd29."
   }
 }
