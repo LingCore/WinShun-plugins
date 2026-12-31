@@ -7,10 +7,10 @@
     "search",
     "productivity"
   ],
-  "version": "0.2.2",
-  "url": "https://github.com/linnkzzz/WinShun-steam/releases/download/v0.2.2/linnkzzz.steam-0.2.2.wsplugin",
-  "sha256": "f33830a18da3a992002144b39955886a4f4809df8dca0015de198e2d888fedca",
-  "size": 298473,
+  "version": "0.2.3",
+  "url": "https://github.com/linnkzzz/WinShun-steam/releases/download/v0.2.3/linnkzzz.steam-0.2.3.wsplugin",
+  "sha256": "2023da431857f94e25d5371f4823b96c7d99a3ac69303f3cae906ce677ffb442",
+  "size": 299413,
   "name": {
     "zh": "Steam 游戏启动器",
     "en": "Steam Game Launcher"
@@ -35,10 +35,10 @@
     "program": "steam-games.exe"
   },
   "minWinShun": "0.25.0",
-  "releaseDate": "2026-12-31T12:30:49Z",
+  "releaseDate": "2026-12-31T12:36:08Z",
   "dateAdded": "2026-12-30T22:44:07Z",
   "notes": {
-    "zh": "Win顺插件 0.2.2：更新插件图标，并在 README 前部加入搜索演示图。\n\n## 怎么使用\n\n1. 下载本页的 `linnkzzz.steam-0.2.2.wsplugin` 文件。\n2. 打开 Win顺 → 设置 → 插件 → 已安装 → 从压缩包安装，选择这个文件；按提示允许权限并打开开关。\n3. 在 Win顺的「全部」输入游戏名、AppID 或首字母，例如 `rdr2`、`730`、`cs2`、`黄金矿工`。\n4. 看到游戏或“非 Steam 快捷方式”后，按 Enter 启动。\n\n提示：输入 `steam ` 或 `游戏 ` 可以查看全部游戏。要使用非 Steam 游戏，先在 Steam 里通过“添加非 Steam 游戏”添加，再回 Win顺按名称搜索。\n\n## 本版改进\n\n- 新图标采用更清晰的 Steam 活塞结构：大圆环、连杆和左下圆点；保留简洁描边风格，并适配浅色/深色主题。\n- README 前部加入 `rdr2` 搜索演示图。\n- 发布包加入图标和演示图，仍然精简并使用 deflate 压缩；功能和权限不变。",
-    "en": "WinShun plugin 0.2.2 refreshes the plugin icon and adds a search demo image to the top of the README.\n\n## How to use\n\n1. Download `linnkzzz.steam-0.2.2.wsplugin` from this page.\n2. Open WinShun → Settings → Plugins → Installed → Install from archive, choose the file, then allow the permissions and turn it on.\n3. In WinShun's All tab, type a game name, AppID or initials, for example `rdr2`, `730`, `cs2` or `黄金矿工`.\n4. Press Enter on a game or a \"Non-Steam shortcut\" row to launch it.\n\nTip: `steam ` or `游戏 ` lists all games. To include a non-Steam game, add it through Steam's \"Add a Non-Steam Game\" first, then search by name in WinShun.\n\n## What changed in 0.2.2\n\n- The new icon uses a clearer Steam piston structure: a large ring, connecting rod and lower-left dot. It keeps the simple outline style and has light and dark variants.\n- The README now opens with an `rdr2` search demo image.\n- The package includes the icons and demo image while remaining compact and deflate-compressed. Features and permissions are unchanged."
+    "zh": "Win顺插件 0.2.3：采用带左侧把手的 Steam 活塞图标，并按插件库配色重新上色。\n\n## 怎么使用\n\n1. 下载本页的 `linnkzzz.steam-0.2.3.wsplugin` 文件。\n2. 打开 Win顺 → 设置 → 插件 → 已安装 → 从压缩包安装，选择这个文件；按提示允许权限并打开开关。\n3. 在 Win顺的「全部」输入游戏名、AppID 或首字母，例如 `rdr2`、`730`、`cs2`、`黄金矿工`。\n4. 看到游戏或“非 Steam 快捷方式”后，按 Enter 启动。\n\n提示：输入 `steam ` 或 `游戏 ` 可以查看全部游戏。要使用非 Steam 游戏，先在 Steam 里通过“添加非 Steam 游戏”添加，再回 Win顺按名称搜索。\n\n## 本版改进\n\n- 插件图标改用带左侧把手的 Steam 活塞图案；保留原图透明蒙版和形状，不透明部分按插件库配色改为浅色 `#666666`、深色 `#A6A6A6`。\n- 插件卡片和命令图标统一使用新图标；游戏结果行的图标不受影响。\n- 功能、权限和发布包压缩方式不变。",
+    "en": "WinShun plugin 0.2.3 adopts the Steam piston icon with the left-side handle and recolors it for the plugin library.\n\n## How to use\n\n1. Download `linnkzzz.steam-0.2.3.wsplugin` from this page.\n2. Open WinShun → Settings → Plugins → Installed → Install from archive, choose the file, then allow the permissions and turn it on.\n3. In WinShun's All tab, type a game name, AppID or initials, for example `rdr2`, `730`, `cs2` or `黄金矿工`.\n4. Press Enter on a game or a \"Non-Steam shortcut\" row to launch it.\n\nTip: `steam ` or `游戏 ` lists all games. To include a non-Steam game, add it through Steam's \"Add a Non-Steam Game\" first, then search by name in WinShun.\n\n## What changed in 0.2.3\n\n- The plugin icon now uses the supplied Steam piston artwork with the left-side handle. Its transparency and shape are preserved, and the opaque area is recolored to `#666666` for light mode and `#A6A6A6` for dark mode.\n- The plugin card and command icon both use the new artwork. Game result rows keep their own icons.\n- Features, permissions and package compression are unchanged."
   }
 }
