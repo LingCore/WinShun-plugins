@@ -1,16 +1,16 @@
 {
   "id": "linnkzzz.steam",
-  "repo": "linnkzzz/winshun-steam",
+  "repo": "linnkzzz/WinShun-steam",
   "autoUpdate": true,
   "review": "unreviewed-native",
   "categories": [
     "search",
     "productivity"
   ],
-  "version": "0.2.0",
-  "url": "https://github.com/linnkzzz/winshun-steam/releases/download/v0.2.0/linnkzzz.steam-0.2.0.wsplugin",
-  "sha256": "215716c198464b46efe80e67cfb4a639d93fd6b9b6cbb37d33e99d7c186a8475",
-  "size": 778859,
+  "version": "0.2.1",
+  "url": "https://github.com/linnkzzz/WinShun-steam/releases/download/v0.2.1/linnkzzz.steam-0.2.1.wsplugin",
+  "sha256": "37c5b40bf5f7219583f18c00bb8a7099d2c702dda411ebb9923dc6c1282540b1",
+  "size": 245847,
   "name": {
     "zh": "Steam 游戏启动器",
     "en": "Steam Game Launcher"
@@ -21,7 +21,7 @@
   },
   "author": "linnkzzz",
   "license": "MIT",
-  "homepage": "https://github.com/linnkzzz/winshun-steam",
+  "homepage": "https://github.com/linnkzzz/WinShun-steam",
   "keywords": [
     "steam",
     "游戏"
@@ -35,10 +35,10 @@
     "program": "steam-games.exe"
   },
   "minWinShun": "0.25.0",
-  "releaseDate": "2026-12-30T22:59:57Z",
+  "releaseDate": "2026-12-31T11:48:35Z",
   "dateAdded": "2026-12-30T22:44:07Z",
   "notes": {
-    "zh": "Win顺插件 0.2.0：新增对 Steam 库中非 Steam 快捷方式的支持。通过 Steam“添加非 Steam 游戏”加入的快捷方式可以按名称搜索、显示图标并通过 Steam 启动；隐藏快捷方式不会出现，自定义图标可用。\n\nSteam 原有能力保持不变：按本机 Steam 显示语言展示名称，中文名和英文原名都能搜，使用游戏自己的图标，AppID 副标题保持精简。\n\n- 源码标签：v0.2.0（提交 534c98f）\n- 构建：Zig 0.15.2，`npm run build`，Windows x64 静态链接\n- 权限：`processes`、`files:read`；不联网、不写文件\n- 社区原生包，按“未审核的原生插件”收录；安装和更新时需要确认权限",
-    "en": "WinShun plugin 0.2.0 adds support for non-Steam shortcuts stored by Steam. Shortcuts added through \"Add a Non-Steam Game\" can be searched by name, use their local icon, and launch through Steam. Hidden shortcuts are skipped and custom icons are supported.\n\nExisting Steam behavior is unchanged: names follow the local Steam client language, both localized and original English names are searchable, rows use each game's icon, and subtitles remain minimal.\n\n- Source tag: v0.2.0 (commit 534c98f)\n- Built with Zig 0.15.2 via `npm run build`, static Windows x64 executable\n- Permissions: `processes`, `files:read`; no network access and no file writes\n- Community native package listed as unreviewed-native; install and update require confirmation"
+    "zh": "Win顺插件 0.2.1：精简发布包、加强加载安全，并补充安装使用说明。\n\n## 怎么使用\n\n1. 下载本页的 `linnkzzz.steam-0.2.1.wsplugin` 文件。\n2. 打开 Win顺 → 设置 → 插件 → 已安装 → 从压缩包安装，选择这个文件；按提示允许权限并打开开关。\n3. 在 Win顺的「全部」输入游戏名、AppID 或首字母，例如 `rdr2`、`730`、`cs2`、`黄金矿工`。\n4. 看到游戏或“非 Steam 快捷方式”后，按 Enter 启动。\n\n提示：输入 `steam ` 或 `游戏 ` 可以查看全部游戏。要使用非 Steam 游戏，先在 Steam 里通过“添加非 Steam 游戏”添加，再回 Win顺按名称搜索。\n\n## 0.2.1 改进\n\n- 发布包只保留运行和说明文件，使用 ZIP 的 deflate 无损压缩；体积从约 761 KiB 降到约 240 KiB，功能不变。\n- 系统 `Normaliz.dll` 改为只从系统目录加载，提高安全性。\n- README 增加 0.1.0–0.2.1 的版本更新和源码标签链接。",
+    "en": "WinShun plugin 0.2.1 slims the package, hardens loading, and adds simple setup instructions.\n\n## How to use\n\n1. Download `linnkzzz.steam-0.2.1.wsplugin` from this page.\n2. Open WinShun → Settings → Plugins → Installed → Install from archive, choose the file, then allow the permissions and turn it on.\n3. In WinShun's All tab, type a game name, AppID or initials, for example `rdr2`, `730`, `cs2` or `黄金矿工`.\n4. Press Enter on a game or a \"Non-Steam shortcut\" row to launch it.\n\nTip: `steam ` or `游戏 ` lists all games. To include a non-Steam game, add it through Steam's \"Add a Non-Steam Game\" first, then search by name in WinShun.\n\n## What changed in 0.2.1\n\n- The package now keeps only runtime and documentation files and uses deflate lossless ZIP compression. It shrinks from about 761 KiB to about 240 KiB with no functional change.\n- `Normaliz.dll` is now loaded only from the system directory.\n- README adds version history for 0.1.0–0.2.1 with source tag links."
   }
 }
