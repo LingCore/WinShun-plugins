@@ -7,10 +7,10 @@
     "search",
     "productivity"
   ],
-  "version": "0.2.1",
-  "url": "https://github.com/linnkzzz/WinShun-steam/releases/download/v0.2.1/linnkzzz.steam-0.2.1.wsplugin",
-  "sha256": "37c5b40bf5f7219583f18c00bb8a7099d2c702dda411ebb9923dc6c1282540b1",
-  "size": 245847,
+  "version": "0.2.4",
+  "url": "https://github.com/linnkzzz/WinShun-steam/releases/download/v0.2.4/linnkzzz.steam-0.2.4.wsplugin",
+  "sha256": "e1f396c9ae15dbda1f6fb8a5e81600c4ef2d38a87896b2e39209906908fda120",
+  "size": 299569,
   "name": {
     "zh": "Steam 游戏启动器",
     "en": "Steam Game Launcher"
@@ -35,10 +35,10 @@
     "program": "steam-games.exe"
   },
   "minWinShun": "0.25.0",
-  "releaseDate": "2026-12-31T11:48:35Z",
+  "releaseDate": "2026-12-31T12:45:16Z",
   "dateAdded": "2026-12-30T22:44:07Z",
   "notes": {
-    "zh": "Win顺插件 0.2.1：精简发布包、加强加载安全，并补充安装使用说明。\n\n## 怎么使用\n\n1. 下载本页的 `linnkzzz.steam-0.2.1.wsplugin` 文件。\n2. 打开 Win顺 → 设置 → 插件 → 已安装 → 从压缩包安装，选择这个文件；按提示允许权限并打开开关。\n3. 在 Win顺的「全部」输入游戏名、AppID 或首字母，例如 `rdr2`、`730`、`cs2`、`黄金矿工`。\n4. 看到游戏或“非 Steam 快捷方式”后，按 Enter 启动。\n\n提示：输入 `steam ` 或 `游戏 ` 可以查看全部游戏。要使用非 Steam 游戏，先在 Steam 里通过“添加非 Steam 游戏”添加，再回 Win顺按名称搜索。\n\n## 0.2.1 改进\n\n- 发布包只保留运行和说明文件，使用 ZIP 的 deflate 无损压缩；体积从约 761 KiB 降到约 240 KiB，功能不变。\n- 系统 `Normaliz.dll` 改为只从系统目录加载，提高安全性。\n- README 增加 0.1.0–0.2.1 的版本更新和源码标签链接。",
-    "en": "WinShun plugin 0.2.1 slims the package, hardens loading, and adds simple setup instructions.\n\n## How to use\n\n1. Download `linnkzzz.steam-0.2.1.wsplugin` from this page.\n2. Open WinShun → Settings → Plugins → Installed → Install from archive, choose the file, then allow the permissions and turn it on.\n3. In WinShun's All tab, type a game name, AppID or initials, for example `rdr2`, `730`, `cs2` or `黄金矿工`.\n4. Press Enter on a game or a \"Non-Steam shortcut\" row to launch it.\n\nTip: `steam ` or `游戏 ` lists all games. To include a non-Steam game, add it through Steam's \"Add a Non-Steam Game\" first, then search by name in WinShun.\n\n## What changed in 0.2.1\n\n- The package now keeps only runtime and documentation files and uses deflate lossless ZIP compression. It shrinks from about 761 KiB to about 240 KiB with no functional change.\n- `Normaliz.dll` is now loaded only from the system directory.\n- README adds version history for 0.1.0–0.2.1 with source tag links."
+    "zh": "Win顺插件 0.2.4：真实 Steam 集成测试改为自动抽取最近运行的 3 款游戏。\n\n## 怎么使用\n\n1. 下载本页的 `linnkzzz.steam-0.2.4.wsplugin` 文件。\n2. 打开 Win顺 → 设置 → 插件 → 已安装 → 从压缩包安装，选择这个文件；按提示允许权限并打开开关。\n3. 在 Win顺的「全部」输入游戏名、AppID 或首字母，例如 `rdr2`、`730`、`cs2`、`黄金矿工`。\n4. 看到游戏或“非 Steam 快捷方式”后，按 Enter 启动。\n\n提示：输入 `steam ` 或 `游戏 ` 可以查看全部游戏。要使用非 Steam 游戏，先在 Steam 里通过“添加非 Steam 游戏”添加，再回 Win顺按名称搜索。\n\n## 本版改进\n\n- 真实 Steam 集成测试不再硬编码 RDR2、CS2、鬼谷八荒、黄金矿工等特定游戏，而是读取本机 Steam 清单，按 `LastPlayed` 自动选取最近运行的 3 款游戏做检查。\n- 对这 3 款游戏验证 AppID 搜索、Steam 清单原名搜索、标题/图标一致性和启动链接；测试只调用插件协议，不会真正启动游戏。\n- 本机没有 Steam 或最近记录不足 3 款时会自动跳过或减少检查，不判为失败。\n- 离线夹具测试保持不变，仍不依赖任何真实游戏。\n- 插件运行逻辑、权限和界面没有变化。",
+    "en": "WinShun plugin 0.2.4 makes the real Steam integration test sample the three most recently played games.\n\n## How to use\n\n1. Download `linnkzzz.steam-0.2.4.wsplugin` from this page.\n2. Open WinShun → Settings → Plugins → Installed → Install from archive, choose the file, then allow the permissions and turn it on.\n3. In WinShun's All tab, type a game name, AppID or initials, for example `rdr2`, `730`, `cs2` or `黄金矿工`.\n4. Press Enter on a game or a \"Non-Steam shortcut\" row to launch it.\n\nTip: `steam ` or `游戏 ` lists all games. To include a non-Steam game, add it through Steam's \"Add a Non-Steam Game\" first, then search by name in WinShun.\n\n## What changed in 0.2.4\n\n- The optional real Steam integration test no longer hardcodes RDR2, CS2, Tale of Immortal or Gold Miner. It reads local Steam manifests, orders installed games by `LastPlayed`, and checks the three most recently played games.\n- For those games it verifies AppID search, manifest-name search, title/icon consistency and the launch link. The test only calls the plugin protocol and never actually launches a game.\n- When Steam is unavailable or fewer than three recent games exist, the test skips or reduces its checks instead of failing.\n- The offline fixture tests are unchanged and still require no real games.\n- Plugin runtime behavior, permissions and UI are unchanged."
   }
 }
