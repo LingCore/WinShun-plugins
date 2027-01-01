@@ -6,10 +6,10 @@
     "system",
     "productivity"
   ],
-  "version": "1.4.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.calendar-v1.4.1/winshun.calendar-1.4.1.wsplugin",
-  "sha256": "15383bd123a55cb3649e1d576e147fb8435f18f7558ca6d967a342a0253d9a07",
-  "size": 1349368,
+  "version": "1.5.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.calendar-v1.5.0/winshun.calendar-1.5.0.wsplugin",
+  "sha256": "f58b4f381b9c845217f781a30fd86144feff22b67ba4566a137a15c01495a219",
+  "size": 1389715,
   "name": {
     "en": "Clock and calendar",
     "ru": "Часы и календарь",
@@ -40,11 +40,11 @@
     "mode": "resident",
     "program": "WinShunCalendar.exe"
   },
-  "minWinShun": "0.99.39",
-  "releaseDate": "2026-12-31T12:02:59Z",
+  "minWinShun": "0.99.40",
+  "releaseDate": "2027-01-01T02:16:59Z",
   "dateAdded": "2026-12-30T10:45:06Z",
   "notes": {
-    "zh": "时钟与日历 1.4.1。任务栏时钟暂时不可用时自动重试，持续异常时说明出错阶段和恢复方法。需要 Win顺 0.99.39 或更新版本。源码 LingCore/WinShun@328951717e6187ae0b9674ec439ad096d6c7bbeb。",
-    "en": "Clock and calendar 1.4.1. Retries temporary taskbar clock failures and explains persistent errors and recovery steps. Requires WinShun 0.99.39 or later. Source LingCore/WinShun@328951717e6187ae0b9674ec439ad096d6c7bbeb."
+    "zh": "时钟与日历 1.5.0。日程提醒升级为不抢焦点的置顶提醒卡片，支持逐条/全部知道了、10 分钟/1 小时稍后提醒、点击条目直达对应日期、全屏/勿扰自动暂缓与重启保留；修复在当前选中日期添加或编辑提醒后列表不刷新的问题。需要 Win顺 0.99.40 或更新版本。源码 LingCore/WinShun@0e27d0f447d0cdbb62cb07ed154600ad5f7ee466。",
+    "en": "Clock and calendar 1.5.0. Upgrades due reminders to a persistent, non-focus-stealing topmost alert card with individual or bulk Got it, 10 min / 1 hour snooze, click-to-jump to that date, full-screen/Do Not Disturb deferral and restart persistence; also fixes reminder lists not refreshing after adding or editing a reminder on the currently selected date. Requires WinShun 0.99.40 or later. Source LingCore/WinShun@0e27d0f447d0cdbb62cb07ed154600ad5f7ee466."
   }
 }
