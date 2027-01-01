@@ -12,6 +12,35 @@
     "repo": {"description": "插件所在的 GitHub 公开仓库：作者/仓库", "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9._-]{1,100}$"},
     "autoUpdate": {"description": "作者以后发的新版本自动跟上（多要权限、运行方式变了的要维护者看过）", "type": "boolean", "default": false},
     "review": {"const": "unreviewed-native", "description": "社区原生插件必须显式标记未审核；作者不能自行声明已审核或官方。最低 WinShun 0.22.0。"},
+    "closedSource": {"type": "boolean", "default": false, "description": "未审核原生付费/含付费插件源码未公开时显式标明 true；普通开源插件不写。"},
+    "pricing": {
+      "type": "object",
+      "description": "可选：插件收费与赞赏信息（免费且无赞赏链接时不写）。付费/含付费插件须可免费试装、提供外部正规 https:// 购买页，且 minWinShun >= 0.99.41。",
+      "additionalProperties": false,
+      "required": ["model"],
+      "properties": {
+        "model": {"enum": ["free", "freemium", "paid"], "description": "free（完全免费，仅配 sponsor）、freemium（免费版 + 付费解锁）或 paid（需购买授权，可含试用期）"},
+        "billing": {"enum": ["one-time", "yearly", "both"], "description": "计费方式：one-time（永久买断）、yearly（按年付费）或 both（买断或按年）"},
+        "price": {"description": "简短参考价展示文本（如 ¥19 或 {zh, en}，每语种最多 40 字，无换行）", "$ref": "#/$defs/text"},
+        "trial": {"description": "免费范围或试用期说明（字符串或 {zh, en}，每语种最多 160 字，无换行）", "$ref": "#/$defs/text"},
+        "url": {"type": "string", "pattern": "^https://\\S+$", "maxLength": 512, "description": "外部正规购买/获取授权的 https:// 页面（freemium/paid 必填）"},
+        "sponsor": {"type": "string", "pattern": "^https://\\S+$", "maxLength": 512, "description": "可选：自愿赞赏作者的 https:// 页面"}
+      },
+      "allOf": [
+        {"if": {"properties": {"model": {"enum": ["freemium", "paid"]}}, "required": ["model"]},
+         "then": {"required": ["url"]}},
+        {"if": {"properties": {"model": {"const": "free"}}, "required": ["model"]},
+         "then": {"required": ["sponsor"], "not": {"anyOf": [{"required": ["billing"]}, {"required": ["price"]}, {"required": ["trial"]}, {"required": ["url"]}]}}}
+      ]
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2,
+      "uniqueItems": true,
+      "items": {"enum": ["images", "ai", "search", "files", "windows", "system", "developer", "productivity"]},
+      "description": "Win顺 插件库分类筛选标签（1 到 2 个）"
+    },
     "bundled": {"description": "维护者：随 Win顺 自带", "type": "boolean", "default": false},
     "hosted": {"description": "维护者：在本仓库的 legacy/<id>/ 里打包发布", "type": "boolean", "default": false},
     "version": {"description": "生成：包的版本，三段数字", "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},

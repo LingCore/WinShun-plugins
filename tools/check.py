@@ -1101,6 +1101,62 @@ def check_entry_fields(r: Report, obj, root: Path) -> None:
     unreviewed = obj.get("review") == "unreviewed-native"
     if "review" in obj and not unreviewed:
         r.error("review 只支持 unreviewed-native；作者不能自行标记已审核或官方")
+    pricing = obj.get("pricing")
+    paid_model = False
+    if "pricing" in obj:
+        if not isinstance(pricing, dict):
+            r.error("pricing 要是一个对象")
+        else:
+            for k in pricing:
+                if k not in registry.PRICING_KEYS:
+                    r.error(f"pricing 里有不认识的字段 {k}")
+            model = pricing.get("model")
+            if model not in registry.PRICING_MODELS:
+                r.error("pricing.model 要是 free、freemium 或 paid")
+            else:
+                paid_model = model in ("freemium", "paid")
+                if "sponsor" in pricing and not registry.safe_https_url(pricing["sponsor"]):
+                    r.error(f"pricing.sponsor 要是合法的 https:// 网址（无 userinfo、无空白、最多 {registry.URL_MAX} 字符）")
+                if not paid_model:
+                    extra = [k for k in ("billing", "price", "trial", "url") if k in pricing]
+                    if extra:
+                        r.error("pricing.model 为 free 时不能填写 " + "、".join(extra))
+                    if "sponsor" not in pricing:
+                        r.error("pricing.model 为 free 且无 sponsor 时请省略 pricing 字段")
+                else:
+                    if obj.get("bundled") or (isinstance(pid, str) and pid.startswith("winshun.")):
+                        r.error("官方插件与随包插件不能标记为付费")
+                    if not registry.safe_https_url(pricing.get("url")):
+                        r.error(f"pricing.model 为 {model} 时必须提供合法的 https:// 外部购买/授权页面 pricing.url")
+                    if "billing" in pricing and pricing["billing"] not in registry.PRICING_BILLINGS:
+                        r.error("pricing.billing 要是 one-time、yearly 或 both")
+                    for field, limit in (("price", registry.PRICE_MAX), ("trial", registry.TRIAL_MAX)):
+                        if field not in pricing:
+                            continue
+                        val = pricing[field]
+                        pt = Errors()
+                        if not read_text(val, f"pricing.{field}", pt):
+                            for t in pt.items:
+                                r.error(t)
+                            continue
+                        samples = [val] if isinstance(val, str) else [v for k, v in val.items() if k in ("zh", "zh_TW", "en", "ru") and isinstance(v, str)]
+                        if isinstance(val, dict):
+                            bad_langs = [k for k in val if k not in ("zh", "zh_TW", "en", "ru")]
+                            if bad_langs:
+                                r.error(f"pricing.{field} 包含不认识的语言键：" + "、".join(bad_langs))
+                        for text in samples:
+                            if not text.strip():
+                                r.error(f"pricing.{field} 不能为空白")
+                            elif len(text) > limit:
+                                r.error(f"pricing.{field} 最多 {limit} 个字符")
+                            elif any(ord(c) < 0x20 or ord(c) == 0x7F for c in text):
+                                r.error(f"pricing.{field} 不能包含换行或控制字符")
+    closed_source = obj.get("closedSource")
+    if "closedSource" in obj:
+        if not isinstance(closed_source, bool):
+            r.error("closedSource 要是 true 或 false")
+        elif closed_source and not (unreviewed and paid_model):
+            r.error("closedSource: true 只允许用于未审核原生付费/含付费插件（review: unreviewed-native 且 pricing.model 为 freemium/paid）")
     categories = obj.get("categories")
     if "categories" not in obj:
         r.warn("没写 categories：Win顺 插件库按分类筛选时，它只出现在“其他”里（可选："
@@ -1121,6 +1177,8 @@ def check_entry_fields(r: Report, obj, root: Path) -> None:
     min_win = obj.get("minWinShun")
     if unreviewed and (not isinstance(min_win, str) or not registry.PLAIN_VERSION_RE.fullmatch(min_win) or registry.version_key(min_win) < registry.version_key("0.22.0")):
         r.error("未审核原生插件需要 minWinShun >= 0.22.0")
+    if paid_model and (not isinstance(min_win, str) or not registry.PLAIN_VERSION_RE.fullmatch(min_win) or registry.version_key(min_win) < registry.version_key(registry.PRICING_MIN_WINSHUN)):
+        r.error(f"付费/含付费插件需要 minWinShun >= {registry.PRICING_MIN_WINSHUN}（旧版 Win顺 不显示付费标识）")
     if "minWinShun" in obj and not (isinstance(min_win, str) and (not min_win or VERSION_RE.fullmatch(min_win))):
         r.error("minWinShun 要是空的，或者像 0.15.0 这样")
     for key in ("releaseDate", "dateAdded"):
@@ -1302,6 +1360,10 @@ def check_pr_entry(r: Report) -> None:
             r.error("dateAdded 是第一次收录的时间，不能改")
         if isinstance(e.get("repo"), str) and isinstance(old.get("repo"), str) and e["repo"].lower() != old["repo"].lower():
             r.warn(f"**repo 从 {old['repo']} 换成了 {e['repo']}**：维护者要确认是作者本人搬了家，不是别人接手")
+        if not registry.same(e.get("pricing"), old.get("pricing")):
+            r.warn(f"**pricing 发生了变化**：维护者要核对购买/赞赏外链归属作者本人，且未静默锁死免费功能")
+        if bool(e.get("closedSource")) != bool(old.get("closedSource")):
+            r.warn(f"**closedSource 发生了变化**（{bool(old.get('closedSource'))} → {bool(e.get('closedSource'))}）：维护者要核对源码状态")
         try:
             if registry.version_key(e["version"]) < registry.version_key(old["version"]):
                 r.error(f"version {e['version']} 比原来的 {old['version']} 低")
@@ -1312,7 +1374,12 @@ def check_pr_entry(r: Report) -> None:
     if parts is None or asset is None or asset.package is None:
         return
     if r.change == "新增":
-        r.notes.append(f"- 第一次收录：请先读一遍这个版本的代码：{registry.tree_url(parts.repo, parts.tag)}")
+        if e.get("closedSource"):
+            r.notes.append("- **闭源未审核原生付费插件**：请核对 Release 来源、公开 Issues、免费试用说明及外部购买链接归属")
+        else:
+            r.notes.append(f"- 第一次收录：请先读一遍这个版本的代码：{registry.tree_url(parts.repo, parts.tag)}")
+        if e.get("pricing"):
+            r.notes.append(f"- 收费/赞赏信息：`{json.dumps(e['pricing'], ensure_ascii=False)}`")
     elif r.change == "更新":
         r.notes.append(f"- 这个版本的代码：{registry.tree_url(parts.repo, parts.tag)}")
         old_parts = registry.asset_url(old.get("url"))

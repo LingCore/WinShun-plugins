@@ -82,6 +82,10 @@ def item_of(e: dict, readme_dir: Path | None = None, installs: int | None = None
     # 分类（条目里有才写）和大约装了多少次：Win顺 的插件库按它们筛选、排序
     if e.get("categories"):
         item["categories"] = e["categories"]
+    if e.get("pricing"):
+        item["pricing"] = e["pricing"]
+    if e.get("closedSource"):
+        item["closedSource"] = True
     if installs is not None:
         item["installs"] = installs
     # 包里的 README（和 index.json 放在同一个 Release 上）：有才写，没有就没有这两个字段
@@ -124,7 +128,19 @@ def cell(text: str) -> str:
 def table(items: list[dict]) -> str:
     rows = ["| 名称 | 关键字 | 说明 | 作者 | 权限 | 下载 |", "|---|---|---|---|---|---|"]
     for e in items:
-        name = f"[{cell(pick(e['name']))}]({e['source']})" + ("<br>（随 Win顺 自带）" if e["bundled"] else "")
+        badges = []
+        if e["bundled"]:
+            badges.append("随 Win顺 自带")
+        pricing = e.get("pricing") if isinstance(e.get("pricing"), dict) else None
+        if pricing and pricing.get("model") in ("freemium", "paid"):
+            tag = "含付费" if pricing["model"] == "freemium" else "付费"
+            if pricing.get("price"):
+                tag += f" · {cell(pick(pricing['price']))}"
+            badges.append(tag)
+        if e.get("closedSource"):
+            badges.append("闭源")
+        suffix = f"<br>（{'；'.join(badges)}）" if badges else ""
+        name = f"[{cell(pick(e['name']))}]({e['source']})" + suffix
         keywords = " ".join(f"`{cell(k)}`" for k in e["keywords"]) or "—"
         perms = "、".join(f"**{p}**" if p in check.RISKY else p for p in e["permissions"]) or "无"
         link = f"[{e['version']}]({e['url']})"

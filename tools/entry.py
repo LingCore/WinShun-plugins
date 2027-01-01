@@ -36,11 +36,35 @@ def make_entry(asset: check.Asset, old: dict | None, args: argparse.Namespace) -
     native = getattr(args, "unreviewed_native", False) or old.get("review") == "unreviewed-native" or asset.unreviewed_native
     review = {"review": "unreviewed-native"} if native else {}
     categories = getattr(args, "category", None) or old.get("categories")
+    pricing_args = any(getattr(args, attr, None) is not None for attr in ("pricing_model", "billing", "price", "trial", "purchase_url", "sponsor"))
+    if pricing_args:
+        pricing = dict(old.get("pricing") or {}) if isinstance(old.get("pricing"), dict) else {}
+        if getattr(args, "pricing_model", None) is not None:
+            pricing["model"] = args.pricing_model
+        elif "model" not in pricing:
+            pricing["model"] = "freemium" if getattr(args, "purchase_url", None) else "free"
+        for attr, key in (("billing", "billing"), ("price", "price"), ("trial", "trial"), ("purchase_url", "url"), ("sponsor", "sponsor")):
+            val = getattr(args, attr, None)
+            if val is not None:
+                if val:
+                    pricing[key] = val
+                else:
+                    pricing.pop(key, None)
+        if pricing.get("model") == "free":
+            for k in ("billing", "price", "trial", "url"):
+                pricing.pop(k, None)
+            if "sponsor" not in pricing:
+                pricing = None
+    else:
+        pricing = old.get("pricing")
+    closed_source = kept("closedSource", getattr(args, "closed_source", None), False)
     return registry.ordered({
         "id": asset.parts.id,
         "repo": old.get("repo") or asset.parts.repo,
         "autoUpdate": kept("autoUpdate", args.auto_update, True),
         **({"categories": list(dict.fromkeys(categories))} if categories else {}),
+        **({"pricing": pricing} if pricing else {}),
+        **({"closedSource": True} if closed_source else {}),
         "bundled": kept("bundled", args.bundled, False),
         "hosted": kept("hosted", args.hosted, False),
         **asset.fields,
@@ -60,6 +84,14 @@ def main() -> int:
     ap.add_argument("--category", action="append", choices=registry.CATEGORIES, metavar="分类",
                     help=f"Win顺 插件库里按它筛选，可写两次（最多 {registry.MAX_CATEGORIES} 个）：" + "、".join(registry.CATEGORIES)
                     + "。不写就照旧条目")
+    ap.add_argument("--pricing-model", choices=registry.PRICING_MODELS, help="收费模式：free（仅赞赏）、freemium（免费版+付费解锁）或 paid（需购买授权）")
+    ap.add_argument("--billing", choices=registry.PRICING_BILLINGS, help="计费方式：one-time（永久买断）、yearly（按年付费）或 both（买断或按年）")
+    ap.add_argument("--price", metavar="价格", help="简短参考价展示文本（如 ¥19，最多 40 字）")
+    ap.add_argument("--trial", metavar="说明", help="免费范围或试用说明（最多 160 字）")
+    ap.add_argument("--purchase-url", metavar="HTTPS网址", help="外部正规购买/授权页面（freemium/paid 必填）")
+    ap.add_argument("--sponsor", metavar="HTTPS网址", help="可选：自愿赞赏作者的外部 https:// 页面")
+    ap.add_argument("--closed-source", action=argparse.BooleanOptionalAction, default=None,
+                    help="未审核原生付费插件源码未公开时标注 true")
     ap.add_argument("--root", default=str(registry.ROOT), help="插件库仓库，默认是工具所在的这个")
     maintainer = ap.add_argument_group("只有维护者用")
     maintainer.add_argument("--bundled", action=argparse.BooleanOptionalAction, default=None, help="随 Win顺 自带")

@@ -120,12 +120,20 @@ CATEGORIES = (
 MAX_CATEGORIES = 2
 
 # 条目 plugins/<id>.json 的字段，也是写文件时的顺序
-AUTHOR_KEYS = ("id", "repo", "autoUpdate", "review", "categories")  # review 只能显式选择 unreviewed-native
+AUTHOR_KEYS = ("id", "repo", "autoUpdate", "review", "closedSource", "pricing", "categories")  # review 只能显式选择 unreviewed-native
 MAINTAINER_KEYS = ("bundled", "hosted")     # 只有维护者能改
 GENERATED_KEYS = ("version", "url", "sha256", "size", "name", "description", "author", "license", "homepage",
                   "keywords", "permissions", "runtime", "minWinShun", "releaseDate", "dateAdded")  # 工具生成，不手写
 OPTIONAL_KEYS = ("notes",)  # 工具生成，可以没有：从 Release 的说明来，说明后来改了也不算条目错（check.py 只提醒）
 ENTRY_KEYS = AUTHOR_KEYS + MAINTAINER_KEYS + GENERATED_KEYS + OPTIONAL_KEYS
+
+PRICING_MODELS = ("free", "freemium", "paid")
+PRICING_BILLINGS = ("one-time", "yearly", "both")
+PRICING_KEYS = ("model", "billing", "price", "trial", "url", "sponsor")
+PRICING_MIN_WINSHUN = "0.99.41"
+PRICE_MAX = 40
+TRIAL_MAX = 160
+URL_MAX = 512
 
 REPO_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9._-]{1,100}")
 PLAIN_VERSION_RE = re.compile(r"\d+\.\d+\.\d+")
@@ -450,9 +458,23 @@ def load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
+def safe_https_url(url) -> bool:
+    """外部购买/赞赏页链接：必须是 https://，有主机名、无 userinfo、无空白和控制字符、不超过 URL_MAX。"""
+    if not isinstance(url, str) or not url or len(url) > URL_MAX:
+        return False
+    if not url.isprintable() or any(c.isspace() for c in url):
+        return False
+    try:
+        parts = urllib.parse.urlsplit(url)
+    except ValueError:
+        return False
+    return parts.scheme.lower() == "https" and bool(parts.hostname) and parts.username is None and parts.password is None
+
+
 def ordered(entry: dict) -> dict:
-    """按固定顺序排字段；bundled、hosted 是 false 就不写。"""
-    out = {k: entry[k] for k in ENTRY_KEYS if k in entry and not (k in MAINTAINER_KEYS and entry[k] is False)}
+    """按固定顺序排字段；bundled、hosted、closedSource 是 false 就不写。"""
+    omit_false = set(MAINTAINER_KEYS) | {"closedSource"}
+    out = {k: entry[k] for k in ENTRY_KEYS if k in entry and not (k in omit_false and entry[k] is False)}
     out.update({k: v for k, v in entry.items() if k not in out and k not in ENTRY_KEYS})  # 不认识的留着，让检查报出来
     return out
 
