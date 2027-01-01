@@ -6,10 +6,10 @@
     "search",
     "images"
   ],
-  "version": "1.0.61",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.61/winshun.ocr-search-1.0.61.wsplugin",
-  "sha256": "06a8b9a8c893439c273e123077ffa0d2911804e3f01955703c8c6d52ff28422c",
-  "size": 1511794,
+  "version": "1.0.62",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.ocr-search-v1.0.62/winshun.ocr-search-1.0.62.wsplugin",
+  "sha256": "e5330ac91792dc1dbe143d89413bf50e24f059a696fea447ffab7ec747d5dd51",
+  "size": 1511824,
   "name": {
     "en": "Image text search",
     "zh": "图片文字搜索"
@@ -34,11 +34,11 @@
     "mode": "resident",
     "program": "WinShunOcrSearch.exe"
   },
-  "minWinShun": "0.99.39",
-  "releaseDate": "2026-12-31T12:02:49Z",
+  "minWinShun": "0.99.41",
+  "releaseDate": "2027-01-01T12:30:22Z",
   "dateAdded": "2026-11-03T03:09:38Z",
   "notes": {
-    "zh": "图片文字搜索 1.0.61。同步读取 Office 文件内嵌图片时使用的 ZIP 组件，已有识别设置不变。需要 Win顺 0.99.39 或更新版本。源码 LingCore/WinShun@328951717e6187ae0b9674ec439ad096d6c7bbeb。",
-    "en": "Image text search 1.0.61. Updates the shared ZIP reader used for images embedded in Office files. Existing recognition settings are unchanged. Requires WinShun 0.99.39 or later. Source LingCore/WinShun@328951717e6187ae0b9674ec439ad096d6c7bbeb."
+    "zh": "图片文字搜索 1.0.62。同步共用的查询代码，图片文字仍按正文规则匹配。需要 Win顺 0.99.41 或更新版本。源码 LingCore/WinShun@55b31b88bf30753705529a903c3b367dafb0c515。",
+    "en": "Image text search 1.0.62. Updates the shared query code and keeps the existing full-text matching rules for text in images. Requires WinShun 0.99.41 or later. Source LingCore/WinShun@55b31b88bf30753705529a903c3b367dafb0c515."
   }
 }
