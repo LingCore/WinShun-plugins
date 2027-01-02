@@ -6,10 +6,10 @@
     "system",
     "productivity"
   ],
-  "version": "1.5.0",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.calendar-v1.5.0/winshun.calendar-1.5.0.wsplugin",
-  "sha256": "f58b4f381b9c845217f781a30fd86144feff22b67ba4566a137a15c01495a219",
-  "size": 1389715,
+  "version": "1.6.0",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.calendar-v1.6.0/winshun.calendar-1.6.0.wsplugin",
+  "sha256": "085f659d68b66fdadd249bc7044f380d36f04e141b29a2435474fcedc923d8b3",
+  "size": 1395965,
   "name": {
     "en": "Clock and calendar",
     "ru": "Часы и календарь",
@@ -40,11 +40,11 @@
     "mode": "resident",
     "program": "WinShunCalendar.exe"
   },
-  "minWinShun": "0.99.40",
-  "releaseDate": "2027-01-01T02:16:59Z",
+  "minWinShun": "0.99.42",
+  "releaseDate": "2027-01-02T05:37:09Z",
   "dateAdded": "2026-12-30T10:45:06Z",
   "notes": {
-    "zh": "时钟与日历 1.5.0。日程提醒升级为不抢焦点的置顶提醒卡片，支持逐条/全部知道了、10 分钟/1 小时稍后提醒、点击条目直达对应日期、全屏/勿扰自动暂缓与重启保留；修复在当前选中日期添加或编辑提醒后列表不刷新的问题。需要 Win顺 0.99.40 或更新版本。源码 LingCore/WinShun@0e27d0f447d0cdbb62cb07ed154600ad5f7ee466。",
-    "en": "Clock and calendar 1.5.0. Upgrades due reminders to a persistent, non-focus-stealing topmost alert card with individual or bulk Got it, 10 min / 1 hour snooze, click-to-jump to that date, full-screen/Do Not Disturb deferral and restart persistence; also fixes reminder lists not refreshing after adding or editing a reminder on the currently selected date. Requires WinShun 0.99.40 or later. Source LingCore/WinShun@0e27d0f447d0cdbb62cb07ed154600ad5f7ee466."
+    "zh": "时钟与日历 1.6.0。任务栏时钟新增 {festival} 节日/节气占位符与一键「节日节气」预设（传统与法定节日优先、无节日显示二十四节气、平日自动隐藏并预览下一次示例）；修复 M/d {lunar_short} 等不含秒数格式或引号内字母 s 误按每秒刷新的问题。需要 Win顺 0.99.42 或更新版本。源码 LingCore/WinShun@ee016c38941cb65a354ad1daa931c0536bb413cb。",
+    "en": "Clock and calendar 1.6.0. Adds the {festival} taskbar clock placeholder and a one-click Holidays preset (holidays first, solar terms otherwise, hidden on ordinary days with a next-event preview sample); fixes formats such as M/d {lunar_short} or quoted text containing the letter s triggering 1-second refreshes instead of every 30 seconds. Requires WinShun 0.99.42 or later. Source LingCore/WinShun@ee016c38941cb65a354ad1daa931c0536bb413cb."
   }
 }

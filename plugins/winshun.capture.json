@@ -5,10 +5,10 @@
   "categories": [
     "images"
   ],
-  "version": "1.13.1",
-  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.13.1/winshun.capture-1.13.1.wsplugin",
-  "sha256": "fb61e9a276a6c3c7a6a0208a2a35ffd19764aaaaeb16b48385d16c30a0b20317",
-  "size": 12905630,
+  "version": "1.13.2",
+  "url": "https://github.com/LingCore/WinShun-plugins/releases/download/winshun.capture-v1.13.2/winshun.capture-1.13.2.wsplugin",
+  "sha256": "004553318f28b4e56c7bdfa3d4a06c803808a2004bc85777f2f4b9ff5c228379",
+  "size": 12924846,
   "name": {
     "zh": "截图与录屏",
     "en": "Screenshot and recording"
@@ -38,10 +38,10 @@
     "program": "WinShunCapture.exe"
   },
   "minWinShun": "0.23.0",
-  "releaseDate": "2026-12-31T09:38:59Z",
+  "releaseDate": "2027-01-02T05:37:09Z",
   "dateAdded": "2026-11-01T08:10:30Z",
   "notes": {
-    "zh": "截图与录屏 1.13.1。录屏在 D3D11 视频接口缺失或视频处理器失败时自动回退至 CPU NV12 转换；图片编辑窗与贴图编辑条在未选工具时默认常显裁剪提示（#930）；文本框输入时支持 F4 挂回晾衣绳与 Alt+D 加入拼图；从晾衣绳编辑图片时高亮衣架更新按钮并在底栏提示 F4 原地更新。需要 Win顺 0.23.0 或更新版本。源码 LingCore/WinShun@b88635f3bad064e951401f4ccb084ba0644bcd29。",
-    "en": "Screenshot and recording 1.13.1. Falls back to CPU NV12 conversion when D3D11 video interfaces are unavailable during screen recording, shows the edge-crop hint by default in image and pin editors when no tool is selected (#930), supports F4 and Alt+D while typing in text boxes, and highlights the clothesline update button when editing a hung image. Requires WinShun 0.23.0 or later. Source LingCore/WinShun@b88635f3bad064e951401f4ccb084ba0644bcd29."
+    "zh": "截图与录屏 1.13.2。修复截图与贴图历史搜不到图中文字的问题（#940）：保留截图预扫描和贴图已识别的文字，重复贴图共享剪贴板 OCR，非截图贴图也能匹配剪贴板图片文字，打开窗口后对未识别条目逐张按需后台补识并自动刷新搜索结果；补齐录屏准备面板 MP4/GIF 硬件加速悬停提示、确认软件编码后的掉帧说明与编码器类别识别过滤。需要 Win顺 0.23.0 或更新版本。源码 LingCore/WinShun@ee016c38941cb65a354ad1daa931c0536bb413cb。",
+    "en": "Screenshot and recording 1.13.2. Fixes text search in Screenshot and pin history (#940): preserves captured and pinned OCR text, shares clipboard OCR across duplicate pins, matches pinned clipboard images, and runs on-demand background OCR for unread entries while updating active searches automatically; adds MP4/GIF hardware-acceleration hover hints, confirmed CPU-encoder frame-drop advice, and video-encoder transform filtering. Requires WinShun 0.23.0 or later. Source LingCore/WinShun@ee016c38941cb65a354ad1daa931c0536bb413cb."
   }
 }
