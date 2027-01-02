@@ -1,0 +1,46 @@
+{
+  "id": "niustark.screenmarker",
+  "repo": "niustark/ScreenMarker-WinShun",
+  "autoUpdate": true,
+  "review": "unreviewed-native",
+  "categories": [
+    "images",
+    "productivity"
+  ],
+  "version": "0.3.0",
+  "url": "https://github.com/niustark/ScreenMarker-WinShun/releases/download/v0.3.0/niustark.screenmarker-0.3.0.wsplugin",
+  "sha256": "e6aaaed8664439f733103bd4e4200451a3eb38c2c5a0b0720cd77466da9df09d",
+  "size": 573369,
+  "name": {
+    "zh": "画屏点睛",
+    "en": "ScreenMarker"
+  },
+  "description": {
+    "zh": "在屏幕上画圈、划线、箭头、矩形、马赛克和文字水印，讲东西、截图批注不用先装白板",
+    "en": "Annotate the screen with freehand, shapes, arrows, mosaic and text watermark"
+  },
+  "author": "niustark",
+  "license": "LicenseRef-MITNC-1.0",
+  "homepage": "https://github.com/niustark/ScreenMarker",
+  "keywords": [
+    "画屏",
+    "hp",
+    "marker"
+  ],
+  "permissions": [
+    "files:write",
+    "clipboard:write",
+    "ui"
+  ],
+  "runtime": {
+    "mode": "resident",
+    "program": "ScreenMarker.exe"
+  },
+  "minWinShun": "0.22.0",
+  "releaseDate": "2027-01-02T04:11:54Z",
+  "dateAdded": "2027-01-02T04:12:53Z",
+  "notes": {
+    "zh": "# 画屏点睛 Win顺 插件 0.3.0\n\n第一个 Win顺 插件版本。\n\n- 搜索框打 `画屏`、`hp` 或 `marker` 回车，直接在屏幕上开始标注；\n- 可以在命令上录快捷键，按一下开画，不经过搜索框；\n- 插件形态常驻待命，不露面、不抢前台，`Esc` 收起，右键主图标只待命不退出；\n- 自己画窗口和钩子（`ui`），标注图可复制（`clipboard:write`）或另存（`files:write`），不联网、不写注册表、不写数据目录；\n- 和桌面双击的独立版共用一个 exe，两者可同时运行，各自的单实例闸门分开。",
+    "en": "# 画屏点睛 Win顺 插件 0.3.0\n\n第一个 Win顺 插件版本。\n\n- 搜索框打 `画屏`、`hp` 或 `marker` 回车，直接在屏幕上开始标注；\n- 可以在命令上录快捷键，按一下开画，不经过搜索框；\n- 插件形态常驻待命，不露面、不抢前台，`Esc` 收起，右键主图标只待命不退出；\n- 自己画窗口和钩子（`ui`），标注图可复制（`clipboard:write`）或另存（`files:write`），不联网、不写注册表、不写数据目录；\n- 和桌面双击的独立版共用一个 exe，两者可同时运行，各自的单实例闸门分开。"
+  }
+}
